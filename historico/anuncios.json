@@ -454,10 +454,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 PRO MAX 256GB",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Fernando Augusto Fernandes Machado",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid0UtQBkoSoPCtkTa3c3oBrttcZacj48xVuAbreDDri77hHJsjcubNKQdEHVUX2E5Yil"
+  "vendedor_id": "pfbid0UoGsjN4mPC2z8ZcVVrSz7qTpj9kHngYVKv3kqQCN2dehmWwuatcpzuGw7V86aRKfl",
+  "verificado": "2026-11-29"
  },
  "1020154381047832": {
   "cat": "iPhone",
@@ -3275,6 +3276,26 @@
   "vendedor": "Edilene Donato",
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid0m7MXzzEzDSG7MExfWKzKtZhVRmhXRtHyAUw2C95AA5yv9HhCJS5oE1UhDwxhMRf8l"
+ },
+ "1097007260026862": {
+  "cat": "iPhone",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-11-29",
+    4750
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "IPHONE 16 PRO MAX | 256GB | BLACK TITÂNIO",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Wellikson Darli",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100003116679948"
  },
  "1097197416499154": {
   "cat": "TV",
@@ -6467,17 +6488,21 @@
    [
     "2026-11-10",
     300
+   ],
+   [
+    "2026-11-29",
+    200
    ]
   ],
   "primeiro_visto": "2026-11-10",
   "status": "ativo",
   "titulo": "Rack para televisão",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Gabriela Martins",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid0iNTJ276uSHqF9gQCjdZwgXXq5x53E9tUXmxcKF93JPMPjVbvazqjPbBPcijNi6TKl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0iHKyzfisSWBAtH95cRwQX98xq3ccFr85QHtHszU4rmc9vetN1dM8neKavUDtcWeNl",
+  "verificado": "2026-11-29"
  },
  "1127097510282235": {
   "cat": "iPhone",
@@ -8289,11 +8314,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 256GB | 100% bateria",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Ricardo Ramos",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid02G3UeBBVuYJQDkpReXKhiYL9yL4gipBtK8nADxJpDApJDutEcn4JNRSd92epe49jMl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02FxML9k7sYPj7CinBLSGot6q1kc3GEetUwR5JBpe2STKeWoxk2ms9RbNeQvsR9DSdl",
+  "verificado": "2026-11-29"
  },
  "1141689294995159": {
   "cat": "iPhone",
@@ -12190,6 +12215,26 @@
   "vendedor_id": "pfbid031pBXpVAG4DRvB1KsE5FAbFw1g3izvuskxnjjGiPxMeGiqqkEBMjBEdUKQPrPN3W4l",
   "verificado": "2026-11-29"
  },
+ "1390756696278657": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-11-29",
+    180
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "Aluguel ps4",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Athos Gabriel Sousa Cristofolini",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid02y7nyeGNzdUp2nXsNwUYM3nRDQauMyY1yzG2YieZwh9Ron13k2dLjneofouwTVS12l"
+ },
  "1391850746447285": {
   "cat": "Videogame",
   "data_status": "2026-10-14",
@@ -12517,7 +12562,7 @@
  },
  "1402564511672001": {
   "cat": "iPhone",
-  "data_status": "2026-11-17",
+  "data_status": "2026-11-29",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro Max",
   "precos": [
@@ -12527,13 +12572,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 pro max",
   "ultima_coleta": "2026-11-17",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Carlos Emanuel Santos Vieira",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0LAkvogfNsKuTjmXsqnerLVsoWe3rU2JJQUPP7dcqUXdNqK6C1E6iXTogRbY5yq5Nl"
+  "vendedor_id": "pfbid0LAkvogfNsKuTjmXsqnerLVsoWe3rU2JJQUPP7dcqUXdNqK6C1E6iXTogRbY5yq5Nl",
+  "verificado": "2026-11-29"
  },
  "1403788344832854": {
   "cat": "iPhone",
@@ -26140,11 +26186,11 @@
   "status": "ativo",
   "titulo": "Iphone xr 128gb na carcaça do 17 pro",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Murilo Melo",
   "vendedor_desde": 2024,
   "vendedor_id": "61556933757419",
-  "verificado": "2026-11-17"
+  "verificado": "2026-11-29"
  },
  "1755245508910585": {
   "cat": "Videogame",
@@ -28993,11 +29039,11 @@
   "status": "ativo",
   "titulo": "📱 VENDO IPHONE 14 PRO MAX – 256GB",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Alex Santoss",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0ga3qVbDTkp8isKwJFyhm7q7A8JpsuiR5X7KsLzKX6vii4mkJwtJKTBm9d9tKLRDLl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0gxt42oQdaZX3ZgpdBkn4Ci7iogxBJYYgUEFsKfUq5NT9dNerRQ5jDPneFc7Lz7KAl",
+  "verificado": "2026-11-29"
  },
  "1822080512254565": {
   "cat": "iPhone",
@@ -29123,6 +29169,26 @@
   "vendedor_desde": 2024,
   "vendedor_id": "61556397264008",
   "verificado": "2026-11-21"
+ },
+ "1826864105029362": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-11-29",
+    3000
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "Vendo ou troco Acer nitro 5, em ps5, ps4 pro",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Wállyson França",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid0TxZpzyTHL5i4XVRcGpY6zBtamvAmWuorQS7HHyaESLBPhVx7sWYVmEi9rYVp8hCul"
  },
  "1827412194936311": {
   "cat": "iPhone",
@@ -36007,7 +36073,7 @@
  },
  "2241959046695842": {
   "cat": "iPhone",
-  "data_status": "2026-11-17",
+  "data_status": "2026-11-29",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro Max",
   "precos": [
@@ -36017,13 +36083,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 Pro Max 128gb",
   "ultima_coleta": "2026-11-17",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Luis Fernando Paixao Aguiar",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0c8K8e4QExptA3Gbj3wFSKcBXW7bjdf81dKc1MQFhKCw1E5ysUcacQuU3qzy92aEZl"
+  "vendedor_id": "pfbid0c8K8e4QExptA3Gbj3wFSKcBXW7bjdf81dKc1MQFhKCw1E5ysUcacQuU3qzy92aEZl",
+  "verificado": "2026-11-29"
  },
  "2243519443173568": {
   "cat": "iPhone",
@@ -36982,11 +37049,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 128g",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Maykon Pereira",
   "vendedor_desde": 2011,
   "vendedor_id": "100002658278662",
-  "verificado": "2026-11-17"
+  "verificado": "2026-11-29"
  },
  "2305158823618881": {
   "cat": "iPhone",
@@ -37329,11 +37396,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 Pro Max pra vender Rápido",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Rogger Carvalho",
   "vendedor_desde": 2015,
   "vendedor_id": "100010420839529",
-  "verificado": "2026-11-17"
+  "verificado": "2026-11-29"
  },
  "2332680354200448": {
   "cat": "iPhone",
@@ -45310,6 +45377,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid0VtW82MfGWiHbRfSqsKCbQAKu6U4PNmRLGnum3NNH4sEUaQMaTNegdTyXwJqn5dZ9l"
  },
+ "4438213523175651": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-11-29",
+    1700
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "PS4 slim",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Uerlis Carneiro Silva",
+  "vendedor_desde": 2024,
+  "vendedor_id": "pfbid0rqgrqnzYt1Gerem11FeXtVMdZNmUjZEiQu7npTEYaLMG8zSmKXzegpc7B9zWtwU8l"
+ },
  "4444401229109805": {
   "cat": "iPhone",
   "data_status": "2026-11-26",
@@ -45498,6 +45585,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "100002272785443",
   "verificado": "2026-11-21"
+ },
+ "4503744383210300": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-11-29",
+    1450
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "PlayStation 4 Slim PS4 com 1 controle, 1 TB, aceito proposta",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Jadson Batista",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid0343a5XDPdNvKDgA2iwkD9aMcQrkdn6re22pxqDsmS6yUJB8KFUoGP8LxbzomZLNkl"
  },
  "4507015819573934": {
   "cat": "iPhone",
@@ -47355,11 +47462,11 @@
   "status": "ativo",
   "titulo": "Vendo TV smart 32 polegadas",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Paulo Silva",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02LRHHpBW956Mu9XCnZYdFYaZJy5xf4wrmXRAu3iJw4Pv3qaNsvfJSVBJQHwYxDAxZl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02LL9ynk875CQghjz8hmk2oUSp1Y2eusdB92wDy7cWJYkQz5YpHa5SAnTx1c6jqN4Nl",
+  "verificado": "2026-11-29"
  },
  "951134960915678": {
   "cat": "iPhone",
@@ -48372,6 +48479,26 @@
   "vendedor_desde": 2016,
   "vendedor_id": "pfbid02gWeTBuyMoTUuMCH33mn1wAEhsB6SJ8SnUc328nu3g5y6qKmrMT9xcqiXtxZ2aqSWl",
   "verificado": "2026-10-27"
+ },
+ "994575256577852": {
+  "cat": "iPhone",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "iPhone 14",
+  "precos": [
+   [
+    "2026-11-29",
+    2299
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "iPhone 14 - 256Gb",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Daniel Gois",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid02fdEQpiXov8SQPpmRA4kddq2RXfx6G4kjfx7RiBzzWjHaFYP1HGpacqb76HPqtvLkl"
  },
  "997394286758155": {
   "cat": "Videogame",
