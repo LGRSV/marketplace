@@ -3508,11 +3508,11 @@
   "status": "ativo",
   "titulo": "42 smart",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Douglas Oliveira",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid0CS1WWa4RoVTZfvSrQ2pcjhHLYS3fr91TZ2QGNJQP47gZru4QwsLxd4F5ShvmctvNl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02G9pRM2ND2LsC31gbKM3NmY4WABGYrpvib3VUpAzcso3rayTzc8tjTVJLrrSMME8Al",
+  "verificado": "2026-11-29"
  },
  "1100201882743742": {
   "cat": "iPhone",
@@ -6808,17 +6808,21 @@
    [
     "2026-11-04",
     2000
+   ],
+   [
+    "2026-11-29",
+    1700
    ]
   ],
   "primeiro_visto": "2026-11-04",
   "status": "ativo",
   "titulo": "iPhone 14",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Jean Julio",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid021SSiaXQzwqrdaRFpnwa5LhcMh24LA8YfbTprKV8J236d7VK9hooShiUJANauQMsXl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid021MKQZ62xwvC45nJjvtsFbaNrL9EHaGXKtMLLtFkqj3QiAa5WHYSvPBCrCWrWCpUXl",
+  "verificado": "2026-11-29"
  },
  "1129247712947417": {
   "cat": "iPhone",
@@ -10784,6 +10788,26 @@
   "vendedor_id": "61556933757419",
   "verificado": "2026-11-21"
  },
+ "1187714560254092": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-11-29",
+    1600
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "PlayStation 4 PS4 Sony com 1 controle tem vários jogos",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Mateus Alves",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid036ap2TquPcmWWLjj8frWWqwHmkYSP4mbtsjTPoJTbMFx478YdvgiubTKuQ94dcsGrl"
+ },
  "1187924100574913": {
   "cat": "iPhone",
   "data_status": "2026-11-28",
@@ -12160,11 +12184,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 256 gb Face ID ok",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Ana Felipe",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid031uJqqvYJ42zFZJEyEdyKhdUSooZ3u58jTxnKTEdiY9t9B92khZYHUz84pzBMgvH2l",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid031pBXpVAG4DRvB1KsE5FAbFw1g3izvuskxnjjGiPxMeGiqqkEBMjBEdUKQPrPN3W4l",
+  "verificado": "2026-11-29"
  },
  "1391850746447285": {
   "cat": "Videogame",
@@ -13147,11 +13171,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro",
   "ultima_coleta": "2026-10-17",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid09gEa2qF3m3LByerP6H3dWB38n2d6rxDRjjsL5nzBRFmUHaBELTSpFpj98uRKb3Ael",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid09NSmPUMGJk8tJCSxtZaAW9YuWovtcbKdEtSKHywb7cdJ1yQzbmGWQUJJLPUZuqn1l",
+  "verificado": "2026-11-29"
  },
  "1417795327220394": {
   "cat": "Videogame",
@@ -14738,6 +14762,26 @@
   "vendedor_desde": 2014,
   "vendedor_id": "100007476306466",
   "verificado": "2026-11-21"
+ },
+ "1441235284839128": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-11-29",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "Ps4 slim 3 controles 6 jogos",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Carlos Andre Rodrigues",
+  "vendedor_desde": 2010,
+  "vendedor_id": "pfbid029ggVQrrN5D1ajT7ay91YmK8ta7YZyY5YagcabPYrgsWjNFh41KJMhrnAC69za3NHl"
  },
  "1441493954116296": {
   "cat": "iPhone",
@@ -17663,7 +17707,7 @@
  },
  "1501978845107534": {
   "cat": "iPhone",
-  "data_status": "2026-11-10",
+  "data_status": "2026-11-29",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro",
   "precos": [
@@ -17673,14 +17717,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-10",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "IPHONE 14 PRO 256GB",
   "ultima_coleta": "2026-11-10",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Zapcell Pmw",
   "vendedor_desde": 2026,
   "vendedor_id": "61592541595109",
-  "verificado": "2026-11-17"
+  "verificado": "2026-11-29"
  },
  "1502163858468199": {
   "cat": "Videogame",
@@ -27000,6 +27044,25 @@
   "vendedor_id": "pfbid0ws9RBDhdUdLGcq9oipZzTijK2bC2v8ANw9P2Z3xMa4w2EFPmq8sUzQKZHQYHf36Dl",
   "verificado": "2026-10-18"
  },
+ "1779193856491128": {
+  "data_status": "2026-11-29",
+  "local": "Porto Nacional, TO",
+  "mod": "",
+  "precos": [
+   [
+    "2026-11-29",
+    1300
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "PS4 + iphone XR encomenda diretamente de Brasília",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Artur Soares",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid0uFUeGShB2pTUz2uw1cdApEpHZx93NfAEQBfUyWzD7QEGgfqduCQdZ6bWhC2yzQKwl"
+ },
  "1779268586740566": {
   "cat": "iPhone",
   "data_status": "2026-10-17",
@@ -27473,11 +27536,11 @@
   "status": "ativo",
   "titulo": "Teclado gamer com RGB com switch vermelho perfeito para jogos e para digitação",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Douglas Gabriel Sousa Silva",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid0wCHEpbV5qt72wuUAugqcU59EXgjYvCzW3KWi1YsvtxK6VkpJJDP7iQDznrQGsD4Ul",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02zv69f3ns4Wix9fjxdmPx4GSvwkZ7ch8utAD5tSXsvtfxHJtYQ4Wv8LE9U27zsrvel",
+  "verificado": "2026-11-29"
  },
  "1791479861905319": {
   "cat": "iPhone",
@@ -30557,6 +30620,26 @@
   "vendedor_desde": 2019,
   "vendedor_id": "pfbid02jbSaZ7qWr2KRjDfmtjXco6gvsgK6c7XfL7QnWprpimgWNhqYKSjF3R38pkZyoP1sl"
  },
+ "1878638159717010": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-11-29",
+    100
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "Vendo 3 jogos ps4",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Bruno Guerrero",
+  "vendedor_desde": 2015,
+  "vendedor_id": "pfbid0XSVmEwbfj3CwftbZKsQ8ccadbK8JL4qynxse6T1FKRD9T1MyQmCabtPM55cDpH6fl"
+ },
  "1879143106408564": {
   "cat": "iPhone",
   "data_status": "2026-11-01",
@@ -33279,6 +33362,25 @@
   "ultimo_ativo": "2026-10-18",
   "verificado": "2026-10-26"
  },
+ "2083106085683517": {
+  "data_status": "2026-11-29",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "",
+  "precos": [
+   [
+    "2026-11-29",
+    2000
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "Ps4 Pro 1tb de memória vendo ou troco por iPhone",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Douglas Rodrigues",
+  "vendedor_desde": 2013,
+  "vendedor_id": "100006424323183"
+ },
  "2085684462056944": {
   "cat": "iPhone",
   "data_status": "2026-10-24",
@@ -35591,6 +35693,26 @@
   "vendedor_id": "pfbid02VG8LF64actQfareVV4dXG9UpPxuEKpDMAMVg3SbxPvg65KkiuWXAckCv9MFk7mxLl",
   "verificado": "2026-11-08"
  },
+ "2220531758571381": {
+  "cat": "Videogame",
+  "data_status": "2026-11-29",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-11-29",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-11-29",
+  "status": "ativo",
+  "titulo": "Ps4 slim 3 controles 6 jogos",
+  "ultima_coleta": "2026-11-29",
+  "ultimo_ativo": "2026-11-29",
+  "vendedor": "Carlos Andre Rodrigues",
+  "vendedor_desde": 2010,
+  "vendedor_id": "pfbid029ggVQrrN5D1ajT7ay91YmK8ta7YZyY5YagcabPYrgsWjNFh41KJMhrnAC69za3NHl"
+ },
  "2221533942135325": {
   "cat": "iPhone",
   "data_status": "2026-11-29",
@@ -36480,23 +36602,28 @@
  },
  "2281831665931973": {
   "cat": "Videogame",
-  "data_status": "2026-11-17",
+  "data_status": "2026-11-29",
   "local": "Palmas, TO",
   "mod": "PlayStation 5",
   "precos": [
    [
     "2026-11-17",
     3500
+   ],
+   [
+    "2026-11-29",
+    3700
    ]
   ],
   "primeiro_visto": "2026-11-17",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "ps5 físico (NÃO TROCO) só pix",
   "ultima_coleta": "2026-11-17",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Jhonatha Oliveira",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid02y8LFbC4VdvYPStjAEigzN2ztgqr1DdPzq6yGbqGt5VraLdZxiYjXAzBMeFZURE29l"
+  "vendedor_id": "pfbid02y3CwZkgTdvDAC7VTMrCUeJKeccn5kw3E6UfBUSDWVMAhEnQfZYwma4kuNGHaTHZml",
+  "verificado": "2026-11-29"
  },
  "2281849902613070": {
   "cat": "Videogame",
@@ -38361,7 +38488,7 @@
  },
  "2413240709502835": {
   "cat": "iPhone",
-  "data_status": "2026-11-10",
+  "data_status": "2026-11-29",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -38372,17 +38499,21 @@
    [
     "2026-11-17",
     1900
+   ],
+   [
+    "2026-11-29",
+    2000
    ]
   ],
   "primeiro_visto": "2026-11-10",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "IPhone 14",
   "ultima_coleta": "2026-11-10",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Alice Almeida",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid02pNiykRh8R2TTx7XcX3H82wf9N92xitc19tUU1Ea48uZZmnjqqjii5vyXhtP19Wn2l",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02pHbfizK6R5oY1WgywW87hHZTTn8rZsv8aNurM9B4YpYCoE57984ULppcLBW7uaurl",
+  "verificado": "2026-11-29"
  },
  "2415996569212776": {
   "cat": "iPhone",
@@ -39621,11 +39752,11 @@
   "status": "ativo",
   "titulo": "Vendo jogos para Nintendo Switch.",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Sérgio Kastro",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02ytFecgg9x2bAc9uhXZWQdT47iL421vPk8dyjA3BvdsGNt2txYZrLyL5qur9ccB8l",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid026hhAV4zTNc3SBpJzCuU6tsTrFDs5HPM7rZ8Wd6pbYgegyNG9RmG9uXYVP7WhJ5xEl",
+  "verificado": "2026-11-29"
  },
  "2585697605283514": {
   "cat": "iPhone",
@@ -47286,11 +47417,11 @@
   "status": "ativo",
   "titulo": "Vendo tv Philco 50 polegadas smart",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-29",
   "vendedor": "Wender Maciel",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0o3qkHjcrSAsCprWvbLenVyhJqdQK2hHfw9Tyrkxn9L56PNypDUmoLKmcvnrng5bml",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0nxiSGJEpSNdDrp7Wx3Py8cmF9QAqecbZdJMhK9tkLaJrfBdrMpd1jKXeZEmxNb9xl",
+  "verificado": "2026-11-29"
  },
  "953492943811701": {
   "cat": "Jogos e acessórios",
