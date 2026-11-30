@@ -747,11 +747,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max 256GB",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Jeferson Maia",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid037jRXsrUjy364b9xcySpyg5ZisGAH7h3Fy7CMUmTasEQ4y5fU5y5YRaC8iT9N7mUql",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid037eJDrR6hy1gtXTc2qFw4ZyComES9diZPy9UkeEYgWq8QnFF7yC3xFdeCkru9sUpHl",
+  "verificado": "2026-11-30"
  },
  "1035408039518450": {
   "cat": "iPhone",
@@ -3862,11 +3862,11 @@
   "status": "ativo",
   "titulo": "PS4",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Nayane Rodrigues",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid02x12S7ENNK5uw36KpFpm2j4PS2Lrn1nf3TguZ3xkLdtCWzysKHZAfEVWoZp3SFuAKl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid0tNFwAdMyTyNF9qQfLNNdFz7WgCSXFCYLnxUVMp52WMEoo6nx1WxDenpyFQ4iGo9ul",
+  "verificado": "2026-11-30"
  },
  "1103459692569820": {
   "cat": "iPhone",
@@ -11136,6 +11136,26 @@
   "vendedor_id": "100003276300518",
   "verificado": "2026-11-22"
  },
+ "1194498366240858": {
+  "cat": "Videogame",
+  "data_status": "2026-11-30",
+  "local": "Porto Nacional, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-11-30",
+    1000
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Xbox one",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Romulo Azevedo",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid02Mq61wJXotr3Gsu2isvtCfdpYPco2yj3d9Kj3Jt8d2tRmMTLTYywsNUxKwD3ygBy5l"
+ },
  "1198251113158373": {
   "cat": "TV",
   "data_status": "2026-11-28",
@@ -14058,11 +14078,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Mylena Oliveira",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02R3q711g9cU3QpYfjSGqaDo9abKidRmNXT8fBEHd3DcJcuaXsE5cprCBYUM8f8TQzl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02QxhnyaJ7cWiBvtURrnQgaGbgVCbMdPQJ54wo5AaLCkPnBjmfeK8iCt2GhEVTbPw7l",
+  "verificado": "2026-11-30"
  },
  "1426243746290194": {
   "cat": "iPhone",
@@ -14338,11 +14358,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 pro 256gb - 91% Bateria",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Danilo Urzêda",
   "vendedor_desde": 2009,
-  "vendedor_id": "pfbid0ybJuUwfC4EBbyHNMBmr4fb6hvnKndnEjrgTbt5rLLkPTCnxtC9BDpqy41NdPtPzUl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid0yWBbTWHA4KRk2AdrFAfT2XDmbqKj6hFSwUWd8uoZUhmMX7tY9bjgPYUXrTfbvwTSl",
+  "verificado": "2026-11-30"
  },
  "1430255365799454": {
   "cat": "iPhone",
@@ -19834,11 +19854,11 @@
   "status": "ativo",
   "titulo": "IPHONE 15 128GB",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Bruno Souza",
   "vendedor_desde": 2014,
   "vendedor_id": "100005462988687",
-  "verificado": "2026-11-18"
+  "verificado": "2026-11-30"
  },
  "1593635312524552": {
   "cat": "iPhone",
@@ -20831,11 +20851,11 @@
   "status": "ativo",
   "titulo": "Controle Ultimate 2 Bluetooth Para N. Switch E PC - Com Sensor de movimentos (Giroscópios) Lacrado",
   "ultima_coleta": "2026-10-10",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02MpXx4CfZcssaSXELBxLChPeXqGdPc1Dvjqngua1Nr62UW2X8X6dNULRjfpKefKAfl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid0JBmT7bfAmn9DGjdy9Ntvk71QnhZAPSRnQhkzUdVmPKHYb3cwotoxH6uvS8bcRhXgl",
+  "verificado": "2026-11-30"
  },
  "1618665783258754": {
   "cat": "iPhone",
@@ -21801,7 +21821,7 @@
  },
  "1634555017565694": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro",
   "precos": [
@@ -21811,10 +21831,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 15 pro 512gb em ótimo estado",
   "ultima_coleta": "2026-11-18",
-  "ultimo_ativo": "2026-11-18"
+  "ultimo_ativo": "2026-11-18",
+  "vendedor": "Kaio Dias Ferreira",
+  "vendedor_desde": 2017,
+  "vendedor_id": "pfbid0CMsTHJsNZKTqMWfh75YrigjJXZxFaeLWYtpAmkdu5joUWG1etwD4B5jDo3j1fHttl",
+  "verificado": "2026-11-30"
  },
  "1634623091675924": {
   "cat": "iPhone",
@@ -23856,6 +23880,26 @@
   "vendedor_id": "pfbid035N8pNz9RBAbtCABMWEBN7vV4rK7FMnNVZYRArPFhhWDafAarHotVeLoX54Rcr3Q4l",
   "verificado": "2026-11-03"
  },
+ "1674494074325923": {
+  "cat": "Videogame",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-11-30",
+    1050
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Xbox one fat pra ir embora hoje",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Arlene Gomes",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid0KyBvdXPjwGqrCYSjgM6e7RvdA55iPe82bFu8MTQ4BYWnyzR1m5PnDgvP2ZH7tGqql"
+ },
  "1674566714308218": {
   "cat": "iPhone",
   "data_status": "2026-11-17",
@@ -24360,6 +24404,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid02GwFSbLLTDwgsWQhL4Bw6k2BJyJhRG3UN6CYGuXq6SbF8ghb31YfefoRhVpB8jmbTl",
   "verificado": "2026-11-29"
+ },
+ "1683422429949322": {
+  "cat": "Videogame",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-11-30",
+    100
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Kinect Xbox 360",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Jaqueline Silva",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid02UfxUV2suRzwZB86GkdUwNa6qXr5S8HrXLdLfs9dqjEE4UUmZhpoEv7SsSgfBCffzl"
  },
  "1683477553455684": {
   "cat": "iPhone",
@@ -25240,6 +25304,26 @@
   "vendedor": "Lázaro Basto",
   "vendedor_desde": 2024,
   "vendedor_id": "pfbid0YoT1UcpT94TcXEYqM1WSbPgtHinjeBWaPzcfjRhFxWToiATvdVdQz5XxLwWFwPvbl"
+ },
+ "1700722778368506": {
+  "cat": "TV",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "TV",
+  "precos": [
+   [
+    "2026-11-30",
+    299
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "SUA TV VIRA XBOX COM O FIRE TV STICK 4K COM CONTROLE POR VOZ ALEXA APP OFICIAL",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Jonas Jonas",
+  "vendedor_desde": 2022,
+  "vendedor_id": "100078381526916"
  },
  "1701462845009046": {
   "cat": "iPhone",
@@ -29036,7 +29120,7 @@
  },
  "1813575729954498": {
   "cat": "iPhone",
-  "data_status": "2026-11-05",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro",
   "precos": [
@@ -29050,14 +29134,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-05",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Vendo iPhone 14 Pro 128gb",
   "ultima_coleta": "2026-11-05",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Gleysson Araújo",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid02Y2zwCuk1rx2e3zshGLkYBctce8AsZsjTn2GyGiJhHJK756iV1waPWNAs6WgX7zrQl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02XwsdBUMys4wuTP4S1UFJsBn1EVMQxUhVYe7Q54B3wEzQhgAV22Sk2z79qCJjps26l",
+  "verificado": "2026-11-30"
  },
  "1813903532966933": {
   "cat": "iPhone",
@@ -38193,7 +38277,7 @@
  },
  "2343290233175321": {
   "cat": "Jogos e acessórios",
-  "data_status": "2026-11-18",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "Jogos e acessórios",
   "precos": [
@@ -38203,13 +38287,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo controle PS4 Fortnite (Primeira linha)",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Joyce Marinho",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02WN2BGwY9UHRhZRKNzGfvcG9Czy2NYWeYhddYMPcSzzWwqkTQghHEvKBkc5M3uuhkl"
+  "vendedor_id": "pfbid02WN2BGwY9UHRhZRKNzGfvcG9Czy2NYWeYhddYMPcSzzWwqkTQghHEvKBkc5M3uuhkl",
+  "verificado": "2026-11-30"
  },
  "2343693673121989": {
   "cat": "Videogame",
@@ -38354,6 +38439,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid0qQgagcrs3NbkbWsfDkJk8o6KpfRJSFpkoLygiKJQZneZ4MRLa6HzxWiWx5f4b5u9l",
   "verificado": "2026-11-20"
+ },
+ "2350861255735634": {
+  "cat": "Videogame",
+  "data_status": "2026-11-30",
+  "local": "Porto Nacional, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-11-30",
+    1000
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Xbox one",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Romulo Azevedo",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid02Mq61wJXotr3Gsu2isvtCfdpYPco2yj3d9Kj3Jt8d2tRmMTLTYywsNUxKwD3ygBy5l"
  },
  "2351800512310052": {
   "cat": "iPhone",
@@ -40614,11 +40719,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 pro Max 256gb",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Mateus Santos",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02xFzDYzmVVpjvm5CVqLFxXthXdKZaqwSdfFDoL7P7sVkarDXbnYUxzQLxQPCwmZ5dl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02xAruXZPTVsxBiGoQJYd6cBvXfvwDurgh3vs7JWD2wuQ9YF9wRzkuYbNExJEVsja8l",
+  "verificado": "2026-11-30"
  },
  "2597633490658378": {
   "cat": "iPhone",
@@ -44252,6 +44357,26 @@
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid02JxrpJ7FkQMK9hZEHAA5ZnfRiazBX2NW52cqWw1WB1z4stignMARuqMp9kq5vdXfxl",
   "verificado": "2026-11-13"
+ },
+ "3158616784470272": {
+  "cat": "Videogame",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-11-30",
+    100
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Sensor Kinect Xbox 360 Microsoft",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Athos Costa",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0dbqDn56FMM5dWocBPSaB3iaovEkVJ3QZ6sdAM5p76xETnp6k1sM2KmyXe9NmZd5Ll"
  },
  "3189687374563558": {
   "cat": "iPhone",
