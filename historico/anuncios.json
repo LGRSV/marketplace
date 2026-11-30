@@ -2710,6 +2710,26 @@
   "vendedor_id": "pfbid035GEQBWo5T87WrfxWmocxHrDwLKDgvppZavDviZgDoLpQ13ku8kKa5GukpQdeJN3kl",
   "verificado": "2026-10-27"
  },
+ "1089926230791122": {
+  "cat": "iPhone",
+  "data_status": "2026-11-30",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-11-30",
+    2290
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "IPhone 13 256GB Original com Caixa | Bateria 88%",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Philipe Lima",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0yQ4ravNgEENxkFuJmtQzgDVAjbePRiD7CeQNb3bnNNomKD1QzC9mPY3wQJad6fmpl"
+ },
  "1089941414046526": {
   "cat": "iPhone",
   "data_status": "2026-11-15",
@@ -6082,11 +6102,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 128GB - TODO ORIGINAL",
   "ultima_coleta": "2026-10-13",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid0Vc1Y3Fe2vqNLQMgbfmyBwxbKdEZvh3d6aHzRuDhs5XRDmwBDph59h5A9d5TMC7W1l",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0VWtE1pFzvw2G14Vb2tnocZcGdaSwH5kkixfi2hgUoagMu88A2EmCoQyaLXan3F7gl",
+  "verificado": "2026-11-30"
  },
  "1123926620414873": {
   "cat": "iPhone",
@@ -9535,7 +9555,7 @@
  },
  "1156361350373843": {
   "cat": "iPhone",
-  "data_status": "2026-11-17",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro",
   "precos": [
@@ -9545,13 +9565,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "troco em ps5 iPhone 15 pro 128gb",
   "ultima_coleta": "2026-11-17",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Wallef Queiroz",
   "vendedor_desde": 2024,
-  "vendedor_id": "61562296337284"
+  "vendedor_id": "61562296337284",
+  "verificado": "2026-11-30"
  },
  "1156701430053019": {
   "cat": "iPhone",
@@ -10439,11 +10460,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 ORIGINAL - IMPECÁVEL",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Lucas Schiling",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0233VSjCSyv4Qk2aQKFr9GouXzCEFxGtHqQt5riGz7W3kMWH8MkzK1VFwmfFtF3zLkl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid022xN8hm4wvK4NrQVLJt3kGuhstnkQvE1KeQMbM11FY5wHPahb6VjSYodSaYbwAXqTl",
+  "verificado": "2026-11-30"
  },
  "1173728835198026": {
   "cat": "iPhone",
@@ -11278,11 +11299,11 @@
   "status": "ativo",
   "titulo": "iphone 17 pro max",
   "ultima_coleta": "2026-10-14",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Arthur Santana",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid0vA7Kp3PAsLb4UAUgp3oQLqKJYzfoXCHhCVVfejNyHfum7wFE6mrLJqzpy59bo4eMl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0v4z1nc18sa9qZogzsGfJunJSXZnv357xooYRZx6MV2TgpLMZTBKsHuBpK6LAi7jTl",
+  "verificado": "2026-11-30"
  },
  "1292663099405575": {
   "cat": "Jogos e acessórios",
@@ -15743,6 +15764,26 @@
   "vendedor_id": "pfbid02x5iAFqC4QKTXoRdzavtiuT4661avtDZES9sRxKVgDzJe1FQNG7jxErgvESRKHpKNl",
   "verificado": "2026-11-02"
  },
+ "1453981673003964": {
+  "cat": "iPhone",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-11-30",
+    1899
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "iPhone 13 todo original,sem marcas de uso!✅",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Victor Figueredo",
+  "vendedor_desde": 2024,
+  "vendedor_id": "pfbid02Gk12ATbfbt3MMTb7yJxprjrEDde8YcevjTZVLkQffTwm57e3TkqgUcNa9DdYLhrtl"
+ },
  "1455357886572973": {
   "cat": "Jogos e acessórios",
   "data_status": "2026-11-10",
@@ -17205,11 +17246,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128GB",
   "ultima_coleta": "2026-10-26",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Hugo Oliveira",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0FhiDMinrwRbFoCzAZwV9GdMker2znJvNDtD2TEUrRXyozrTDEWMrJ7YpSioJPYjol",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02KU2cWxLenzhgCnWkh83Hasy99v8zuixoDModiZMeLL5AdKJRP2aE8F4H33TZpB23l",
+  "verificado": "2026-11-30"
  },
  "1486017526690825": {
   "cat": "Galaxy",
@@ -25596,6 +25637,26 @@
   "vendedor_id": "pfbid02SuqguUtKVRoKvyR8sbfaPLuLwD53mrAxa73sk49h2tDji4xC3SBRJY6iTntDh7QLl",
   "verificado": "2026-11-21"
  },
+ "1721691126352190": {
+  "cat": "iPhone",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-11-30",
+    1700
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "iPhone 13 128 gigas",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Jallyson Emmanuel",
+  "vendedor_desde": 2010,
+  "vendedor_id": "100000683104742"
+ },
  "1723022725907024": {
   "cat": "TV",
   "data_status": "2026-10-25",
@@ -27681,11 +27742,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 PRO 128GB - TODO ORIGINAL",
   "ultima_coleta": "2026-10-12",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid02Z9eixRGPn9H3UmbZs7CjAX8pcFSws5BgyZu8mSHmE23eVv24EUy76vvsqguq2G5Bl",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0VWtE1pFzvw2G14Vb2tnocZcGdaSwH5kkixfi2hgUoagMu88A2EmCoQyaLXan3F7gl",
+  "verificado": "2026-11-30"
  },
  "1789856765670093": {
   "cat": "iPhone",
@@ -38071,6 +38132,26 @@
   "vendedor_id": "pfbid02MpXx4CfZcssaSXELBxLChPeXqGdPc1Dvjqngua1Nr62UW2X8X6dNULRjfpKefKAfl",
   "verificado": "2026-11-18"
  },
+ "2352008842250654": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-11-30",
+    45
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Jogos Xbox 360",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Jaqueline Silva",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0QpWmJMx5abLVHsxF2vnMbAu8fAhU7ujJvvcbme6W9TttkD2UrgyL82DVqsaeb567l"
+ },
  "2352464805509523": {
   "cat": "iPhone",
   "data_status": "2026-11-02",
@@ -38205,7 +38286,7 @@
  },
  "2368007903999945": {
   "cat": "TV",
-  "data_status": "2026-11-17",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "TV 50 pol",
   "precos": [
@@ -38215,13 +38296,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vende - se TV Smart AOC RokuTV 50\". Televisão super nova, 2 meses de uso. Processador ultra rápido.",
   "ultima_coleta": "2026-11-17",
   "ultimo_ativo": "2026-11-17",
   "vendedor": "Onoel Sales",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02DiiFo6A1w3J39i85fYgp6oWBn8P1jCFoz88yZaUnu22gj5un2GCqQoHTx8Aw5A2zl"
+  "vendedor_id": "pfbid02DiiFo6A1w3J39i85fYgp6oWBn8P1jCFoz88yZaUnu22gj5un2GCqQoHTx8Aw5A2zl",
+  "verificado": "2026-11-30"
  },
  "2368060927328759": {
   "cat": "iPhone",
@@ -40794,10 +40876,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 128GB SEMI NOVOS",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Brwno Rykardo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02LdQPJgH87vYY28Jqwqy3SmH5bxq3xrP38rrVEh6Rh5EgmkkoHb5dEYoVbut162bdl"
+  "vendedor_id": "pfbid0GzdtN5GjGtPFFEP84dZT7sPckTGB9WidM2L1RzuGdaEkvWKxThZPrYc9DcUvmwX8l",
+  "verificado": "2026-11-30"
  },
  "2679813955869215": {
   "cat": "TV",
@@ -41770,6 +41853,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02jozrxgwENLafX8o8wnGcmrAqfDkxUBjxE8NY1v9efdDCTFJSQcdtPL8ADr9JdL1zl",
   "verificado": "2026-11-28"
+ },
+ "2878033425903010": {
+  "cat": "iPhone",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-11-30",
+    1650
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Vendo iPhone 13 Pro Max todo original pra hoje",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Pedro Henrique",
+  "vendedor_desde": 2024,
+  "vendedor_id": "pfbid0EaQnqrC7FT5phrYZhqb6BHq6Ly51eB1UnzWQoGGmiVWCJ7HxhXPNWgycSThMxF2pl"
  },
  "28816030421341958": {
   "cat": "TV",
@@ -47622,11 +47725,11 @@
   "status": "ativo",
   "titulo": "iPhone 14",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Dallylla Gommes",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid0KNEKNzkNzFStQDZHHGWMrDi9fpf8Zcg2cS4sjHhoiWFqQc95JpTbYokJT92TzuGal",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid0KYQ3JHRoMpvMX2dUAUYd43PRhek2H5hFFXy75czsk7dJosgpYzw62Y7QzYKS5pJal",
+  "verificado": "2026-11-30"
  },
  "940630555433285": {
   "cat": "iPhone",
@@ -47643,11 +47746,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max 256GB",
   "ultima_coleta": "2026-10-12",
-  "ultimo_ativo": "2026-11-17",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Hugo Oliveira",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0FhiDMinrwRbFoCzAZwV9GdMker2znJvNDtD2TEUrRXyozrTDEWMrJ7YpSioJPYjol",
-  "verificado": "2026-11-17"
+  "vendedor_id": "pfbid02KU2cWxLenzhgCnWkh83Hasy99v8zuixoDModiZMeLL5AdKJRP2aE8F4H33TZpB23l",
+  "verificado": "2026-11-30"
  },
  "940655758833365": {
   "cat": "iPhone",
@@ -47924,6 +48027,26 @@
   "ultima_coleta": "2026-11-08",
   "ultimo_ativo": "2026-11-08",
   "verificado": "2026-11-15"
+ },
+ "955216030892308": {
+  "cat": "iPhone",
+  "data_status": "2026-11-30",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-11-30",
+    2000
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "PC Gamer Completo i3 8GB + Monitor, Teclado e Mouse | Troca só por iPhone 13+",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Philipe Lima",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0yQ4ravNgEENxkFuJmtQzgDVAjbePRiD7CeQNb3bnNNomKD1QzC9mPY3wQJad6fmpl"
  },
  "956100703592485": {
   "cat": "TV",
