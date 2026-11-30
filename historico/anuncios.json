@@ -3402,11 +3402,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Marcus Vinicio De Souza Prado",
   "vendedor_desde": 2026,
   "vendedor_id": "61592287096701",
-  "verificado": "2026-11-18"
+  "verificado": "2026-11-30"
  },
  "1098524169282722": {
   "cat": "Videogame",
@@ -7557,11 +7557,11 @@
   "status": "ativo",
   "titulo": "Playstation 5 | VENDER RÁPIDO",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Matheus Hansen",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid02NHBWttTfypHLnVBttE34chgobvzpJwEqokHP7btnvvnnATrY1Vu4gaJb8q6NK1hfl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02NC4CsT5dys2ZbZSHyXASKbodG4n6Bk8aezKG7gGhotUXZx1ya6V9JDdUo76cEXEml",
+  "verificado": "2026-11-30"
  },
  "1134950759314825": {
   "cat": "iPhone",
@@ -10882,7 +10882,7 @@
   "verificado": "2026-11-21"
  },
  "1180638684296828": {
-  "data_status": "2026-11-18",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "",
   "precos": [
@@ -10892,13 +10892,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo tela iPhone 14 Pro original",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Maria De Jesus Silva de Sousa",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02faw2FcEGdGnLQyzZL8QLoQ8wg9pt9GEkzTcyxxcnG4R242qZo48kNotKKgGW2Svkl"
+  "vendedor_id": "pfbid02faw2FcEGdGnLQyzZL8QLoQ8wg9pt9GEkzTcyxxcnG4R242qZo48kNotKKgGW2Svkl",
+  "verificado": "2026-11-30"
  },
  "1182008770921941": {
   "cat": "Videogame",
@@ -11311,7 +11312,7 @@
  },
  "1289271233373380": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro",
   "precos": [
@@ -11321,13 +11322,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Apple iPhone 13 Pro Azul Sierra",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Pedro Henrique Menezes",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0wMtsRYfA6acfDJqbJxNuTSWbKjzZoBSKPp79CMH6UXcaq83qkYSemGPYx24s1Tn7l"
+  "vendedor_id": "pfbid0wMtsRYfA6acfDJqbJxNuTSWbKjzZoBSKPp79CMH6UXcaq83qkYSemGPYx24s1Tn7l",
+  "verificado": "2026-11-30"
  },
  "1289715879914817": {
   "cat": "iPhone",
@@ -18233,6 +18235,26 @@
   "vendedor_id": "pfbid032HGMtH4AcUiCVMqaoTJaTSKANkkRKwKeCMfLifrJiSucN8kEnpsmkgP5D8xadUeYl",
   "verificado": "2026-11-28"
  },
+ "1511348980907736": {
+  "cat": "iPhone",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-11-30",
+    4199
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "iPhone 16 pro max",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "Leon Cell",
+  "vendedor_desde": 2018,
+  "vendedor_id": "100028525752369"
+ },
  "1511359657494655": {
   "cat": "TV",
   "data_status": "2026-11-08",
@@ -20473,11 +20495,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 PRO MAX ORIGINAL",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Lucas Schiling",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0233VSjCSyv4Qk2aQKFr9GouXzCEFxGtHqQt5riGz7W3kMWH8MkzK1VFwmfFtF3zLkl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid022xN8hm4wvK4NrQVLJt3kGuhstnkQvE1KeQMbM11FY5wHPahb6VjSYodSaYbwAXqTl",
+  "verificado": "2026-11-30"
  },
  "1611388350643049": {
   "cat": "Galaxy",
@@ -31491,11 +31513,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max 256 todo original",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
   "vendedor_id": "100002272785443",
-  "verificado": "2026-11-18"
+  "verificado": "2026-11-30"
  },
  "1889808115542986": {
   "cat": "iPhone",
@@ -39413,7 +39435,7 @@
  },
  "2428201421047503": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro",
   "precos": [
@@ -39423,13 +39445,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 17 Pro 256gb Prata na GARANTIA ZERO BALA",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Emanuelle Carmo",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid02nXG9512tu32YdQEvyvNHpM67whdwd2kGkwSH6Pqv4YmhG2VKmzDPFaL2iPeb8z25l"
+  "vendedor_id": "pfbid02nS8q3ZeruGwViRkjwvvva2eieXTsysJy2eK4X4JLpcdBET4QXcKLzLKg7vsnmzfLl",
+  "verificado": "2026-11-30"
  },
  "2430952114105165": {
   "cat": "iPhone",
@@ -40911,11 +40934,11 @@
   "status": "ativo",
   "titulo": "✅IPHONE 13 IMPECÁVEL 🤩",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Marcus Vinicio De Souza Prado",
   "vendedor_desde": 2026,
   "vendedor_id": "61592287096701",
-  "verificado": "2026-11-18"
+  "verificado": "2026-11-30"
  },
  "2642252782887794": {
   "cat": "iPhone",
@@ -41606,16 +41629,21 @@
    [
     "2026-11-18",
     180
+   ],
+   [
+    "2026-11-30",
+    100
    ]
   ],
   "primeiro_visto": "2026-11-18",
   "status": "ativo",
   "titulo": "HD Xbox 360 original",
   "ultima_coleta": "2026-11-18",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Saulo S. de Figueirôa",
   "vendedor_desde": 2008,
-  "vendedor_id": "pfbid0bKuBFdZKvUxMFQE4CAmv2hVkADpdcaWXrDiQ3MwKhdHBPvQGMWpftuz3PisU7JRBl"
+  "vendedor_id": "pfbid02fGNai1Nrbi1NeijxmTXrrh4kTWPhanvpQjeoeTeNw4VkAsw5HKtfqbs6qH2CPeZsl",
+  "verificado": "2026-11-30"
  },
  "2830797323988970": {
   "cat": "iPhone",
@@ -45742,7 +45770,7 @@
  },
  "4144401282526467": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -45752,13 +45780,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 14 Pro Max 256GB",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "AppleCell AplleCell",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0Bam3DX55W9GPikFV8kTCcGreC4z5HhJbmY4MMbdi2nfNbpFAJBnFC6pHnbgNuRC5l"
+  "vendedor_id": "pfbid0Bam3DX55W9GPikFV8kTCcGreC4z5HhJbmY4MMbdi2nfNbpFAJBnFC6pHnbgNuRC5l",
+  "verificado": "2026-11-30"
  },
  "4183773748586612": {
   "cat": "iPhone",
