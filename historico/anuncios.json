@@ -481,6 +481,26 @@
   "vendedor_id": "100003217497644",
   "verificado": "2026-11-14"
  },
+ "1020405537019134": {
+  "cat": "Videogame",
+  "data_status": "2026-12-01",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-01",
+    1600
+   ]
+  ],
+  "primeiro_visto": "2026-12-01",
+  "status": "ativo",
+  "titulo": "Ps4",
+  "ultima_coleta": "2026-12-01",
+  "ultimo_ativo": "2026-12-01",
+  "vendedor": "Lucas Souza",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100003206094570"
+ },
  "1020763447703487": {
   "cat": "iPhone",
   "data_status": "2026-10-14",
@@ -10819,6 +10839,26 @@
   "vendedor_id": "100011319672308",
   "verificado": "2026-11-28"
  },
+ "1177332438163604": {
+  "cat": "Videogame",
+  "data_status": "2026-12-01",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-01",
+    2000
+   ]
+  ],
+  "primeiro_visto": "2026-12-01",
+  "status": "ativo",
+  "titulo": "PS4 1T de memória 2 controle e 4 jogos",
+  "ultima_coleta": "2026-12-01",
+  "ultimo_ativo": "2026-12-01",
+  "vendedor": "Eilane Marcela Mota de Mello",
+  "vendedor_desde": 2014,
+  "vendedor_id": "pfbid0kWXQA8VZDhY4HmvtT2JTu7Q4W94Ecr12iZ7CAWf7MmFxo9e28mFkjCaZjaHLjFhgl"
+ },
  "1177658301488625": {
   "cat": "iPhone",
   "data_status": "2026-12-01",
@@ -13124,11 +13164,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 pro 256",
   "ultima_coleta": "2026-10-16",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-12-01",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid09Ta5QujJJbfoNmYbHex8DHkAp7a3PqCZW6Nb7cCmsbcTNgxrMTKgzS1prycc2RrBl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02DDtUa9H6AAefpDKqgC3YmjgmSnEv3AGuZpTBbCxhmcfUQsw2kPd1T7xNS3gPMPFNl",
+  "verificado": "2026-12-01"
  },
  "1409400911273928": {
   "cat": "iPhone",
@@ -16777,7 +16817,7 @@
  },
  "1468157412074553": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-12-01",
   "local": "Palmas, TO",
   "mod": "iPhone 16 Pro",
   "precos": [
@@ -16787,13 +16827,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 16 Pro (Impecável)",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "AppleCell AplleCell",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0Bam3DX55W9GPikFV8kTCcGreC4z5HhJbmY4MMbdi2nfNbpFAJBnFC6pHnbgNuRC5l"
+  "vendedor_id": "pfbid02Es7up73fY3PyWcqFTUeYU1qdSf14FLvqfX9fVRvvarAJnDmui6SdWrjtMoDawr7Ql",
+  "verificado": "2026-12-01"
  },
  "1469317501230193": {
   "cat": "iPhone",
@@ -19062,6 +19103,26 @@
   "vendedor_id": "pfbid0379naYCP4BoajZyGkEU5tCzNbpqp6W74pcC4BSV4M4qbdaqm6nuB2wDYbvQs7MhEwl",
   "verificado": "2026-11-30"
  },
+ "1545959820690369": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-01",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-01",
+    135
+   ]
+  ],
+  "primeiro_visto": "2026-12-01",
+  "status": "ativo",
+  "titulo": "🎮 Controle Wireless DoubleShock 4 – Compatível com PS4 | Camuflado",
+  "ultima_coleta": "2026-12-01",
+  "ultimo_ativo": "2026-12-01",
+  "vendedor": "Marcelo Henrique",
+  "vendedor_desde": 2026,
+  "vendedor_id": "61589343698321"
+ },
  "1547737550526276": {
   "cat": "iPhone",
   "data_status": "2026-11-29",
@@ -20547,11 +20608,11 @@
   "status": "ativo",
   "titulo": "IPHONE 18 PRO MAX 256GB - ÚLTIMAS UNIDADES",
   "ultima_coleta": "2026-10-12",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-12-01",
   "vendedor": "Maysy Rodrigues",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid09wXdQnwby83jt4L5SQF9rF7KoJBC4fYUk66Lk4KUZ6538VmTB2DJLifLS9u69kdwl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02Dhr2a2VPpX16fMcGNrtRDkzf7biKJtfwRdnLa4JLCekKSi4QBGdABwm3z6ExTSFYl",
+  "verificado": "2026-12-01"
  },
  "1607873597184764": {
   "cat": "iPhone",
@@ -20747,6 +20808,26 @@
   "ultima_coleta": "2026-10-08",
   "ultimo_ativo": "2026-10-12",
   "verificado": "2026-10-16"
+ },
+ "1611935990952975": {
+  "cat": "Videogame",
+  "data_status": "2026-12-01",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-12-01",
+    4499
+   ]
+  ],
+  "primeiro_visto": "2026-12-01",
+  "status": "ativo",
+  "titulo": "Ps5",
+  "ultima_coleta": "2026-12-01",
+  "ultimo_ativo": "2026-12-01",
+  "vendedor": "Lucas Eduardo Araujo Carneiro",
+  "vendedor_desde": 2012,
+  "vendedor_id": "100003987744523"
  },
  "1612255937250910": {
   "cat": "iPhone",
@@ -21632,6 +21713,26 @@
   "vendedor_id": "pfbid02LkwZuAQqaWJNf8awgHauiQCNxDUaK4rcSY938rPNiJrbpvMFpUE77TJGxW6fuBhMl",
   "verificado": "2026-11-20"
  },
+ "1627776088358826": {
+  "cat": "Videogame",
+  "data_status": "2026-12-01",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-01",
+    2400
+   ]
+  ],
+  "primeiro_visto": "2026-12-01",
+  "status": "ativo",
+  "titulo": "Ps4 pro desbloqueado",
+  "ultima_coleta": "2026-12-01",
+  "ultimo_ativo": "2026-12-01",
+  "vendedor": "Pedro Henrique",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid02EFQcCbcG7qNQFSsGof2fqHbHY15XAj6TU93hfGvpRxhAyyMBtYWBbaFLFjzwEAvsl"
+ },
  "1628366265341835": {
   "cat": "iPhone",
   "data_status": "2026-10-08",
@@ -22484,7 +22585,7 @@
  },
  "1645279100314096": {
   "cat": "iPhone",
-  "data_status": "2026-11-10",
+  "data_status": "2026-12-01",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro Max",
   "precos": [
@@ -22494,14 +22595,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-10",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "IPHONE 15 PRO MAX 256GB",
   "ultima_coleta": "2026-11-10",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Zapcell Pmw",
   "vendedor_desde": 2026,
   "vendedor_id": "61592541595109",
-  "verificado": "2026-11-18"
+  "verificado": "2026-12-01"
  },
  "1645316030061932": {
   "data_status": "2026-11-12",
@@ -27676,11 +27777,11 @@
   "status": "ativo",
   "titulo": "Xbox 360 completo",
   "ultima_coleta": "2026-10-26",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-12-01",
   "vendedor": "Relmariaalvesgonsalves Alvesgonsalves",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid0tEiUnZC9mkGKExYGsPCEtt2yQhEUEh1ZLcdjwJc7sYxTNZfh5s7bY6KPk1mLvG8zl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02x12swnjwdCfYd5Ad6oCvdafuCtCtV2sz8eDpGGU6HCpoJt94rPkpTmjjhiQfbQwfl",
+  "verificado": "2026-12-01"
  },
  "1773108613789140": {
   "cat": "iPhone",
@@ -33133,11 +33234,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro max 256gb",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-12-01",
   "vendedor": "Dayany Garcia",
   "vendedor_desde": 2014,
   "vendedor_id": "100007544627441",
-  "verificado": "2026-11-18"
+  "verificado": "2026-12-01"
  },
  "1990453088294428": {
   "cat": "iPhone",
@@ -35127,10 +35228,11 @@
   "status": "ativo",
   "titulo": "📺 Smart TV TCL 65\" – Excelente estado!",
   "ultima_coleta": "2026-11-18",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-12-01",
   "vendedor": "Cristiano Mendes",
   "vendedor_desde": 2011,
-  "vendedor_id": "100002988458229"
+  "vendedor_id": "100002988458229",
+  "verificado": "2026-12-01"
  },
  "2139811873300292": {
   "cat": "TV",
@@ -43148,7 +43250,7 @@
  },
  "28932695393067371": {
   "cat": "TV",
-  "data_status": "2026-11-10",
+  "data_status": "2026-12-01",
   "local": "Palmas, TO",
   "mod": "TV 32 pol",
   "precos": [
@@ -43158,14 +43260,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-10",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo smartv 32 semi nova completa",
   "ultima_coleta": "2026-11-10",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Lucas Guilherme",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid0WMusvj3S8tA61TU6NF48MwasuutjDxxNf5vQgbotGoLWwZrfFxmFScGNVMYXDsGGl",
-  "verificado": "2026-11-18"
+  "verificado": "2026-12-01"
  },
  "2895855640782744": {
   "cat": "Videogame",
@@ -44852,11 +44954,11 @@
   "status": "ativo",
   "titulo": "S25 ultra 256gb",
   "ultima_coleta": "2026-10-12",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-12-01",
   "vendedor": "Victor Lucas",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid056y6z92az5Vu5qC3CzVyJNsh37WpdhbCXJFFWDrzhLjU8AzXeQbaBfk6S8SHZvuWl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid028sHW9NaNqjMVcXRJ5donC3Na9ECLqxdTR5ybjj3ZaWyHTNpNbxZJP4ty5LxkBLhVl",
+  "verificado": "2026-12-01"
  },
  "3238399176348910": {
   "cat": "Videogame",
@@ -46047,7 +46149,7 @@
  },
  "4014140062214041": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-12-01",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro",
   "precos": [
@@ -46057,13 +46159,34 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPHONE 14 PRO",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Isac Novais",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid02S8QbM991Zn7EDqq5d1LpBjYUbqaKEmC9zJDFzSifk7z1CbDwHJRYbFBUrscjHMitl"
+  "vendedor_id": "pfbid02S8QbM991Zn7EDqq5d1LpBjYUbqaKEmC9zJDFzSifk7z1CbDwHJRYbFBUrscjHMitl",
+  "verificado": "2026-12-01"
+ },
+ "40306534555661124": {
+  "cat": "iPhone",
+  "data_status": "2026-12-01",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "iPhone 14",
+  "precos": [
+   [
+    "2026-12-01",
+    2300
+   ]
+  ],
+  "primeiro_visto": "2026-12-01",
+  "status": "ativo",
+  "titulo": "Iphone 14",
+  "ultima_coleta": "2026-12-01",
+  "ultimo_ativo": "2026-12-01",
+  "vendedor": "Rogerio Britto",
+  "vendedor_desde": 2014,
+  "vendedor_id": "100008308830091"
  },
  "4050646071904695": {
   "cat": "TV",
