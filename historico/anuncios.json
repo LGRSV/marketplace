@@ -2362,11 +2362,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 | 128GB",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Félix Emanuel",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid0F4ucnf5uv6Qf8iaf5sAkYi7RwP73hPMguL4ZwfGUBMNAdzETvcuncPDSH7aSin4El",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02JqE1wtdhmnV9fQSsF5RujVqFAF6ckEpWZu2PEXY24npXm2ZuBkPFxAaAynwNGXS5l",
+  "verificado": "2026-11-30"
  },
  "1085168931221680": {
   "cat": "iPhone",
@@ -3452,11 +3452,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 15 Pro 128GB",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Victoria Pinheiro",
   "vendedor_desde": 2013,
   "vendedor_id": "100006904834500",
-  "verificado": "2026-11-18"
+  "verificado": "2026-11-30"
  },
  "1099038806461410": {
   "data_status": "2026-11-18",
@@ -19520,7 +19520,7 @@
  },
  "1577963367697448": {
   "cat": "iPhone",
-  "data_status": "2026-11-05",
+  "data_status": "2026-11-30",
   "local": "Paraíso do Tocantins, TO",
   "mod": "iPhone 13 Pro",
   "precos": [
@@ -19538,14 +19538,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-05",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 13 Pro 128 gb",
   "ultima_coleta": "2026-11-05",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Philipe Lima",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid033ZJNQxCHY3ergeLTMZFES6Erieax3WcbKg3KmBNDNFGonFKQiTh4W2JUU3gqXyWcl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid033FWZmbJW5b7JXYj4DUEr4GjJ8qAWzpPR3BHMrT9WBmUwbXhoqa9tBvqqqtp2eejHl",
+  "verificado": "2026-11-30"
  },
  "1582047430613326": {
   "cat": "iPhone",
@@ -20433,11 +20433,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Iandro De Medeiros",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0vKwRhWwzGFATDGbtkH3ShKeZTFjzHKWqJGpVZDTamYtEHDzP3Ri4doC2pbYT48EQl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid0vEp7g5ZxGMwdd8gecmFoaDfqQmonQ7K1bC8esid1jdrkQoDLARo2E7EncRPcE4GNl",
+  "verificado": "2026-11-30"
  },
  "1607477900850505": {
   "cat": "iPhone",
@@ -35255,11 +35255,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max 1TB Branco",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Wilma Marcondes",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0hQeaH1iGifCyyvNvDPvmm7BhgjKvaduuHSGnXxKSSrUmaPTCLsomKoQCh6kHMGmtl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid0hKXGFaLEijEMX6xoLSL8AeDTH6bup8LRxdpX759sLcEWrxtoXTdtd6mEq5fsQgmhl",
+  "verificado": "2026-11-30"
  },
  "2157796041814440": {
   "cat": "iPhone",
@@ -42697,11 +42697,11 @@
   "status": "ativo",
   "titulo": "Xbox 360",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Gabriel Almeida Malta",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid0v7ve9zHgJWSmqwkMmUJ8Ci1gghYYFgMfKNECvHjHAFP85vhjt83ayVwAMpaKuo2Xl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02ytF3KDqUA62wddq9vXc7Gonp1oF8a2kWrDEXx37dk2GhgnTHYozJH7n8UmwJw7qsl",
+  "verificado": "2026-11-30"
  },
  "28867275929605045": {
   "cat": "iPhone",
@@ -45107,11 +45107,11 @@
   "status": "ativo",
   "titulo": "PS4 Slim desbloqueado com GoldenHen, acompanha 02 controles",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Dhiogo Alves",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0VbgZKt1oz1aPzr4VehpAXKWxZ9BwXNKSsXWRjSorAeWeN53vYwsiEZ6Pxo9jC1Nwl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid0VWZFJSdmzAhvPefF7peUXMmWkyUPAekjg5hUcYrNwPa71VtgN8sFBZTSUupnTxe3l",
+  "verificado": "2026-11-30"
  },
  "3565060247005106": {
   "cat": "iPhone",
@@ -46892,17 +46892,21 @@
    [
     "2026-10-31",
     1450
+   ],
+   [
+    "2026-11-30",
+    500
    ]
   ],
   "primeiro_visto": "2026-10-31",
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Gabriella Rocha",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid021PiPShBjaUPjWCpqU7xqaJaMAEkjvdkjhxB7QQTHkf6JGaaKoiTyDHaa9MXzFi7Nl",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid021nYbyuNuQE8SHoZxeUNQnUEvCNtcC9bsX2efuhinbRwo5kSeMQZmh6RmkUDZvnSyl",
+  "verificado": "2026-11-30"
  },
  "4578796915729280": {
   "cat": "iPhone",
@@ -47091,6 +47095,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid0b1LSVD2hpinPvXHGmKpkg1ZrfU56jcjmWBNxkCP4GMbQfjP2Hwu9sAxPRumgNBMFl",
   "verificado": "2026-11-21"
+ },
+ "4644660535768305": {
+  "cat": "Videogame",
+  "data_status": "2026-11-30",
+  "local": "Palmas, TO",
+  "mod": "Nintendo Switch",
+  "precos": [
+   [
+    "2026-11-30",
+    2900
+   ]
+  ],
+  "primeiro_visto": "2026-11-30",
+  "status": "ativo",
+  "titulo": "Nintendo Switch Oled Original Japonês",
+  "ultima_coleta": "2026-11-30",
+  "ultimo_ativo": "2026-11-30",
+  "vendedor": "John Telles",
+  "vendedor_desde": 2021,
+  "vendedor_id": "pfbid02nBW6csoGBEQKUS9gM9xLfL9Ckpj1Pz8LVMj4f5U7QT8uGCVVEXFocyfsYS4pTyAPl"
  },
  "4650066755225140": {
   "cat": "Jogos e acessórios",
@@ -48153,7 +48177,7 @@
  },
  "919950284417252": {
   "cat": "TV",
-  "data_status": "2026-11-10",
+  "data_status": "2026-11-30",
   "local": "Palmas, TO",
   "mod": "TV 32 pol",
   "precos": [
@@ -48163,14 +48187,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-10",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo TV smart fit 32 polegadas",
   "ultima_coleta": "2026-11-10",
   "ultimo_ativo": "2026-11-18",
   "vendedor": "Fabricio Silva",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid035c1uJqdQugiXbP5DfgmTrTpNrbcQV1gXzcXYHg16ktwAGy2N2azvPvmxyzTihGgEl",
-  "verificado": "2026-11-18"
+  "verificado": "2026-11-30"
  },
  "924336583948330": {
   "cat": "iPhone",
@@ -49148,11 +49172,11 @@
   "status": "ativo",
   "titulo": "Transforme sua tv em Smart TV",
   "ultima_coleta": "2026-11-11",
-  "ultimo_ativo": "2026-11-18",
+  "ultimo_ativo": "2026-11-30",
   "vendedor": "Wanessa",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02nxVMw41wCBsxjob6oUrWhTGYyjWDK8dbtA7Bk3u4m2u71ADxZaTwDtWa1Nus7q38l",
-  "verificado": "2026-11-18"
+  "vendedor_id": "pfbid02nsN3ucduCDxyEY4ojpx8C9iTcuWV1Vka3f9jGEnTqZ5kEv5joRmhifwqXN7d2hYjl",
+  "verificado": "2026-11-30"
  },
  "971124269388751": {
   "cat": "Videogame",
