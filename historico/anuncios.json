@@ -7599,10 +7599,11 @@
   "status": "ativo",
   "titulo": "PlayStation 5 slim completo",
   "ultima_coleta": "2026-11-19",
-  "ultimo_ativo": "2026-11-19",
+  "ultimo_ativo": "2026-12-02",
   "vendedor": "Jessica Monteiro",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0rGGH3PsSgW9CxLeHBy9HVB315Rj8iTVt1zpwFNtyNtu171FcRmCkr6dbdcfnrix5l"
+  "vendedor_id": "pfbid02v2agCdREXynnHqpwURGfbR6Gfm3FdXguh8m3efXUZHfcFBoSkQgMTeftusVfNvHCl",
+  "verificado": "2026-12-02"
  },
  "1134933732354552": {
   "cat": "Videogame",
@@ -41406,11 +41407,11 @@
   "status": "ativo",
   "titulo": "Capinha Silicone bordô iPhone 18 e 17 Pro max",
   "ultima_coleta": "2026-11-06",
-  "ultimo_ativo": "2026-11-19",
+  "ultimo_ativo": "2026-12-02",
   "vendedor": "Emanuelle Carmo",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid02nM78mrmA5Uq2JkyMn8Usanp5teBuH2DhHkMzuEApfTwiJ7eXTGdcc1bkp9Tyq54tl",
-  "verificado": "2026-11-19"
+  "vendedor_id": "pfbid02nFypkRP85fzDrn7jsXgnPR5DgygmpJycmea9b3nDEDSKMe6PRG3FZDEfMLLPXzjSl",
+  "verificado": "2026-12-02"
  },
  "2550563728768618": {
   "cat": "iPhone",
@@ -44611,7 +44612,7 @@
   "cat": "iPhone",
   "data_status": "2026-12-02",
   "local": "Palmas, TO",
-  "mod": "iPhone 13",
+  "mod": "iPhone 13 Pro Max",
   "precos": [
    [
     "2026-12-02",
