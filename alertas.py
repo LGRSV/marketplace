@@ -14,6 +14,7 @@ AQUI = Path(__file__).resolve().parent
 CFG = AQUI / "dados" / "alertas.json"           # {"destino": "...@s.whatsapp.net"}
 ESTADO = AQUI / "dados" / "alertas_estado.json"
 ZAP = Path.home() / "whatsapp-mcp" / "whatsapp_web.py"
+AVISO = Path.home() / "whatsapp-mcp" / "aviso.py"   # 03/12: envio pelo número do Jarvis
 DB = Path.home() / "whatsapp-mcp" / "whatsapp-bridge" / "store" / "messages.db"
 DESCONTO, PISO, LUCRO_MIN, DIAS, MAX_POR_RODADA, AMOSTRA_MIN = 0.82, 0.45, 150, 2, 5, 5
 RISCO = re.compile(r"pe[cç]as?\b|defeito|quebrad|trincad|n[aã]o liga|icloud|bloquead|sucata|troco|troca|compro|procuro|aluguel|capa\b|carregador|controle\b", re.I)
@@ -155,7 +156,8 @@ def main():
     enviados = 0
     for c in novos + de_grupos:
         msg = texto_grupo(c) if "grupo" in c else texto(c, hoje)
-        r = subprocess.run([sys.executable, str(ZAP), "enviar", destino, msg], cwd=ZAP.parent, capture_output=True, text=True, encoding="utf-8")
+        # 03/12/2026: pedido do João - os alertas saem pelo número do Jarvis (aviso.py, ponte 8081) para o WhatsApp dele
+        r = subprocess.run([sys.executable, str(AVISO), "\U0001F6D2 " + msg], cwd=AVISO.parent, capture_output=True, text=True, encoding="utf-8")
         if r.returncode == 0:
             estado["enviados"][c["id"]] = datetime.now().isoformat(timespec="minutes")
             enviados += 1
