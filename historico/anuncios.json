@@ -8828,6 +8828,26 @@
   "vendedor_desde": 2017,
   "vendedor_id": "pfbid0M8gNu4uA9qkfvm1xncmuu7P68h2QRTuf2wXEX3FRByDckUbYL9xKJuuF4JfA9Ls4l"
  },
+ "1143419748682017": {
+  "cat": "iPhone",
+  "data_status": "2026-12-05",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-05",
+    1900
+   ]
+  ],
+  "primeiro_visto": "2026-12-05",
+  "status": "ativo",
+  "titulo": "iPhone 13",
+  "ultima_coleta": "2026-12-05",
+  "ultimo_ativo": "2026-12-05",
+  "vendedor": "Gabrielly Alves",
+  "vendedor_desde": 2017,
+  "vendedor_id": "100022970284091"
+ },
  "1143615888186882": {
   "cat": "iPhone",
   "data_status": "2026-11-09",
@@ -10038,6 +10058,26 @@
   "vendedor_id": "100003505150456",
   "verificado": "2026-12-01"
  },
+ "1160858673567597": {
+  "cat": "iPhone",
+  "data_status": "2026-12-05",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15",
+  "precos": [
+   [
+    "2026-12-05",
+    2650
+   ]
+  ],
+  "primeiro_visto": "2026-12-05",
+  "status": "ativo",
+  "titulo": "Troco ou vendo iPhone 15 128gb por s23 ultra ou s24 ultra ou s25 normal",
+  "ultima_coleta": "2026-12-05",
+  "ultimo_ativo": "2026-12-05",
+  "vendedor": "Davi Mendes",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid034ymUMpM7XGyDSg4DrY3FXqsKbdhDo8cZSScu4aGUrh2pFKMUVajenGUVKdWLNiN3l"
+ },
  "1161029196874932": {
   "cat": "Videogame",
   "data_status": "2026-11-02",
@@ -10760,10 +10800,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128",
   "ultima_coleta": "2026-11-20",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
-  "vendedor_id": "100002272785443"
+  "vendedor_id": "100002272785443",
+  "verificado": "2026-12-05"
  },
  "1171406618904021": {
   "cat": "Videogame",
@@ -10784,6 +10825,26 @@
   "vendedor": "Dhiogo Alves",
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid02ZGrvqXmtHrprHTQX6DucR1RU56xcCtpinHJzFAMx5bEFUskKiNWiTggpDpepn4aFl"
+ },
+ "1171500395232719": {
+  "cat": "iPhone",
+  "data_status": "2026-12-05",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-05",
+    2400
+   ]
+  ],
+  "primeiro_visto": "2026-12-05",
+  "status": "ativo",
+  "titulo": "iPhone 13 256GB | Caixa original | Bateria 88% | todo original.",
+  "ultima_coleta": "2026-12-05",
+  "ultimo_ativo": "2026-12-05",
+  "vendedor": "Tatiany Guida",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid0K7AzUsvTwYJ7CKuiUBVcYKogn9vYgWTAW28CVRrApmqrrGeKqsuA4d3Uo1M9QaKZl"
  },
  "1172287898483824": {
   "cat": "Videogame",
@@ -23093,11 +23154,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 PRO 256GB - TODO ORIGINAL",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid02ZHBuYuQ7Ecv5ZEJMGmQqJTpqAt8x9FaK1a5Toc5be8fGDdPoWseg1xgKKiavZtKYl",
-  "verificado": "2026-11-20"
+  "vendedor_id": "pfbid02ZVyTArDYy8cez3ij9ewvSdtBYQy5VgNsEF6Ue54ggM1oEB3q7PnmRempFb8t6Q3vl",
+  "verificado": "2026-12-05"
  },
  "1636542594633780": {
   "cat": "Jogos e acessórios",
@@ -27902,7 +27963,7 @@
  },
  "1747083776357036": {
   "cat": "iPhone",
-  "data_status": "2026-11-20",
+  "data_status": "2026-12-05",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -27912,13 +27973,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-20",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 14 (Muito Novo)",
   "ultima_coleta": "2026-11-20",
   "ultimo_ativo": "2026-11-20",
   "vendedor": "AppleCell AplleCell",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0BQc2vNoLgburZybU2YeFK25QqCMFQcaCD8xPe913MWo2q62gSSxu8QBjEeF8CkBXl"
+  "vendedor_id": "pfbid02EzmRnU5PijwC4D8tMQGcTaqoLe1dSXMeLMKPwSn6QdTFkQzN73BRLG1nAtrfF83el",
+  "verificado": "2026-12-05"
  },
  "1747412206330974": {
   "cat": "iPhone",
@@ -32706,7 +32768,7 @@
  },
  "1867350427585855": {
   "cat": "iPhone",
-  "data_status": "2026-11-13",
+  "data_status": "2026-12-05",
   "local": "Palmas, TO",
   "mod": "iPhone 16",
   "precos": [
@@ -32716,14 +32778,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-13",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 16 128GB | Todo original!",
   "ultima_coleta": "2026-11-13",
   "ultimo_ativo": "2026-11-20",
   "vendedor": "Nayara Cristiane",
   "vendedor_desde": 2016,
   "vendedor_id": "pfbid0w7bC2GCr3NX61F5hkSExKHaTBeNy3z79Mh5WpkGpK4nshNAAkEhaVgXD7L4ZJeegl",
-  "verificado": "2026-11-20"
+  "verificado": "2026-12-05"
  },
  "1868212657713990": {
   "cat": "iPhone",
@@ -33741,11 +33803,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128g todo original",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "Murilo Melo",
   "vendedor_desde": 2024,
   "vendedor_id": "61556933757419",
-  "verificado": "2026-11-20"
+  "verificado": "2026-12-05"
  },
  "1909477403766268": {
   "cat": "iPhone",
@@ -33959,6 +34021,26 @@
   "vendedor_desde": 2024,
   "vendedor_id": "pfbid02hK5nwqVg4La1PsFeJzfcboWBS4gLH6BcmH63Phv7aSAT1tW1yBAsW6cJw6T9YxKdl"
  },
+ "1928047911510416": {
+  "cat": "iPhone",
+  "data_status": "2026-12-05",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-05",
+    1700
+   ]
+  ],
+  "primeiro_visto": "2026-12-05",
+  "status": "ativo",
+  "titulo": "Iphone 13 128gb",
+  "ultima_coleta": "2026-12-05",
+  "ultimo_ativo": "2026-12-05",
+  "vendedor": "João Vitor Sousa",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100002312378738"
+ },
  "1928163864815564": {
   "cat": "iPhone",
   "data_status": "2026-11-29",
@@ -34000,6 +34082,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "pfbid0f7raKRQbcipFhyjFNZZf77nzmgaVQgCPPfJ3oQQQV8dWqT7AV9g3AtBoS4YDzvTEl",
   "verificado": "2026-11-30"
+ },
+ "1929739781786391": {
+  "cat": "iPhone",
+  "data_status": "2026-12-05",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-05",
+    1550
+   ]
+  ],
+  "primeiro_visto": "2026-12-05",
+  "status": "ativo",
+  "titulo": "iPhone 13",
+  "ultima_coleta": "2026-12-05",
+  "ultimo_ativo": "2026-12-05",
+  "vendedor": "Ozklautau Pa",
+  "vendedor_desde": 2023,
+  "vendedor_id": "pfbid07BSFoBRyegon8m6wCzBjRzWBdXPu9pXTTE12XQS1sbpHMTSAmxT15Nab84jrpn2Tl"
  },
  "1929857024859285": {
   "cat": "iPhone",
@@ -37564,6 +37666,26 @@
   "vendedor_id": "pfbid02Nm1mYPyGyEp6zSwp4eWCe1yqi4jx3EbvXoj8kJriPfPgyK7MGK2Ls4HpS7ejTQiGl",
   "verificado": "2026-10-29"
  },
+ "2182072442680779": {
+  "cat": "iPhone",
+  "data_status": "2026-12-05",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-05",
+    1900
+   ]
+  ],
+  "primeiro_visto": "2026-12-05",
+  "status": "ativo",
+  "titulo": "iPhone 13 128GB",
+  "ultima_coleta": "2026-12-05",
+  "ultimo_ativo": "2026-12-05",
+  "vendedor": "Wellikson Darli",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100003116679948"
+ },
  "2182796305606124": {
   "data_status": "2026-10-19",
   "local": "Porto Nacional, TO",
@@ -40002,11 +40124,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro 128 gb",
   "ultima_coleta": "2026-11-02",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "Guilherme Pimenta",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02Nn88D4k9gKczh2CEGwY4YPv6SzEX79yJN6KUwN7JKBMPPYWgcshzwN43bsDga5Efl",
-  "verificado": "2026-11-20"
+  "vendedor_id": "pfbid0JyCcyKU21hLMdmbfo4B5C9w59pCnSYZvahMrabdvJjRvEehTPkR8ZaUmaoawTgurl",
+  "verificado": "2026-12-05"
  },
  "2316306638774568": {
   "cat": "Videogame",
@@ -45116,11 +45238,11 @@
   "status": "ativo",
   "titulo": "iPhone 14",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02D8kSvZVNcLSz9LaFkL7zFBXYYG8wtDmHQo4o9gNXKR2zfkfPimW9cJgB8gByzvoVl",
-  "verificado": "2026-11-20"
+  "vendedor_id": "pfbid02DMXzYWJpLkv5oM7oW3xDKyDLr5ka5qfsFnouNPbEvBmrGaRCpVh5wah6vgWT4TpLl",
+  "verificado": "2026-12-05"
  },
  "28997684469902542": {
   "cat": "iPhone",
@@ -45397,10 +45519,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max 256",
   "ultima_coleta": "2026-11-20",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
-  "vendedor_id": "100002272785443"
+  "vendedor_id": "100002272785443",
+  "verificado": "2026-12-05"
  },
  "29190509117277993": {
   "cat": "Videogame",
@@ -48637,11 +48760,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 13 Pro Max",
   "ultima_coleta": "2026-10-13",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "Tales Suellem",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0g4g3GLcFao3yaiRvSom5N89b5ZWi1bYqcoThNdMSqtmDjNu8Daci8ubFrGTGRJMml",
-  "verificado": "2026-11-20"
+  "vendedor_id": "pfbid02k8uJ4xMXAeyXvqKm3uvnvB6L9iNmcYScdY1EfBrchp73kkUtLKvfT5Tzjor4bMrxl",
+  "verificado": "2026-12-05"
  },
  "4412908892352681": {
   "cat": "iPhone",
@@ -49077,11 +49200,11 @@
   "status": "ativo",
   "titulo": "Iphone 16 pro max",
   "ultima_coleta": "2026-10-14",
-  "ultimo_ativo": "2026-11-20",
+  "ultimo_ativo": "2026-12-05",
   "vendedor": "Maria Luziê",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0318KFsN9Yvdofe4ogmiiKrtY28S6fgGhfbUr8QKAvr35HPQJEMin4jwqVh2sJfu8Dl",
-  "verificado": "2026-11-20"
+  "vendedor_id": "pfbid0wKPkdcsRFvbrXHbgFVUsZdB9RfQYtUxQyRMEf6LSrtxKekCo1KvWZFwvPEHfVfmzl",
+  "verificado": "2026-12-05"
  },
  "4551156861880351": {
   "data_status": "2026-12-01",
