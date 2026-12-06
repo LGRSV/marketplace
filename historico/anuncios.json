@@ -295,6 +295,25 @@
   "vendedor_id": "100007820882927",
   "verificado": "2026-12-04"
  },
+ "1009325908400747": {
+  "data_status": "2026-12-06",
+  "local": "Monte do Carmo, TO",
+  "mod": "",
+  "precos": [
+   [
+    "2026-12-06",
+    2500
+   ]
+  ],
+  "primeiro_visto": "2026-12-06",
+  "status": "ativo",
+  "titulo": "PlayStation 5",
+  "ultima_coleta": "2026-12-06",
+  "ultimo_ativo": "2026-12-06",
+  "vendedor": "Ane Isabelle",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid04tRHr35nQuNLTAwk6RVx1AkHKniLkX1bsbRtahdyU6pPVroGxSJyHrr6aPsGP4Evl"
+ },
  "1010038678792812": {
   "cat": "iPhone",
   "data_status": "2026-10-30",
@@ -5286,6 +5305,26 @@
   "vendedor_id": "61552595517620",
   "verificado": "2026-10-26"
  },
+ "1114488984968927": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-06",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-06",
+    380
+   ]
+  ],
+  "primeiro_visto": "2026-12-06",
+  "status": "ativo",
+  "titulo": "Hd 1 tera ja com destrava para qualquer xbox 360 e mais 20 jogos",
+  "ultima_coleta": "2026-12-06",
+  "ultimo_ativo": "2026-12-06",
+  "vendedor": "Leandro Sousa Galvao de Oliveira",
+  "vendedor_desde": 2026,
+  "vendedor_id": "61596036497945"
+ },
  "1115033988059370": {
   "cat": "Videogame",
   "data_status": "2026-10-31",
@@ -8164,7 +8203,7 @@
  },
  "1136724039003998": {
   "cat": "iPhone",
-  "data_status": "2026-11-07",
+  "data_status": "2026-12-06",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro Max",
   "precos": [
@@ -8178,14 +8217,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-07",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPHONE 17 PRO MAX 256GB - IMPECÁVEL",
   "ultima_coleta": "2026-11-07",
   "ultimo_ativo": "2026-11-21",
   "vendedor": "João Vittor Parente",
   "vendedor_desde": 2015,
   "vendedor_id": "100008821351970",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "1136795395626591": {
   "cat": "iPhone",
@@ -12652,7 +12691,7 @@
  },
  "1339191625951846": {
   "cat": "iPhone",
-  "data_status": "2026-10-14",
+  "data_status": "2026-12-06",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro",
   "precos": [
@@ -12662,14 +12701,14 @@
    ]
   ],
   "primeiro_visto": "2026-10-14",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPHONE 15 PRO 256GB AZUL 87%",
   "ultima_coleta": "2026-10-14",
   "ultimo_ativo": "2026-11-21",
   "vendedor": "Jackson Ferreira",
   "vendedor_desde": 2014,
   "vendedor_id": "100007476306466",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "1341310575732822": {
   "cat": "Videogame",
@@ -16597,11 +16636,11 @@
   "status": "ativo",
   "titulo": "VENDO IPHONE 13 ROSE TROCO POR OUTRO MODELO!",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-11-21",
+  "ultimo_ativo": "2026-12-06",
   "vendedor": "Pablo Douglas Sousa",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid025uvqsL5gK9FupT6WZk97AFZDGURxSwFcdeCrkyNqCPZSL3hsm2txqJ7NonWGzvC6l",
-  "verificado": "2026-11-21"
+  "vendedor_id": "pfbid025xZPC8dPDwoKrusQng6189jxpyFSjwWw1mjrorFxnk3KUWbyb5QkD26gCvTiy3hMl",
+  "verificado": "2026-12-06"
  },
  "1447923357276687": {
   "cat": "iPhone",
@@ -23162,11 +23201,11 @@
   "status": "ativo",
   "titulo": "✅IPHONE 13, FUNCIONANDO TUDO PERFEITAMENTE🤩",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-11-21",
+  "ultimo_ativo": "2026-12-06",
   "vendedor": "Marcus Vinicio De Souza Prado",
   "vendedor_desde": 2026,
   "vendedor_id": "61592287096701",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "1625895249312339": {
   "cat": "iPhone",
@@ -28026,11 +28065,11 @@
   "status": "ativo",
   "titulo": "Playstation Portal",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-21",
+  "ultimo_ativo": "2026-12-06",
   "vendedor": "Bruno Pires",
   "vendedor_desde": 2012,
   "vendedor_id": "100003910474624",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "1718250396526903": {
   "cat": "iPhone",
@@ -30916,6 +30955,26 @@
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456"
+ },
+ "1797123214915421": {
+  "cat": "Videogame",
+  "data_status": "2026-12-06",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-12-06",
+    4500
+   ]
+  ],
+  "primeiro_visto": "2026-12-06",
+  "status": "ativo",
+  "titulo": "Ps5 slim",
+  "ultima_coleta": "2026-12-06",
+  "ultimo_ativo": "2026-12-06",
+  "vendedor": "Vinicius Sousa",
+  "vendedor_desde": 2023,
+  "vendedor_id": "pfbid02xWJcakVFJdiGDw3rkcRgHkG7PEeYdybskaq8f3Ck3k23QqzyWtkQHmvHAHMvU2nhl"
  },
  "1797166174885136": {
   "cat": "iPhone",
@@ -39716,11 +39775,11 @@
   "status": "ativo",
   "titulo": "IPhone 14 pro zero",
   "ultima_coleta": "2026-11-14",
-  "ultimo_ativo": "2026-11-21",
+  "ultimo_ativo": "2026-12-06",
   "vendedor": "Markes Torres",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid02mhryksHCnczyGc5Fi1PsjEp16psLywWPeY36EiKDYQvVjyq2o9fD7muL3hpjKTKwl",
-  "verificado": "2026-11-21"
+  "vendedor_id": "pfbid0iAEWTr4XVNesG1idSkWHnrH8y38RArhaEzZ5FHfLg7oqRVYwdKa5Scc9Tg87eWV4l",
+  "verificado": "2026-12-06"
  },
  "2214747639416511": {
   "cat": "iPhone",
@@ -39965,7 +40024,7 @@
  },
  "2231838284041467": {
   "cat": "iPhone",
-  "data_status": "2026-11-08",
+  "data_status": "2026-12-06",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro Max",
   "precos": [
@@ -39979,14 +40038,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-08",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPHONE 17 PRO MAX 256 - IMPECÁVEL",
   "ultima_coleta": "2026-11-08",
   "ultimo_ativo": "2026-11-21",
   "vendedor": "Thielssy Santana",
   "vendedor_desde": 2016,
   "vendedor_id": "pfbid0d4A1YUYQ3sop7ZGk4Ti117fPLPhRXc88yktdbidMqrtCDedWYS8baoB9eCGFKWaJl",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "2233696387491944": {
   "cat": "iPhone",
@@ -40538,6 +40597,26 @@
   "vendedor_desde": 2010,
   "vendedor_id": "pfbid02ziikXXovUrf3zzs8aUAVQfoVX2CSr1muuRiAk6U5yayUXmic4Vr1XgLi9KkTkwWml",
   "verificado": "2026-11-10"
+ },
+ "2264565234105845": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-06",
+  "local": "Porto Nacional, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-06",
+    120
+   ]
+  ],
+  "primeiro_visto": "2026-12-06",
+  "status": "ativo",
+  "titulo": "Jogo PS5 God of War Ragnarok Edição de Lançamento",
+  "ultima_coleta": "2026-12-06",
+  "ultimo_ativo": "2026-12-06",
+  "vendedor": "Wallyson Rodrigues",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid02aUDcBhBgkzRqENxSWSAYMrNXiMwmzB7y6i8h7uTTvQNj3BZNgB93FrFQt3dCLFPSl"
  },
  "2266067143936463": {
   "cat": "iPhone",
@@ -44352,11 +44431,11 @@
   "status": "ativo",
   "titulo": "iPhone 13",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-11-21",
+  "ultimo_ativo": "2026-12-06",
   "vendedor": "Nayara Ferreira Dos Reis",
   "vendedor_desde": 2018,
   "vendedor_id": "100028332965940",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "2591386288030559": {
   "cat": "iPhone",
@@ -46278,7 +46357,7 @@
  },
  "2885180328513049": {
   "cat": "iPhone",
-  "data_status": "2026-10-20",
+  "data_status": "2026-12-06",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -46288,14 +46367,14 @@
    ]
   ],
   "primeiro_visto": "2026-10-20",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPhone 14 Pro Max de 128 gigas",
   "ultima_coleta": "2026-10-20",
   "ultimo_ativo": "2026-11-21",
   "vendedor": "Fernanda Rayane",
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid02RqaynX57ZZ5ZGKY63wpruwLcYEpzEea3o8s9CzUN8fqBsmPCMi1puYAG19gQ12Srl",
-  "verificado": "2026-11-21"
+  "verificado": "2026-12-06"
  },
  "2885622611814054": {
   "cat": "iPhone",
@@ -46430,7 +46509,7 @@
  },
  "28881475464827763": {
   "cat": "iPhone",
-  "data_status": "2026-11-21",
+  "data_status": "2026-12-06",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro Max",
   "precos": [
@@ -46440,13 +46519,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-21",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 15 Pro Max – 256 GB Preto",
   "ultima_coleta": "2026-11-21",
   "ultimo_ativo": "2026-11-21",
   "vendedor": "Marcos Vinicius",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid024gqHfPkPwhVPLxsuorpMgpJsFURukgP1T6odMNAZgjtSUcf2uGkzNcbiwk2jV5fQl"
+  "vendedor_id": "pfbid024gqHfPkPwhVPLxsuorpMgpJsFURukgP1T6odMNAZgjtSUcf2uGkzNcbiwk2jV5fQl",
+  "verificado": "2026-12-06"
  },
  "28884649227843282": {
   "cat": "iPhone",
@@ -47650,6 +47730,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "pfbid02cTeGoBNPXn4JVGqMcK6kDciiCv3DMvTZHJGPYyEWPSugiVUhCXmQnLUvnHXfiPWal",
   "verificado": "2026-11-18"
+ },
+ "29755717360689681": {
+  "cat": "Videogame",
+  "data_status": "2026-12-06",
+  "local": "Palmas, TO",
+  "mod": "Xbox Series S",
+  "precos": [
+   [
+    "2026-12-06",
+    2500
+   ]
+  ],
+  "primeiro_visto": "2026-12-06",
+  "status": "ativo",
+  "titulo": "Xbox series s troco por pc",
+  "ultima_coleta": "2026-12-06",
+  "ultimo_ativo": "2026-12-06",
+  "vendedor": "Wk Campos",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0MNfRgbYRDYjSj3u3FmmKz7WVAMD2yHtoTg6gFRKuT66koHM3TSvpTExPuRrpFKySl"
  },
  "29775119112174583": {
   "cat": "iPhone",
@@ -50979,6 +51079,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid079TNfybkMLZhFYgDSp3dc5JEc4CkhsDoeuMyZkVhNu9pQRpXLgWuxatWoWqyqCRbl",
   "verificado": "2026-11-08"
+ },
+ "4597156710551091": {
+  "cat": "Videogame",
+  "data_status": "2026-12-06",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-12-06",
+    4000
+   ]
+  ],
+  "primeiro_visto": "2026-12-06",
+  "status": "ativo",
+  "titulo": "Playstation 5",
+  "ultima_coleta": "2026-12-06",
+  "ultimo_ativo": "2026-12-06",
+  "vendedor": "Jhemerson Kayone",
+  "vendedor_desde": 2019,
+  "vendedor_id": "pfbid0MWdoC9zs9YwNfp5wESvEMNcGp4GvccgugXZxvnVHDqm9MmRviaN35YKVNAnVc6cLl"
  },
  "4605339386378316": {
   "cat": "iPhone",
