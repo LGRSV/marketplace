@@ -6184,7 +6184,7 @@
  },
  "1121909464179906": {
   "cat": "Videogame",
-  "data_status": "2026-11-28",
+  "data_status": "2026-12-08",
   "local": "Palmas, TO",
   "mod": "Nintendo Switch",
   "precos": [
@@ -6194,13 +6194,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-28",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Nintendo Switch",
   "ultima_coleta": "2026-11-28",
   "ultimo_ativo": "2026-11-28",
   "vendedor": "Will Lorram",
   "vendedor_desde": 2022,
-  "vendedor_id": "100080504358373"
+  "vendedor_id": "100080504358373",
+  "verificado": "2026-12-08"
  },
  "1122090427031962": {
   "cat": "iPhone",
@@ -10398,11 +10399,11 @@
   "status": "ativo",
   "titulo": "iPhone 16",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Silva Arruda",
   "vendedor_desde": 2017,
   "vendedor_id": "pfbid0PCbLeqEoLexaqXqwwrkFSKV5yhvBke6ASspJSmXdRAALS5hxKbtccqaDNdndzkg1l",
-  "verificado": "2026-11-28"
+  "verificado": "2026-12-08"
  },
  "1158213683610102": {
   "cat": "Videogame",
@@ -11592,10 +11593,11 @@
   "status": "ativo",
   "titulo": "PS5 na caixa",
   "ultima_coleta": "2026-11-28",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Samuel Nascimento Marques",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid026ap4VqATD49fnHAcy5M9ynEYviMWPfndT2QDiLefSYBySft2DeeiqBcfcjYN8X7Vl"
+  "vendedor_id": "pfbid02pWNxk2LuSA59wWu49R3oZWNPBZMqMoqjnHcWB1cTyyRqFfhRMLWitCzRyz4CWEZl",
+  "verificado": "2026-12-08"
  },
  "1176000148412732": {
   "cat": "iPhone",
@@ -13049,11 +13051,11 @@
   "status": "ativo",
   "titulo": "Xbox seris s",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Real Outfit",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02ATnV5KvBeb2bj1fer8F3xohtjRz5etbe8mrjswJzJMQtoR3UMZMSQDJxwTxFXcBql",
-  "verificado": "2026-11-28"
+  "vendedor_id": "pfbid06hUoYEn5M3mz6fVHuvgtGypmiDbYNL2Ui8zGST7q9JT1WhkVNiGdU1AUrYGnATiJl",
+  "verificado": "2026-12-08"
  },
  "1338826528256305": {
   "cat": "iPhone",
@@ -14524,6 +14526,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "61592287096701",
   "verificado": "2026-11-29"
+ },
+ "1409169587752726": {
+  "cat": "iPhone",
+  "data_status": "2026-12-08",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-08",
+    1900
+   ]
+  ],
+  "primeiro_visto": "2026-12-08",
+  "status": "ativo",
+  "titulo": "Vendo IPhone 13",
+  "ultima_coleta": "2026-12-08",
+  "ultimo_ativo": "2026-12-08",
+  "vendedor": "Milla Martins",
+  "vendedor_desde": 2019,
+  "vendedor_id": "pfbid0oWpz2homT8rKLuVY4yhAi8Z8ujCU8Fj5P1XnWHqScHKJmERzYU77ow87hFBb2g6Al"
  },
  "1409243877492732": {
   "cat": "iPhone",
@@ -18588,7 +18610,7 @@
  },
  "1469370405352058": {
   "cat": "iPhone",
-  "data_status": "2026-11-28",
+  "data_status": "2026-12-08",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro",
   "precos": [
@@ -18598,13 +18620,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-28",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "📱 IPHONE 14 PRO – 128GB – ROXO",
   "ultima_coleta": "2026-11-28",
   "ultimo_ativo": "2026-11-28",
   "vendedor": "Marcos Vinicius",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid0381oyxds1LbAxrWKcMwh7qfZrD2gqBRHGfDnZaRppwDh23HMH5rtiEzrK76tUgzNyl"
+  "vendedor_id": "pfbid0381oyxds1LbAxrWKcMwh7qfZrD2gqBRHGfDnZaRppwDh23HMH5rtiEzrK76tUgzNyl",
+  "verificado": "2026-12-08"
  },
  "1469428598613212": {
   "cat": "iPhone",
@@ -21053,16 +21076,21 @@
    [
     "2026-11-28",
     2000
+   ],
+   [
+    "2026-12-08",
+    1850
    ]
   ],
   "primeiro_visto": "2026-11-28",
   "status": "ativo",
   "titulo": "SSD 2TB Ps5 Controle Ps5 Base controle Ps5",
   "ultima_coleta": "2026-11-28",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Gustavo Felipe",
   "vendedor_desde": 2011,
-  "vendedor_id": "100002933754559"
+  "vendedor_id": "100002933754559",
+  "verificado": "2026-12-08"
  },
  "1539729191257498": {
   "cat": "iPhone",
@@ -27563,6 +27591,26 @@
   "vendedor_desde": 2024,
   "vendedor_id": "pfbid02RJabDE1zjeLkZV7a7RQYPrYidxzyoQwgefZZ1qD2YDiaUsm4ijqmqdoHss621CFRl",
   "verificado": "2026-11-30"
+ },
+ "1687479949500156": {
+  "cat": "iPhone",
+  "data_status": "2026-12-08",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15 Pro",
+  "precos": [
+   [
+    "2026-12-08",
+    3800
+   ]
+  ],
+  "primeiro_visto": "2026-12-08",
+  "status": "ativo",
+  "titulo": "iPhone 15 Pro de 1 Tera",
+  "ultima_coleta": "2026-12-08",
+  "ultimo_ativo": "2026-12-08",
+  "vendedor": "AppleCell AplleCell",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid0BGyEaABJ43WYtg1PazSCU75KAAqzqYx8rdxoLgT2EyA1JqE9RJRdq9Wzdge7ZieGl"
  },
  "1688053489662530": {
   "cat": "iPhone",
@@ -35297,24 +35345,28 @@
  },
  "1883913559631438": {
   "cat": "Videogame",
-  "data_status": "2026-11-15",
+  "data_status": "2026-12-08",
   "local": "Palmas, TO",
   "mod": "Nintendo Switch",
   "precos": [
    [
     "2026-11-15",
     200
+   ],
+   [
+    "2026-12-08",
+    150
    ]
   ],
   "primeiro_visto": "2026-11-15",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Teclado Mecânico Gamer Redragon Kumara RGB (Switch Brown) - NOVO NA CAIXA",
   "ultima_coleta": "2026-11-15",
   "ultimo_ativo": "2026-11-28",
   "vendedor": "Framon Marcelino",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid029kwVuXeUSPwb9D1oUFCckCMjt88ErgzDgsKG5444T1ejP3knuG9W56HiQjVpFovAl",
-  "verificado": "2026-11-28"
+  "vendedor_id": "pfbid029r5XZ7SBz9yXaTMaxJVWJLcLYvLHppiXqAhJNUqKyJE2JRPuBQjKBpiJf1uR3PCHl",
+  "verificado": "2026-12-08"
  },
  "1885144752910884": {
   "cat": "iPhone",
@@ -43802,11 +43854,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 16 E 128 gigas",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Laços Maria",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0dAbbww1qRYGFcaKFHVP6TXXW17PqhDXraiBatWMYuL66R6TJhEA6MR9JvDcaKkzfl",
-  "verificado": "2026-11-28"
+  "vendedor_id": "pfbid02hCD33td5eFieVRWXucgENwFVAP7YPv9aX6PfeCuSPCUyxmrQQLddpG4oPjZS1uibl",
+  "verificado": "2026-12-08"
  },
  "2377115253025834": {
   "cat": "iPhone",
@@ -53445,11 +53497,11 @@
   "status": "ativo",
   "titulo": "Iphone 15 pro max",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Henrique Silva",
   "vendedor_desde": 2012,
   "vendedor_id": "100004835192394",
-  "verificado": "2026-11-28"
+  "verificado": "2026-12-08"
  },
  "4889783264582180": {
   "cat": "iPhone",
@@ -53596,11 +53648,11 @@
   "status": "ativo",
   "titulo": "Nintendo switch",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-28",
+  "ultimo_ativo": "2026-12-08",
   "vendedor": "Bonny Rocha",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid061Prq37aZHxxggWY9uC92BtYnF4qoRwwbhPgjp1e2vBYrFs4b65iQKRzjQruict5l",
-  "verificado": "2026-11-28"
+  "vendedor_id": "pfbid066XtUcuJ7EFbyJnmMn5s8gnNesJGoFre5vuFAu72P5D2LPbR9QHCSYXF3YJTdQDxl",
+  "verificado": "2026-12-08"
  },
  "846396438536675": {
   "cat": "iPhone",
