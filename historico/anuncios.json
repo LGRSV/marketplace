@@ -7656,7 +7656,7 @@
  },
  "1131248106170042": {
   "cat": "Videogame",
-  "data_status": "2026-11-09",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "Xbox One",
   "precos": [
@@ -7666,14 +7666,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-09",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Xbox One com controle e memória de 1 terá",
   "ultima_coleta": "2026-11-09",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Claudson Fernandes Silva",
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid02J2NbrUaBpfxZo6VwSzKQ8je6pT1y93r6XA9xYUnQMrtcL7w2CgRfmuUooeyUicozl",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1131274963021349": {
   "cat": "iPhone",
@@ -14276,11 +14276,11 @@
   "status": "ativo",
   "titulo": "📱 VENDO iPHONE 14 PRO MAX – 256 GB 🍎",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Willian Mateus",
   "vendedor_desde": 2010,
   "vendedor_id": "100000525212045",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1393577532926589": {
   "cat": "TV",
@@ -20789,10 +20789,11 @@
   "status": "ativo",
   "titulo": "Xbox one fat",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Gabriel Lopes",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid02ZpKRSFXz4DciuR88Lg67PKYGgp9hyEj2rCax4BZkRM4Q3u5wLjsir8VjKRsQcw3Al"
+  "vendedor_id": "pfbid02ZpKRSFXz4DciuR88Lg67PKYGgp9hyEj2rCax4BZkRM4Q3u5wLjsir8VjKRsQcw3Al",
+  "verificado": "2026-12-09"
  },
  "1508497597225107": {
   "data_status": "2026-10-16",
@@ -20848,6 +20849,26 @@
   "vendedor": "Isaque Amir",
   "vendedor_desde": 2012,
   "vendedor_id": "100004907190006"
+ },
+ "1509191751080341": {
+  "cat": "iPhone",
+  "data_status": "2026-12-09",
+  "local": "Palmas, TO",
+  "mod": "iPhone 18 Pro Max",
+  "precos": [
+   [
+    "2026-12-09",
+    9399
+   ]
+  ],
+  "primeiro_visto": "2026-12-09",
+  "status": "ativo",
+  "titulo": "iPhone 18 Pro max",
+  "ultima_coleta": "2026-12-09",
+  "ultimo_ativo": "2026-12-09",
+  "vendedor": "Edilene Donato",
+  "vendedor_desde": 2015,
+  "vendedor_id": "pfbid0m7NFd8efmBAGSxgazGNuMkeLBXgNv8eFsFB7trNBuQt1KLwkinNuB9Jmetrkuv3ol"
  },
  "1509304130880887": {
   "data_status": "2026-10-08",
@@ -22790,7 +22811,7 @@
  },
  "1593635312524552": {
   "cat": "iPhone",
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -22800,13 +22821,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Vendo ou troco iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Vinicius Sousa",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid0thNPiroS6BLVuawyFuvkk5yhEV26SWcQveVehGJzX8USsVzB6S7pHkE9TfhX3hZZl"
+  "vendedor_id": "pfbid0thNPiroS6BLVuawyFuvkk5yhEV26SWcQveVehGJzX8USsVzB6S7pHkE9TfhX3hZZl",
+  "verificado": "2026-12-09"
  },
  "1594226135031554": {
   "cat": "iPhone",
@@ -25666,11 +25688,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13PRO 128GB",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Brwno Rykardo",
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid02M2EbqtUHwkEXa4rw5QLi5sgDR8XkZsR5XJRuq5Rm2Cqjz42AsWqKA6ejJBduELwdl",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1647267756731853": {
   "cat": "Videogame",
@@ -29836,10 +29858,11 @@
   "status": "ativo",
   "titulo": "Vendo televisão smart 32 polegadas com defeito na tela",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Felipy Noleto",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0EytciBpZ1TzUgFb8HJKUDw5Qv275nLae6N8wFkpU3ueuZgYaBCE4PNxABbcGdag2l"
+  "vendedor_id": "pfbid0EytciBpZ1TzUgFb8HJKUDw5Qv275nLae6N8wFkpU3ueuZgYaBCE4PNxABbcGdag2l",
+  "verificado": "2026-12-09"
  },
  "1720689689580884": {
   "cat": "TV",
@@ -43487,11 +43510,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 128g",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Maykon Pereira",
   "vendedor_desde": 2011,
   "vendedor_id": "100002658278662",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "2303682420477244": {
   "cat": "iPhone",
@@ -54030,11 +54053,11 @@
   "status": "ativo",
   "titulo": "✅IPHONE 14 PRO, CELULAR IMPECÁVEL 🤩",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Marcus Vinicio De Souza Prado",
   "vendedor_desde": 2026,
   "vendedor_id": "61592287096701",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "4589963964582356": {
   "cat": "iPhone",
@@ -57018,7 +57041,7 @@
  },
  "994575256577852": {
   "cat": "iPhone",
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -57028,13 +57051,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 14 - 256Gb",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Daniel Gois",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid02fdEQpiXov8SQPpmRA4kddq2RXfx6G4kjfx7RiBzzWjHaFYP1HGpacqb76HPqtvLkl"
+  "vendedor_id": "pfbid02fdEQpiXov8SQPpmRA4kddq2RXfx6G4kjfx7RiBzzWjHaFYP1HGpacqb76HPqtvLkl",
+  "verificado": "2026-12-09"
  },
  "997394286758155": {
   "cat": "Videogame",
