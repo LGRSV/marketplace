@@ -20568,6 +20568,23 @@
   "vendedor_id": "pfbid023DfAeV8QHVYrfq4s5SPAdnJ6JUhzEmSWD1QtrQuGoF3zLtCBbPhBR5Zt98wQgu2El",
   "verificado": "2026-12-07"
  },
+ "1501528315252781": {
+  "cat": "iPhone",
+  "data_status": "2026-12-09",
+  "local": "Palmas, TO",
+  "mod": "iPhone 14 Pro Max",
+  "precos": [
+   [
+    "2026-12-09",
+    3600
+   ]
+  ],
+  "primeiro_visto": "2026-12-09",
+  "status": "ativo",
+  "titulo": "iPhone 14 Pro Max - Todo Original",
+  "ultima_coleta": "2026-12-09",
+  "ultimo_ativo": "2026-12-09"
+ },
  "1501766608446847": {
   "cat": "iPhone",
   "data_status": "2026-11-29",
@@ -28567,11 +28584,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 14 Pro",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Victor Rodrigues Carvalho",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid02tnq1xXzuEpbM9ny9jX42i1RE3tYQEfvU94zc3h1X1tgrnwoBw2ozUhjvERsG1S1Ml",
-  "verificado": "2026-11-29"
+  "vendedor_id": "pfbid02tsy3c7ncna4c3bVADzaDBtrkThDoegaa2k4hZaDWt7VPjw8dvfAagWhdnhpjF9BDl",
+  "verificado": "2026-12-09"
  },
  "1692121585665795": {
   "cat": "iPhone",
@@ -31398,6 +31415,23 @@
   "vendedor_id": "100003217497644",
   "verificado": "2026-12-04"
  },
+ "1768227968156669": {
+  "cat": "iPhone",
+  "data_status": "2026-12-09",
+  "local": "Palmas, TO",
+  "mod": "iPhone 14 Pro Max",
+  "precos": [
+   [
+    "2026-12-09",
+    2700
+   ]
+  ],
+  "primeiro_visto": "2026-12-09",
+  "status": "ativo",
+  "titulo": "Troco iPhone 14 Pro Max 256gb",
+  "ultima_coleta": "2026-12-09",
+  "ultimo_ativo": "2026-12-09"
+ },
  "1768811140993449": {
   "cat": "iPhone",
   "data_status": "2026-11-10",
@@ -32974,7 +33008,7 @@
  },
  "1801525484486045": {
   "cat": "iPhone",
-  "data_status": "2026-11-16",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Air",
   "precos": [
@@ -32984,14 +33018,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-16",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 17 Air",
   "ultima_coleta": "2026-11-16",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Dhone Milton",
   "vendedor_desde": 2013,
   "vendedor_id": "100005712154354",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1802008521009499": {
   "cat": "iPhone",
@@ -35876,7 +35910,7 @@
   "verificado": "2026-12-02"
  },
  "1870473990751525": {
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-09",
   "local": "Monte do Carmo, TO",
   "mod": "",
   "precos": [
@@ -35886,13 +35920,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 16 pro max 256gb",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Ilana Maria Oliveira",
   "vendedor_desde": 2013,
-  "vendedor_id": "100005231490541"
+  "vendedor_id": "100005231490541",
+  "verificado": "2026-12-09"
  },
  "1872327597257887": {
   "cat": "iPhone",
@@ -37403,11 +37438,11 @@
   "status": "ativo",
   "titulo": "Tv Toshiba 43 pegadas smart nova",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Wender Maciel",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0nxiSGJEpSNdDrp7Wx3Py8cmF9QAqecbZdJMhK9tkLaJrfBdrMpd1jKXeZEmxNb9xl",
-  "verificado": "2026-11-29"
+  "vendedor_id": "pfbid0o3rTut2Xz5jpSP59wZDtiu7QxjxyhmeWr6712rpj1LP5UrQkWLRbmJnacJj3gkiRl",
+  "verificado": "2026-12-09"
  },
  "1951580492494442": {
   "cat": "iPhone",
@@ -41691,7 +41726,7 @@
  },
  "2205677766687685": {
   "cat": "iPhone",
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "iPhone 16 Pro Max",
   "precos": [
@@ -41701,13 +41736,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 16 pro max 256gb",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Mirelly Oliveira",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0ZvyqpbqJH6cZpTfuQyGrBXgmqwwZSoGb9Re7kVRH7gaGwUiaRLa4ofJ9jDzWNGShl"
+  "vendedor_id": "pfbid02dsZaerYqgGSQDd4C4sebGDUsTkajjLy8ZSHUoecsdhNfQFKu9bF123bW9kD2aqScl",
+  "verificado": "2026-12-09"
  },
  "2205701213711568": {
   "cat": "iPhone",
@@ -43939,11 +43975,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 Pro Max pra vender Rápido",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Rogger Carvalho",
   "vendedor_desde": 2015,
   "vendedor_id": "100010420839529",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "2332680354200448": {
   "cat": "iPhone",
@@ -45970,11 +46006,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 256gb 100%",
   "ultima_coleta": "2026-10-13",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Davyd Freitas",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0WhMN4oPKPLNsBJZ7k4D8byWvqYxYVj5v8bNrPAfyKB1zcHVzZYsRQNtD8CQ9H3J2l",
-  "verificado": "2026-11-29"
+  "vendedor_id": "pfbid0WhN5gwnzw5Q2XoHtu6mTbC4CaCwn4AAnhP3XF7ZXLpSUwNNRi99nsu6FbWdkUw8Ql",
+  "verificado": "2026-12-09"
  },
  "2503233617158665": {
   "cat": "TV",
@@ -47937,11 +47973,11 @@
   "status": "ativo",
   "titulo": "IPhone 14 Pro 128g sem defeitos",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Murilo Melo",
   "vendedor_desde": 2024,
   "vendedor_id": "61556933757419",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "2718175305602273": {
   "cat": "Galaxy",
@@ -48230,11 +48266,11 @@
   "status": "ativo",
   "titulo": "Ps4 fat 500GB",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Joao Gabriel",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02VGuLgBUUzLzXB2WEv68rPPV95hmQjjStmULNPhaP8pz4ni2XuUSNDTrDok4eFK77l",
-  "verificado": "2026-11-29"
+  "vendedor_id": "pfbid0RLSeqx4dsJksEv3S84j83uwvF1bchq9H6D4xqqQMBQLUKijysaqVfvzpZSE8D9Utl",
+  "verificado": "2026-12-09"
  },
  "2823366398476468": {
   "cat": "iPhone",
@@ -49744,7 +49780,7 @@
  },
  "2919530995096994": {
   "cat": "iPhone",
-  "data_status": "2026-10-13",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "iPhone 15",
   "precos": [
@@ -49754,14 +49790,14 @@
    ]
   ],
   "primeiro_visto": "2026-10-13",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "IPHONE 15 128GB - TODO ORIGINAL",
   "ultima_coleta": "2026-10-13",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid02ZYUwVdTZbtZuAYpTJDNBkJHL9JxMqfF3VJNcBBstSoN3sTWm3fYe3577Uoc2D8x4l",
-  "verificado": "2026-11-29"
+  "vendedor_id": "pfbid0Vc2FfQ3iUsZeVqWMkBBYFuQ1XTiw98rVjJNsTNaNoEvamaG3GvNKcah9PzwhLPfil",
+  "verificado": "2026-12-09"
  },
  "29197743043153600": {
   "cat": "iPhone",
