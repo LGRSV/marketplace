@@ -18692,10 +18692,11 @@
   "status": "ativo",
   "titulo": "Iphone 16 Pro Max 256GB (Leia)",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Lucas Vinicius",
   "vendedor_desde": 2014,
-  "vendedor_id": "100004530466142"
+  "vendedor_id": "100004530466142",
+  "verificado": "2026-12-09"
  },
  "1464294552298695": {
   "cat": "Videogame",
@@ -18775,10 +18776,11 @@
   "status": "ativo",
   "titulo": "Xbox 360",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Gabriel Almeida Malta",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid0v2oL8YueJZizCJYBgzdNzRzdWp2AGi7yKHC8cuKNKn9SznGnAzQEL6FMGpBkxXsDl"
+  "vendedor_id": "pfbid0v2oL8YueJZizCJYBgzdNzRzdWp2AGi7yKHC8cuKNKn9SznGnAzQEL6FMGpBkxXsDl",
+  "verificado": "2026-12-09"
  },
  "1466240915608011": {
   "cat": "iPhone",
@@ -21737,6 +21739,26 @@
   "vendedor_id": "pfbid02RREgLmP3J3EUCY5rRjTC7FG5QQSiA18ni1quuUNDqkx6zbwY86r5StSdLQGxaw3Al",
   "verificado": "2026-12-06"
  },
+ "1544014934453763": {
+  "cat": "Galaxy",
+  "data_status": "2026-12-09",
+  "local": "Palmas, TO",
+  "mod": "Galaxy S25 Ultra",
+  "precos": [
+   [
+    "2026-12-09",
+    4867
+   ]
+  ],
+  "primeiro_visto": "2026-12-09",
+  "status": "ativo",
+  "titulo": "S25 ultra 512gb",
+  "ultima_coleta": "2026-12-09",
+  "ultimo_ativo": "2026-12-09",
+  "vendedor": "Emanuel Dos Santos",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid02YUMACqcJxGL44XMWNfSQVTF1L2wb1vLDYKmYVzfT2T4E44sSQeArtPJCCF3UsJuXl"
+ },
  "1544317414401687": {
   "cat": "iPhone",
   "data_status": "2026-10-15",
@@ -22232,11 +22254,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 PRO MAX 256GB",
   "ultima_coleta": "2026-10-12",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Bruno Souza",
   "vendedor_desde": 2014,
   "vendedor_id": "100005462988687",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1570648594864636": {
   "cat": "iPhone",
@@ -31184,11 +31206,11 @@
   "status": "ativo",
   "titulo": "Xbox one s",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Victor Santos",
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid02nbJrL7mjCwSJsHQPdSGtsxashsjW1fzU6EVPF9rw3X1eFvedYDqUMjw6dPXykJr3l",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1763768648622801": {
   "cat": "iPhone",
@@ -31307,11 +31329,11 @@
   "status": "ativo",
   "titulo": "Suporte para controle de Ps5 Máscara One",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Teixeira Daniel",
   "vendedor_desde": 2020,
   "vendedor_id": "pfbid02MxJ2LD4jVKCt3nVqL9vwb545VMSrwQoB1qtS8iNxtePtimKfZyjjAwFwTtsJBc2Ll",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1765800128040898": {
   "cat": "iPhone",
@@ -32463,11 +32485,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 pro max lacrado",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid02Cv5xJdyd9zfVcH51aFvkaPMhD6fvVWg1aZchrEZ77koWFm9bGVfbjAwJB8nPCEHRl",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "1792569525282788": {
   "cat": "TV",
@@ -42156,23 +42178,28 @@
  },
  "2221533942135325": {
   "cat": "iPhone",
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-09",
   "local": "Paraíso do Tocantins, TO",
   "mod": "iPhone 16 Pro Max",
   "precos": [
    [
     "2026-11-29",
     4100
+   ],
+   [
+    "2026-12-09",
+    4050
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 16 pro Max 256gb trincado desert",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Sergio Maggi",
   "vendedor_desde": 2015,
-  "vendedor_id": "100009146585961"
+  "vendedor_id": "100009146585961",
+  "verificado": "2026-12-09"
  },
  "2224722278445274": {
   "cat": "iPhone",
@@ -44896,10 +44923,11 @@
   "status": "ativo",
   "titulo": "Iphone 16 pro Max",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Gabriel Lucas Martins",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0hqfRboijRuxCru2B3K79iVjfUQECWnT9oB7JfzytSJdFyiu2BmgPgVC9A3gQcgnLl"
+  "vendedor_id": "pfbid0hqfRboijRuxCru2B3K79iVjfUQECWnT9oB7JfzytSJdFyiu2BmgPgVC9A3gQcgnLl",
+  "verificado": "2026-12-09"
  },
  "2375347872873019": {
   "cat": "TV",
@@ -47730,11 +47758,11 @@
   "status": "ativo",
   "titulo": "Televisão esmart 43 polegadas",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-11-29",
+  "ultimo_ativo": "2026-12-09",
   "vendedor": "Sara Lps",
   "vendedor_desde": 2024,
   "vendedor_id": "pfbid02WNFC8xrsHNX934FiMfSdyMEuUNpQYYTTYQHLT5of2JTvcgMuCyUyMhGbBSkNSCu3l",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "2657130041395669": {
   "cat": "iPhone",
@@ -53164,7 +53192,7 @@
  },
  "4116299458678448": {
   "cat": "Jogos e acessórios",
-  "data_status": "2026-10-16",
+  "data_status": "2026-12-09",
   "local": "Palmas, TO",
   "mod": "Jogos e acessórios",
   "precos": [
@@ -53174,14 +53202,14 @@
    ]
   ],
   "primeiro_visto": "2026-10-16",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Painel de Tv",
   "ultima_coleta": "2026-10-16",
   "ultimo_ativo": "2026-11-29",
   "vendedor": "Maria Eduarda Borges",
   "vendedor_desde": 2014,
   "vendedor_id": "pfbid02bZEEakYqi7L78FsgXtqJ6NBrs42uNK2gJrbwFyhNdWPWVV9nZcxm8VF7cqeHeTakl",
-  "verificado": "2026-11-29"
+  "verificado": "2026-12-09"
  },
  "4120635388230773": {
   "cat": "iPhone",
