@@ -3390,6 +3390,26 @@
   "vendedor_id": "pfbid0236n4fFJQ7rhNE5P2UJUDf3eUWEBdWvnHgUbfieUagEiS2YUU2kSt9YXPfbRpmLosl",
   "verificado": "2026-12-06"
  },
+ "1095397640183712": {
+  "cat": "iPhone",
+  "data_status": "2026-12-10",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15 Pro Max",
+  "precos": [
+   [
+    "2026-12-10",
+    3749
+   ]
+  ],
+  "primeiro_visto": "2026-12-10",
+  "status": "ativo",
+  "titulo": "iPhone 15 pro Max sem dethales",
+  "ultima_coleta": "2026-12-10",
+  "ultimo_ativo": "2026-12-10",
+  "vendedor": "James Mark",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100002272785443"
+ },
  "1095688736621028": {
   "cat": "iPhone",
   "data_status": "2026-11-01",
@@ -9014,6 +9034,25 @@
   "vendedor_id": "pfbid0CVrAtAHEF7wwioxhoTgBmRaQZQahg4z3YNPx12ZqxLHumUK2HuKcq2LtkrPCxVkfl",
   "verificado": "2026-12-09"
  },
+ "1141585538713319": {
+  "data_status": "2026-12-10",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "",
+  "precos": [
+   [
+    "2026-12-10",
+    100
+   ]
+  ],
+  "primeiro_visto": "2026-12-10",
+  "status": "ativo",
+  "titulo": "Capinha iPhone 14/15 pro",
+  "ultima_coleta": "2026-12-10",
+  "ultimo_ativo": "2026-12-10",
+  "vendedor": "Alyne Eric",
+  "vendedor_desde": 2014,
+  "vendedor_id": "pfbid0SW3YEdtEN9wHKg8YqVeS6Y5bgQXomJGVqJ5GBu93EfjsSHCNfByRbsE8yczNkAPTl"
+ },
  "1141689294995159": {
   "cat": "iPhone",
   "data_status": "2026-11-17",
@@ -9852,6 +9891,25 @@
   "vendedor_id": "pfbid0pK283KJXbZ2PXTBCBCxzkcVQ3beA9aaDJTbh3NMyM4GYLMpB4w8YfeBgWya8Jzz2l",
   "verificado": "2026-12-01"
  },
+ "1149696807977316": {
+  "data_status": "2026-12-10",
+  "local": "Palmas, TO",
+  "mod": "",
+  "precos": [
+   [
+    "2026-12-10",
+    35
+   ]
+  ],
+  "primeiro_visto": "2026-12-10",
+  "status": "ativo",
+  "titulo": "Capinha iPhone 15 Pro Max com Suporte MagSafe (Azul-clara)",
+  "ultima_coleta": "2026-12-10",
+  "ultimo_ativo": "2026-12-10",
+  "vendedor": "Ana Macedo",
+  "vendedor_desde": 2019,
+  "vendedor_id": "pfbid02dygNPujXBk3px4oWzg93pG1AomZwAby7fv9pwjzyBPMiVnWUTmsKGH6XXwhyTCAwl"
+ },
  "1149946757566411": {
   "cat": "iPhone",
   "data_status": "2026-11-12",
@@ -10252,11 +10310,11 @@
   "status": "ativo",
   "titulo": "2026 iPhone 16",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "José Silva",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02FUiojhozWD5UQQje1Wcgngy3HdARkzB16YvP3krAqvN35XPNXgt1dMNNSZHTiixKl",
-  "verificado": "2026-11-30"
+  "vendedor_id": "pfbid0C2DeU7yMCqijcaWvPA3bNe5kijoD7XV6BsoiePkBr29mWRtWnnYWzP7t8RN5GQbAl",
+  "verificado": "2026-12-10"
  },
  "1154500470384150": {
   "cat": "iPhone",
@@ -10905,6 +10963,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
   "verificado": "2026-12-08"
+ },
+ "1162342676657644": {
+  "cat": "iPhone",
+  "data_status": "2026-12-10",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15",
+  "precos": [
+   [
+    "2026-12-10",
+    2550
+   ]
+  ],
+  "primeiro_visto": "2026-12-10",
+  "status": "ativo",
+  "titulo": "iPhone 15 128gb",
+  "ultima_coleta": "2026-12-10",
+  "ultimo_ativo": "2026-12-10",
+  "vendedor": "Thiago Melo Leal",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid037NaRPHjUCEyScjbY17CJoSHoWnGznbPXs8JGLbsTRgo8r9P6ScKUuYm4GVqDmaAPl"
  },
  "1162417276741017": {
   "cat": "iPhone",
@@ -27774,11 +27852,11 @@
   "status": "ativo",
   "titulo": "IPHONE 15 128GB SEMI NOVOS",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Brwno Rykardo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0GzdtN5GjGtPFFEP84dZT7sPckTGB9WidM2L1RzuGdaEkvWKxThZPrYc9DcUvmwX8l",
-  "verificado": "2026-11-30"
+  "vendedor_id": "pfbid02LwDdCKzGg9uMUEva7pLiVjb6HPNgkSYZ1PBVFatkpFQzJRxqWVBMEeW1FHFuo7J9l",
+  "verificado": "2026-12-10"
  },
  "1675101610994721": {
   "cat": "iPhone",
@@ -29499,10 +29577,11 @@
   "status": "ativo",
   "titulo": "SUA TV VIRA XBOX COM O FIRE TV STICK 4K COM CONTROLE POR VOZ ALEXA APP OFICIAL",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
-  "vendedor_id": "100078381526916"
+  "vendedor_id": "100078381526916",
+  "verificado": "2026-12-10"
  },
  "1701462845009046": {
   "cat": "iPhone",
@@ -35851,10 +35930,11 @@
   "status": "ativo",
   "titulo": "Capa de iPhone 13 i 14",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Poliana Pereira da Silva",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid03Wh8vD1VzKJWf2Vz5riTEi2XaeMYHk4LvbNRa7Qu2wCQipGNLjn8oyMxXbFWrizel"
+  "vendedor_id": "pfbid03bqAZnoDY3nmkeb1bAEMkXAh4Ncv7ZXivW9CcPugvFRNU5KFft2paWvUhcBoeVp7l",
+  "verificado": "2026-12-10"
  },
  "1853011882805518": {
   "cat": "iPhone",
@@ -37858,11 +37938,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128gb",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "William Nascimento",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0f7raKRQbcipFhyjFNZZf77nzmgaVQgCPPfJ3oQQQV8dWqT7AV9g3AtBoS4YDzvTEl",
-  "verificado": "2026-11-30"
+  "vendedor_id": "pfbid02j4SK9g891tjdkYprvFdBDQTsGt2KCTjs4Mou3tAv5XChJBDNqFDwqWHAxu2ddXsAl",
+  "verificado": "2026-12-10"
  },
  "1929739781786391": {
   "cat": "iPhone",
@@ -42168,6 +42248,26 @@
   "vendedor_id": "pfbid0H8HQLSJTTTsfexBAJQp6weiSB13Sy97rQwVcnybvuQvDeSZWJ8pZhfaWK1GRBercl",
   "verificado": "2026-12-04"
  },
+ "2197362618320089": {
+  "cat": "iPhone",
+  "data_status": "2026-12-10",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15",
+  "precos": [
+   [
+    "2026-12-10",
+    3150
+   ]
+  ],
+  "primeiro_visto": "2026-12-10",
+  "status": "ativo",
+  "titulo": "Vendo iPhone 15 128GB Semi Novo com CAIXA",
+  "ultima_coleta": "2026-12-10",
+  "ultimo_ativo": "2026-12-10",
+  "vendedor": "Marcos Paulo",
+  "vendedor_desde": 2019,
+  "vendedor_id": "pfbid02S1DFhujZr2AVPvYfphPomdXhPz4RrRxNwRt6TX1LLpY9tfVKjLVHncLhcq1iwoxAl"
+ },
  "2197626717799986": {
   "cat": "iPhone",
   "data_status": "2026-11-04",
@@ -45126,10 +45226,11 @@
   "status": "ativo",
   "titulo": "Xbox one",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Romulo Azevedo",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid02Mq61wJXotr3Gsu2isvtCfdpYPco2yj3d9Kj3Jt8d2tRmMTLTYywsNUxKwD3ygBy5l"
+  "vendedor_id": "pfbid0HtdL757xmnBRFcz6VXKphDE5SyXgh7Qk9xVVKghm1vA85FgXsFbrDM3nfEdqQWsbl",
+  "verificado": "2026-12-10"
  },
  "2351800512310052": {
   "cat": "iPhone",
@@ -45175,11 +45276,11 @@
   "status": "ativo",
   "titulo": "Controle Gamer Sem Fio X15 Compatível com PC, Smart TV, TV Box, Nintendo Switch e Celulares (Android",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0JBmT7bfAmn9DGjdy9Ntvk71QnhZAPSRnQhkzUdVmPKHYb3cwotoxH6uvS8bcRhXgl",
-  "verificado": "2026-11-30"
+  "vendedor_id": "pfbid0JGuUmBStKS3V3Pfmv1EdV9NXihvg3AfJbngQ8TxMfZKYH888XUuG5FvFuMtUSDY5l",
+  "verificado": "2026-12-10"
  },
  "2352008842250654": {
   "cat": "Jogos e acessórios",
@@ -49012,6 +49113,26 @@
   "ultima_coleta": "2026-10-08",
   "ultimo_ativo": "2026-10-08",
   "verificado": "2026-10-13"
+ },
+ "2792824621115309": {
+  "cat": "iPhone",
+  "data_status": "2026-12-10",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15",
+  "precos": [
+   [
+    "2026-12-10",
+    5300
+   ]
+  ],
+  "primeiro_visto": "2026-12-10",
+  "status": "ativo",
+  "titulo": "iPhone 15",
+  "ultima_coleta": "2026-12-10",
+  "ultimo_ativo": "2026-12-10",
+  "vendedor": "Matthew Oliveira",
+  "vendedor_desde": 2026,
+  "vendedor_id": "61590128655394"
  },
  "2798677850561353": {
   "cat": "iPhone",
@@ -52961,11 +53082,11 @@
   "status": "ativo",
   "titulo": "PS4 Slim desbloqueado com GoldenHen, acompanha 02 controles",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Dhiogo Alves",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0VWZFJSdmzAhvPefF7peUXMmWkyUPAekjg5hUcYrNwPa71VtgN8sFBZTSUupnTxe3l",
-  "verificado": "2026-11-30"
+  "vendedor_id": "pfbid0VbhGx2RVXu4A5AwaeKFMKxqPownouVyMKee2F8MV9KqWGWXLNKCNkePFoZG8mQcNl",
+  "verificado": "2026-12-10"
  },
  "3565060247005106": {
   "cat": "iPhone",
@@ -54635,11 +54756,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max 256GB",
   "ultima_coleta": "2026-10-26",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Hugo Oliveira",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02KU2cWxLenzhgCnWkh83Hasy99v8zuixoDModiZMeLL5AdKJRP2aE8F4H33TZpB23l",
-  "verificado": "2026-11-30"
+  "vendedor_id": "pfbid02KZAeAY8NLb8q4kjw3dRot2aia9J97kJp9VH2i1oSQU2q1HHv3YdwWPvL94ixJAcyl",
+  "verificado": "2026-12-10"
  },
  "4478368749076314": {
   "cat": "iPhone",
@@ -56985,10 +57106,11 @@
   "status": "ativo",
   "titulo": "PC Gamer Completo i3 8GB + Monitor, Teclado e Mouse | Troca só por iPhone 13+",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-11-30",
+  "ultimo_ativo": "2026-12-10",
   "vendedor": "Philipe Lima",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0yQ4ravNgEENxkFuJmtQzgDVAjbePRiD7CeQNb3bnNNomKD1QzC9mPY3wQJad6fmpl"
+  "vendedor_id": "pfbid033LebRB6DdPsBEZbD6Qu6mZtCm2rFXEpd8XnGPF62d1WHTYYuup4betk8vn8rpu44l",
+  "verificado": "2026-12-10"
  },
  "956100703592485": {
   "cat": "TV",
