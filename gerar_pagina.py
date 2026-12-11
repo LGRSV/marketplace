@@ -59,6 +59,12 @@ fora = [d for d in D if golpistas.bloqueado(G, d["id"], H.get(d["id"], {}).get("
 D = [d for d in D if d not in fora]
 if fora:
     print(f"golpistas: {len(fora)} anúncios fora da página ({', '.join(sorted({H.get(d['id'], {}).get('vendedor') or d['id'] for d in fora}))})")
+# iPhone sem chip, com chip bloqueado/off ou que só funciona no Wi-Fi: forte indício de roubo/furto (pedido do João, 11/12)
+CHIP = re.compile(r"sem chip(?! (f[íi]sico|virtual))|chip[^.\n]{0,12}(desativad|bloquead|\boff\b|n[ãa]o (funciona|pega|l[êe]|reconhece))|bloquei?[oa]?\w* (de|para|pra) chip|n[ãa]o (est[áa] |t[áa] )?(pega|pegando|l[êe]|reconhece|funciona|aceita) (o |nenhum )?(chip|sinal)|imei bloquead|bloquead[oa] (pela|na|para) operadora|(s[óo] )?funciona (s[óo] )?(no |com )?wi-?fi", re.I)
+roubo = [d for d in D if d["cat"] == "iPhone" and CHIP.search(d["titulo"] + " " + d["descricao"])]
+D = [d for d in D if d not in roubo]
+if roubo:
+    print(f"chip bloqueado/sem chip (indício de roubo): {len(roubo)} anúncios fora da página")
 ontem = (date.today() - timedelta(days=1)).isoformat()
 for d in D:
     h = H.get(d["id"], {})

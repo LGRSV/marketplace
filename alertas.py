@@ -17,7 +17,7 @@ ZAP = Path.home() / "whatsapp-mcp" / "whatsapp_web.py"
 AVISO = Path.home() / "whatsapp-mcp" / "aviso.py"   # 03/12: envio pelo número do Jarvis
 DB = Path.home() / "whatsapp-mcp" / "whatsapp-bridge" / "store" / "messages.db"
 DESCONTO, PISO, LUCRO_MIN, DIAS, MAX_POR_RODADA, AMOSTRA_MIN = 0.82, 0.45, 150, 2, 5, 5
-RISCO = re.compile(r"pe[cç]as?\b|defeito|quebrad|trincad|n[aã]o liga|icloud|bloquead|sucata|troco|troca|compro|procuro|aluguel|capa\b|carregador|controle\b", re.I)
+RISCO = re.compile(r"sem chip(?! (f[íi]sico|virtual))|chip[^.\n]{0,12}(desativad|bloquead|\boff\b|n[ãa]o (funciona|pega|l[êe]|reconhece))|bloquei?[oa]?\w* (de|para|pra) chip|n[ãa]o (est[áa] |t[áa] )?(pega|pegando|l[êe]|reconhece|funciona|aceita) (o |nenhum )?(chip|sinal)|imei bloquead|bloquead[oa] (pela|na|para) operadora|(s[óo] )?funciona (s[óo] )?(no |com )?wi-?fi|pe[cç]as?\b|defeito|quebrad|trincad|n[aã]o liga|icloud|bloquead|sucata|troco|troca|compro|procuro|aluguel|capa\b|carregador|controle\b", re.I)
 
 
 def ler(p, padrao):
