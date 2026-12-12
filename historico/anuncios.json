@@ -2993,11 +2993,11 @@
   "status": "ativo",
   "titulo": "Apple IPhone 16 Pro 256GB Titânio Preto",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-04",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Vitor Salustiano",
   "vendedor_desde": 2009,
   "vendedor_id": "pfbid027xsDaGW4RNcky52P1pqa5qp6Lh47jqgvLugFBu5T7xpTE1pMsbhqwJDcAPbyBqpbl",
-  "verificado": "2026-12-04"
+  "verificado": "2026-12-12"
  },
  "1090672223778522": {
   "cat": "iPhone",
@@ -12007,7 +12007,7 @@
  },
  "1173645211867040": {
   "cat": "iPhone",
-  "data_status": "2026-12-04",
+  "data_status": "2026-12-12",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro Max",
   "precos": [
@@ -12017,13 +12017,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-04",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 17 Pro Max",
   "ultima_coleta": "2026-12-04",
   "ultimo_ativo": "2026-12-04",
   "vendedor": "AppleCell AplleCell",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0B9Kibo9ZsJpdvrusaNhkkrEYDcXRptWdqU6mzZmGZhgMntwt8NyDarpSQ2pW15zul"
+  "vendedor_id": "pfbid0B9Kibo9ZsJpdvrusaNhkkrEYDcXRptWdqU6mzZmGZhgMntwt8NyDarpSQ2pW15zul",
+  "verificado": "2026-12-12"
  },
  "1173728835198026": {
   "cat": "iPhone",
@@ -12924,11 +12925,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 pro max",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-04",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Juliana Mendes Dos Santos",
   "vendedor_desde": 2017,
   "vendedor_id": "pfbid02XEp4zD989z4QMZk3LgiQcr5eBQWpk8JoihVt1vzaEFUGL73mWYVZM6tTmxmZj2k6l",
-  "verificado": "2026-12-04"
+  "verificado": "2026-12-12"
  },
  "1187591396927960": {
   "cat": "iPhone",
@@ -18599,10 +18600,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 PRO MAX 256 GIGAS BATERIA 93% NÃO FAÇO TROCAS, Comprado em agosto de 2025 ZERADO",
   "ultima_coleta": "2026-12-04",
-  "ultimo_ativo": "2026-12-04",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Amanda Pereira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02a9S438T9ZTN9gVauzWFtjEAsTGyvycHjTDttnZwhv2xQ3PQ1PUydPgVJ5z9sLCJxl"
+  "vendedor_id": "pfbid02a9S438T9ZTN9gVauzWFtjEAsTGyvycHjTDttnZwhv2xQ3PQ1PUydPgVJ5z9sLCJxl",
+  "verificado": "2026-12-12"
  },
  "1453349493404649": {
   "cat": "iPhone",
@@ -21997,13 +21999,18 @@
    [
     "2026-12-04",
     189
+   ],
+   [
+    "2026-12-12",
+    179
    ]
   ],
   "primeiro_visto": "2026-12-04",
   "status": "ativo",
   "titulo": "TECLADO GAMER AJAZZ NK61 MECÂNICO RGB 60% SWITCH GATERON RED HOT-SWAP A CABO REMOVÍVEL",
   "ultima_coleta": "2026-12-04",
-  "ultimo_ativo": "2026-12-04"
+  "ultimo_ativo": "2026-12-12",
+  "verificado": "2026-12-12"
  },
  "1517248066826567": {
   "cat": "iPhone",
@@ -22203,6 +22210,26 @@
   "vendedor_desde": 2022,
   "vendedor_id": "pfbid0H3FgdpdQzwi1NhXZg5G4M9BBzcAvgzXJhkioDccZmPjvw1jXhATyhjgdHM4XQgYel",
   "verificado": "2026-12-07"
+ },
+ "1521911149794099": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-12",
+    1000
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "🎮 Xbox One Fat + 2 Controles + Conta Recheada de Jogos!",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Lucas Santos",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02aNm6XSZm4CGN6hzpudCVXG5Anq5oKCrJv6kxJm5uvrwpK7n6rzHLtm9wTfajtpe5l"
  },
  "1522006843088731": {
   "cat": "Videogame",
@@ -27465,11 +27492,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-12-04",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Marcos Vinicius Lima Tavares",
   "vendedor_desde": 2023,
   "vendedor_id": "pfbid0Q3xYHrDY16uJ34tUnFwsL3AA8EYJ5SrheU9beQcCVBbTHofo4RxB6XJVnwBnfZRUl",
-  "verificado": "2026-12-04"
+  "verificado": "2026-12-12"
  },
  "1661620478766552": {
   "cat": "iPhone",
@@ -29122,7 +29149,7 @@
  },
  "1682313156819962": {
   "cat": "Galaxy",
-  "data_status": "2026-11-19",
+  "data_status": "2026-12-12",
   "local": "Palmas, TO",
   "mod": "Galaxy S25 Ultra",
   "precos": [
@@ -29136,14 +29163,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-19",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Galaxy S25 Ultra 512Gb",
   "ultima_coleta": "2026-11-19",
   "ultimo_ativo": "2026-12-04",
   "vendedor": "Emanuel Dos Santos",
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid02YWreXcrKbK8hsETappYabqPMgDTAPCgW3Vkio56PBquus41ThhPozY8E9iHAZ9Y2l",
-  "verificado": "2026-12-04"
+  "verificado": "2026-12-12"
  },
  "1682470306621676": {
   "cat": "Videogame",
@@ -30368,6 +30395,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "100003013382598",
   "verificado": "2026-10-16"
+ },
+ "1700032115107440": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-12",
+    1700
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "Ps4 Pro 1T",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Otavio Silva",
+  "vendedor_desde": 2019,
+  "vendedor_id": "pfbid02mL34JMrmP4WTAqjnxDCDqehBSgoxWcodsZiKW2TCu68CNv9EjmHNNYvuU8D2YVgbl"
  },
  "1700441774924507": {
   "cat": "iPhone",
@@ -34112,10 +34159,11 @@
   "status": "ativo",
   "titulo": "*🚨(Novo) Galaxy S25 Ultra 256GB com NF🚨*",
   "ultima_coleta": "2026-12-04",
-  "ultimo_ativo": "2026-12-04",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Eduardo Ledo",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0uDx7X1xw53W9qnoSUiskanbux4pkyGUaeqWJkRhnCCARJ4mEneCKF5Cpgh6WeeiNl"
+  "vendedor_id": "pfbid0uDx7X1xw53W9qnoSUiskanbux4pkyGUaeqWJkRhnCCARJ4mEneCKF5Cpgh6WeeiNl",
+  "verificado": "2026-12-12"
  },
  "1794556701839547": {
   "cat": "iPhone",
@@ -36842,7 +36890,7 @@
  },
  "1851689836031839": {
   "cat": "TV",
-  "data_status": "2026-12-04",
+  "data_status": "2026-12-12",
   "local": "Palmas, TO",
   "mod": "TV 42 pol",
   "precos": [
@@ -36852,10 +36900,11 @@
    ]
   ],
   "primeiro_visto": "2026-12-04",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vento tv smart 42 polegadas",
   "ultima_coleta": "2026-12-04",
-  "ultimo_ativo": "2026-12-04"
+  "ultimo_ativo": "2026-12-04",
+  "verificado": "2026-12-12"
  },
  "1851901392919412": {
   "cat": "Videogame",
@@ -38935,6 +38984,26 @@
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid0BVdjC5h3WRq4eHmrr9k4cwtD1xkmAGcFe49k8Vz8GmMvpekRMeicHa5sDGg5h6hbl",
   "verificado": "2026-11-30"
+ },
+ "1921970802009743": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-12",
+    1390
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "VENDO PS4 com 2 controles.",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Janlluca Charlles",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid02JMiB1M31Qwpv734fXwRbn8r1QPb7gCTzWHv48Lf3U7skECAgTN2uPj45vkozQVZgl"
  },
  "1926923961326185": {
   "cat": "iPhone",
@@ -47406,6 +47475,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02Jap1A5ZramN6mqU9fN3LSKguhFyaEmAsSATdU2DPEWUxUCATZK31X3esmxtzGUU3l",
   "verificado": "2026-12-04"
+ },
+ "2399437134161740": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-12",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "PlayStation 4 Slim PS4 com 2 controles DualShock 4",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Jotape Silva",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02rQU2LkdAGKbjX55LoC2eUYKGfU7CYwskndokK3vSJK5ti9pbz5h7yrZZJD5fynz2l"
  },
  "2400018057435139": {
   "cat": "iPhone",
@@ -58509,11 +58598,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro max",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-03",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Guilherme Curado",
   "vendedor_desde": 2020,
   "vendedor_id": "100051197537539",
-  "verificado": "2026-12-03"
+  "verificado": "2026-12-12"
  },
  "940513452119214": {
   "cat": "iPhone",
