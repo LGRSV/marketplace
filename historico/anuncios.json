@@ -8524,16 +8524,21 @@
    [
     "2026-12-02",
     9200
+   ],
+   [
+    "2026-12-12",
+    9150
    ]
   ],
   "primeiro_visto": "2026-12-02",
   "status": "ativo",
   "titulo": "IPhone 18 Pro Max",
   "ultima_coleta": "2026-12-02",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Francisley Magalhães",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid037UMrtShRAU2z2GXoLhuNLuH68jXHLV3M2Szt8kcy2uL1NEBaBm5ECTYd53wWBFS8l"
+  "vendedor_id": "pfbid037ZVtY2V8iEFWLpuxoYekkXfSYrGg7zqQv1iCts2814qUk2GGUU39dwJAYKnFeRvBl",
+  "verificado": "2026-12-12"
  },
  "1136724039003998": {
   "cat": "iPhone",
@@ -14300,11 +14305,11 @@
   "status": "ativo",
   "titulo": "Jogos Xbox 360",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Paulo Ricardo",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid02NnnXUNNAtGCqQd4rP4errbJhDLaT86cspw54aMAsRr9UiY6GAXpvMXtceuDNeyjxl",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid02NsvZ7x9tS1L9WFQoSSHskULArYgVozfGLqfMTnJR157NzrQsrgUgiZ416hfeXAvRl",
+  "verificado": "2026-12-12"
  },
  "1358786149669420": {
   "cat": "iPhone",
@@ -15068,11 +15073,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 Pro",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Ruth Ellen Plácido",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0WBewDU7J2G2HducCQLYhw3HN2jZ7oP8Ccb4pYsNj9Y5HDb7PQv1RJis1kKGRvJ7Al",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid0WGnxs3u1ZzvANRtSYpveW7q7DtPNdQTDdTMz7wsaAJr8xsCMUa1c9xYfNSSS4oM1l",
+  "verificado": "2026-12-12"
  },
  "1397743782563851": {
   "cat": "iPhone",
@@ -20252,11 +20257,11 @@
   "status": "ativo",
   "titulo": "TV Philco 32 polegadas",
   "ultima_coleta": "2026-11-19",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Mdk Ray Batista",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0xKVR7GC1x7BbgjzabNyY6Efpx2e4mCyMzYtcqhW2DSZGdYrjrYeEgwGPXu8PQS8kl",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid0xQdSkqyjW2tL1Zkykr8C8KwviA9BdLWymxAxqjP1Y143C6oLYnuU7axNp4VfDALgl",
+  "verificado": "2026-12-12"
  },
  "1480648677347400": {
   "cat": "Videogame",
@@ -20273,10 +20278,11 @@
   "status": "ativo",
   "titulo": "Vendo Xbox one 500gb SSD com controle original e manutenção em dia",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-01",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Vitor Silva",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0izwP9bCJfZm63KdXCmvBiEGYaeAAFZaHQgsupSmUG4LK8jc2vrx58GC6bsVRdhvvl"
+  "vendedor_id": "pfbid02nwX7yqur4otgAxY3jwxpshP9w8PEm7jpqG8gt79nSp8W7KKJvoXvwcGdekqcUa7Ql",
+  "verificado": "2026-12-12"
  },
  "1480934360908719": {
   "cat": "iPhone",
@@ -21071,6 +21077,26 @@
   "vendedor_desde": 2015,
   "vendedor_id": "100009113291053",
   "verificado": "2026-11-06"
+ },
+ "1497163309268982": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-12",
+    850
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "Ps4",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Flavio Polo",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid0vrRRzgCzWGzXzeCpe285NPYaVSGhg1TLfLYPi8Lm7ScuhF4hKCRDRnzkrNSnfygVl"
  },
  "1498149312281949": {
   "cat": "iPhone",
@@ -26681,11 +26707,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13PROMAX",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-01",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Victória Ribeiro",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0p86hm3q4kvb4C3cbW833Lsne5Pfqt8ePTPTATGEc5pi4SE4Q4NBMW8EUMnHScJwrl",
-  "verificado": "2026-12-01"
+  "vendedor_id": "pfbid0pDEjQdcnJoeMgie3kZUbWFL79L8kXtjtWeN3pDqXi5yVzoThKB2CraAsCi6cKckrl",
+  "verificado": "2026-12-12"
  },
  "1645700893674447": {
   "cat": "iPhone",
@@ -28497,6 +28523,26 @@
   "vendedor_id": "pfbid02pteULFa5GeSKSWGBNX73Quz6jRjvMULviAYL4HU7MyrMpZXvDwnerpoviAAH5Yaul",
   "verificado": "2026-11-27"
  },
+ "1675513077366896": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-12-12",
+    2299
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "🚨PC Gamer GTX 960 – Aceito PS5 e Xbox séries s 🔥🔥🔥",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Joao Joao",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid0GCmu7Ustx9E4iTXS4ZuXJnkPPcB2eQHbi7XdFkps5b4u5TeX3t5gbmzL6XcWMQETl"
+ },
  "1675626744042779": {
   "cat": "iPhone",
   "data_status": "2026-12-08",
@@ -29926,6 +29972,26 @@
   "vendedor": "Thaysa Souza",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02EenGjNxdpup761bN8PJQcbGv3gnyUP9ALkNY7SfVdn6Nz92oDaAt2QuaeT2MCqtFl"
+ },
+ "1694562445495683": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-12-12",
+    2100
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "Ps5",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Marcos Alexandre",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid0pdUvPdAkQWr1PTV5i1xjMRiYbmAKLhwikKHzpgRxLnLxQhxH3XDaoZuCFmMaropol"
  },
  "1694901701992832": {
   "cat": "TV",
@@ -45479,11 +45545,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 pro Max",
   "ultima_coleta": "2026-10-10",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Lael Carvalho",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid0DTKfZXedcv3Rqk75nkAkCVdALG2LZPpCm8x9HxR3iNXa8A5ocDFKDt5RQcNRZyCml",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid0D4WAeTs9LyK3Z1iceNkVofR5bZCrvcUH7arxJwxcHQMC13VZZ2S2ksxefrrqoiPDl",
+  "verificado": "2026-12-12"
  },
  "2310719923037290": {
   "cat": "iPhone",
@@ -48501,11 +48567,11 @@
   "status": "ativo",
   "titulo": "Capinha Silicone bordô iPhone 18 e 17 Pro max",
   "ultima_coleta": "2026-11-06",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Emanuelle Carmo",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid02nFypkRP85fzDrn7jsXgnPR5DgygmpJycmea9b3nDEDSKMe6PRG3FZDEfMLLPXzjSl",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid02nM7rQ1AqdTaTRaGsWstrk1RKGTxpkNfuQ25g38mzNdZYJRXpPWhbuV6aQhBv6vz4l",
+  "verificado": "2026-12-12"
  },
  "2550563728768618": {
   "cat": "iPhone",
@@ -49851,11 +49917,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Thais De Oliveira Arruda",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02kAKYJecBsmBSwshHtJWhFU61dhDwo4R7d9np7H3BX1F1kwZ3wf9zNWosUSX1wZnMl",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid0gQ1rmZU5aDh4MoJT6vzG2vk9ABGduSTZYCGvBLDsbS4QiFjo1BsvR5f1T9ttWBAol",
+  "verificado": "2026-12-12"
  },
  "2667309927050517": {
   "cat": "iPhone",
@@ -50302,6 +50368,26 @@
   "vendedor": "Morena Vsb",
   "vendedor_id": "pfbid02LPWnEtN1m2ff1oU4bbZ2K5vDzKgkVanYifAnqpX3wAB3QQxSXj9taSQmQZQrzBVwl",
   "verificado": "2026-10-17"
+ },
+ "2780162559128872": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-12",
+    1800
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "Xbox one X de 1tb 2 controles",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Lucas Oliveira",
+  "vendedor_desde": 2019,
+  "vendedor_id": "pfbid0Q8mVV7pdFHqiGzCQC3zRZ4S6gjkMGYejwc79WKwW4417gqKtX7T4kKqtJEny2fixl"
  },
  "27857916443887495": {
   "cat": "iPhone",
@@ -57867,17 +57953,21 @@
    [
     "2026-11-19",
     2000
+   ],
+   [
+    "2026-12-12",
+    1800
    ]
   ],
   "primeiro_visto": "2026-11-19",
   "status": "ativo",
   "titulo": "Tv 43 polegada",
   "ultima_coleta": "2026-11-19",
-  "ultimo_ativo": "2026-12-02",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Vitor Emanuel",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0T8WujyZx3dWrM4QNeBfhx9oMakkF5RPT41nDSsfdyQR1hPxv1ZN7eB3xxVyQYeuil",
-  "verificado": "2026-12-02"
+  "vendedor_id": "pfbid02WmJ8Jiz2SZcXrW3gu4PLrfgz2mneXq5Qeo86C6FyAewApShKU22kR3VTo9LfG8iRl",
+  "verificado": "2026-12-12"
  },
  "908805015648615": {
   "cat": "TV",
@@ -57920,6 +58010,26 @@
   "vendedor_desde": 2010,
   "vendedor_id": "pfbid02FuQXjPVs2vwCv4bEqt8RT1ifUvEPhoRNjjQV44HThi1SHMfi7xu4QPg9eXRKeDhRl",
   "verificado": "2026-12-06"
+ },
+ "917280768076681": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 5",
+  "precos": [
+   [
+    "2026-12-12",
+    4749
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "🎮 PLAYSTATION 5 SLIM DIGITAL – NOVO E LACRADO!",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Nathan Leonel",
+  "vendedor_desde": 2013,
+  "vendedor_id": "100005476990197"
  },
  "918362141139446": {
   "cat": "TV",
@@ -59305,6 +59415,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02CNwfvg9s78RSYnNPX4miWFtxctccPzNi4yp2nZKkfQV89kh2indQnUYn1NR36Hidl",
   "verificado": "2026-11-03"
+ },
+ "983667657903451": {
+  "cat": "Videogame",
+  "data_status": "2026-12-12",
+  "local": "Porto Nacional, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-12-12",
+    900
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "Vendo XBOX 360 super slim",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12",
+  "vendedor": "Erbete Ribeiro",
+  "vendedor_desde": 2023,
+  "vendedor_id": "pfbid0CQ4WTtZNicRKN3XrrX8NReLsLSypZTxpmnRc9rhqkUkSikFgGbCzWdWf1W9Av34nl"
  },
  "985508577173365": {
   "cat": "iPhone",
