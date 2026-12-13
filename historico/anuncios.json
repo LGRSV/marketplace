@@ -19974,10 +19974,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max",
   "ultima_coleta": "2026-12-04",
-  "ultimo_ativo": "2026-12-04",
+  "ultimo_ativo": "2026-12-12",
   "vendedor": "Michele Martins",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid0G5EcnP3YLjQkFhvDEqS4HkyxmTKWpBTJFLigvoUmYjuTnMGBFRKWsgNLLNHoGMPxl"
+  "vendedor_id": "pfbid0G5EcnP3YLjQkFhvDEqS4HkyxmTKWpBTJFLigvoUmYjuTnMGBFRKWsgNLLNHoGMPxl",
+  "verificado": "2026-12-12"
  },
  "1471086178450445": {
   "cat": "iPhone",
@@ -27350,6 +27351,23 @@
   "vendedor": "Jesus Duke",
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid0aatFVAEuXzLvLQMzHTiTdPVFLGppT4TjfKQY3Q2YhYdU3K8QWcin5dYarN3Worarl"
+ },
+ "1651417052668543": {
+  "cat": "iPhone",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro",
+  "precos": [
+   [
+    "2026-12-12",
+    2250
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "Iphone 13 pro",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12"
  },
  "1652055023278769": {
   "cat": "iPhone",
@@ -56431,6 +56449,23 @@
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid02DMXzYWJpLkv5oM7oW3xDKyDLr5ka5qfsFnouNPbEvBmrGaRCpVh5wah6vgWT4TpLl",
   "verificado": "2026-12-05"
+ },
+ "4322087834589333": {
+  "cat": "iPhone",
+  "data_status": "2026-12-12",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro",
+  "precos": [
+   [
+    "2026-12-12",
+    1850
+   ]
+  ],
+  "primeiro_visto": "2026-12-12",
+  "status": "ativo",
+  "titulo": "IPHONE 13 PRO TODO ORIGINAL SEM DETALHES",
+  "ultima_coleta": "2026-12-12",
+  "ultimo_ativo": "2026-12-12"
  },
  "4336976683272674": {
   "cat": "iPhone",
