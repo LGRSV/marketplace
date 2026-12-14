@@ -318,7 +318,7 @@
   "verificado": "2026-12-13"
  },
  "1009325908400747": {
-  "data_status": "2026-12-06",
+  "data_status": "2026-12-14",
   "local": "Monte do Carmo, TO",
   "mod": "",
   "precos": [
@@ -328,13 +328,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-06",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "PlayStation 5",
   "ultima_coleta": "2026-12-06",
   "ultimo_ativo": "2026-12-06",
   "vendedor": "Ane Isabelle",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid04tRHr35nQuNLTAwk6RVx1AkHKniLkX1bsbRtahdyU6pPVroGxSJyHrr6aPsGP4Evl"
+  "vendedor_id": "pfbid04tRHr35nQuNLTAwk6RVx1AkHKniLkX1bsbRtahdyU6pPVroGxSJyHrr6aPsGP4Evl",
+  "verificado": "2026-12-14"
  },
  "1010038678792812": {
   "cat": "iPhone",
@@ -15394,11 +15395,11 @@
   "status": "ativo",
   "titulo": "Televisão",
   "ultima_coleta": "2026-10-28",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Dulce Amaral",
   "vendedor_desde": 2012,
   "vendedor_id": "100003381930324",
-  "verificado": "2026-12-06"
+  "verificado": "2026-12-14"
  },
  "1389900266261146": {
   "cat": "iPhone",
@@ -22196,11 +22197,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro 256gb todo original 94% Tela quebrada. Vendo ou troco por algo do meu interesse",
   "ultima_coleta": "2026-10-27",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Mykael Xavier Carvalhos",
   "vendedor_desde": 2019,
   "vendedor_id": "100043313040916",
-  "verificado": "2026-12-06"
+  "verificado": "2026-12-14"
  },
  "1505433121645487": {
   "cat": "iPhone",
@@ -26042,7 +26043,7 @@
  },
  "1620232969310863": {
   "cat": "iPhone",
-  "data_status": "2026-11-21",
+  "data_status": "2026-12-14",
   "local": "Palmas, TO",
   "mod": "iPhone 13",
   "precos": [
@@ -26056,14 +26057,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-21",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 128GB Azul 100%",
   "ultima_coleta": "2026-11-21",
   "ultimo_ativo": "2026-12-06",
   "vendedor": "Jackson Ferreira",
   "vendedor_desde": 2014,
   "vendedor_id": "100007476306466",
-  "verificado": "2026-12-06"
+  "verificado": "2026-12-14"
  },
  "1620272096119311": {
   "cat": "iPhone",
@@ -29066,11 +29067,11 @@
   "status": "ativo",
   "titulo": "Tv smart 42 tcl",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Alisson Costa",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid024tJtzcRr44HPKPmMDM5FH5Cj7bJq7mF8nQQDcoQ3oim9fvFuyRMtvuh8BcRd1pgnl",
-  "verificado": "2026-12-06"
+  "vendedor_id": "pfbid01JADkfZUa1hXQTAU636p8etD6dj6BWH5NoUno5rPwVNTefxqeQ27anRVrpw44W92l",
+  "verificado": "2026-12-14"
  },
  "1671281291320156": {
   "cat": "Videogame",
@@ -34722,10 +34723,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 50 polegadas 4K",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
-  "vendedor_id": "100003505150456"
+  "vendedor_id": "100003505150456",
+  "verificado": "2026-12-14"
  },
  "1788096262245241": {
   "cat": "iPhone",
@@ -35717,10 +35719,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128gb",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Arthur Soares",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid029pYoKob9JybXnpf17nqxLSLczWn8Vj26ejUCmKTpV68TsRkJdfvpssQV7uscU23Pl"
+  "vendedor_id": "pfbid06EQ85rimppvoAZMW3yLJyoNBnu2MJ4ULe2kSMtbsbwD22DjZwP64H8bD7ungJ6nFl",
+  "verificado": "2026-12-14"
  },
  "1804559350754884": {
   "cat": "iPhone",
@@ -37055,10 +37058,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro max 256",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Wynglesth Borges",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid0NMTCjz1DyCoMyq4TKww7V1Nx4zLotjdosydgDejhSwMS2z4DyHECp5wM3zhrCZxjl"
+  "vendedor_id": "pfbid0NckEgi4gLbZimHvttLhFSvDQfb27Yrdn7gX6pkoPJaqnPDFuDTp24Ha3DYs6x25wl",
+  "verificado": "2026-12-14"
  },
  "1830190878308440": {
   "cat": "iPhone",
@@ -42780,16 +42784,21 @@
    [
     "2026-12-06",
     289
+   ],
+   [
+    "2026-12-14",
+    299
    ]
   ],
   "primeiro_visto": "2026-12-06",
   "status": "ativo",
   "titulo": "Amazon Fire Tv stick 4k Sua TV em uma Smart 4k Streaming e Para Jogos de Xbox original lacrado",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-14",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
-  "vendedor_id": "100078381526916"
+  "vendedor_id": "100078381526916",
+  "verificado": "2026-12-14"
  },
  "2090030954972884": {
   "cat": "iPhone",
@@ -55301,7 +55310,7 @@
  },
  "30535235066064657": {
   "cat": "iPhone",
-  "data_status": "2026-12-06",
+  "data_status": "2026-12-14",
   "local": "Palmas, TO",
   "mod": "iPhone 13",
   "precos": [
@@ -55311,13 +55320,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-06",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPHONE 13 128GB TODO ORIGINAL",
   "ultima_coleta": "2026-12-06",
   "ultimo_ativo": "2026-12-06",
   "vendedor": "Davi Pimentel Parente",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0F3cE5Rsty6T79bhpajb3AxtXwo56ja7nUaaRmeExbjvasL3SaJnfPxS9ASGbPWEXl"
+  "vendedor_id": "pfbid0F3cE5Rsty6T79bhpajb3AxtXwo56ja7nUaaRmeExbjvasL3SaJnfPxS9ASGbPWEXl",
+  "verificado": "2026-12-14"
  },
  "3063699677298832": {
   "cat": "iPhone",
