@@ -95,11 +95,11 @@
   "status": "ativo",
   "titulo": "Iphone 14 pro max",
   "ultima_coleta": "2026-11-15",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Ariel Arieiro",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0nGK4Qu2KBEPN131Cs4j3aDAUD5sAE3KJ5J8hCcY6tucLaUwCEG3usF6ATQxM39Xol",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid02qbHki98vZvdc9XjkJoKZBDhm4jtDzMfZhhkAbDrn5pZGw3YcckiVXigxNmyAFed4l",
+  "verificado": "2026-12-15"
  },
  "1003955349380229": {
   "data_status": "2026-10-12",
@@ -5220,7 +5220,7 @@
  },
  "1110387385206499": {
   "cat": "Jogos e acessórios",
-  "data_status": "2026-10-17",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "Jogos e acessórios",
   "precos": [
@@ -5230,14 +5230,14 @@
    ]
   ],
   "primeiro_visto": "2026-10-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Jogos para Xbox One, Xbox Series, PS5, PS4 e PS3",
   "ultima_coleta": "2026-10-17",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "Diego Junio",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid032ygLBKd62RgQhrcgsvecgXGDvVZuecqWSzUN4LDp7ETvWBKCWWjtoLqy6ySf5rYfl",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1110403208018338": {
   "data_status": "2026-10-14",
@@ -10237,11 +10237,11 @@
   "status": "ativo",
   "titulo": "Controles Gamer Sem Fio Hall Effect - PC, Smart TV, N Switch, Android E iOS. Xbox Gamepass.",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
   "vendedor_id": "100078381526916",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1149342300833973": {
   "cat": "Videogame",
@@ -10902,23 +10902,28 @@
  },
  "1155873136840610": {
   "cat": "Videogame",
-  "data_status": "2026-12-07",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "PlayStation 4",
   "precos": [
    [
     "2026-12-07",
     1724
+   ],
+   [
+    "2026-12-15",
+    1400
    ]
   ],
   "primeiro_visto": "2026-12-07",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Ps4 500GB",
   "ultima_coleta": "2026-12-07",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "Pablo Sousa",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid035De1iVktnUCuTRHAot5fhobkP7xGCesfooamrFgGxwfwCKe4x6hhjfx3u1t5fiewl"
+  "vendedor_id": "pfbid021dVLUYtXJESHmjyW2BrsVPgWAccwT5Mki1oiaoamF9szbjFJrJqoGWd6tzKFwjwcl",
+  "verificado": "2026-12-15"
  },
  "1155879930112179": {
   "cat": "iPhone",
@@ -22149,11 +22154,11 @@
   "status": "ativo",
   "titulo": "Nintendo Switch Novinho",
   "ultima_coleta": "2026-11-15",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Levi Dos Santos",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0HfQmcNbjEvRiyGcU6iggh9MrCpfqbVGmcvJt4vRHCFQp13wfQ7qzkNRGR5HtDKgtl",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid02MULzUGHYTVsdnTVByjWiFGrZ3WvLmfdDBZzK9wDFyE5ecmGDJSnEs5uiFrjm6c6Wl",
+  "verificado": "2026-12-15"
  },
  "1499916128992596": {
   "cat": "iPhone",
@@ -30098,11 +30103,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128G",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Kathyllen Uchoa",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0WiTKn2nLrr61UL9jzK4oReSqZNH3tMtvRBd2RLhnaZjdk7bAMB8jfn9wB2hSLGAyl",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid0WVnqA7GbQURAAoFHPGNiamBw7GPNV5Ca68PGE8LMwsmuC5NqjU7mSMdVdK274ZEAl",
+  "verificado": "2026-12-15"
  },
  "1679447200587618": {
   "cat": "iPhone",
@@ -31961,6 +31966,26 @@
   "vendedor": "AppleCell AplleCell",
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid0BGyEaABJ43WYtg1PazSCU75KAAqzqYx8rdxoLgT2EyA1JqE9RJRdq9Wzdge7ZieGl"
+ },
+ "1707143904325196": {
+  "cat": "iPhone",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "iPhone 17",
+  "precos": [
+   [
+    "2026-12-15",
+    5490
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "iPhone 17 – 256 GB | Impecável!",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Francisley Magalhães",
+  "vendedor_desde": 2014,
+  "vendedor_id": "pfbid023qhhKib33YteMjGmA5UKBBMYu7Kjm6xFXPiQgwocqVVDehQvFUGJdA2ZZhs4sZzRl"
  },
  "1707217564078636": {
   "cat": "iPhone",
@@ -35237,11 +35262,11 @@
   "status": "ativo",
   "titulo": "Televisão smart",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Ismael Carlos",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid02z54JFw2rwWMiqw3ycUxf5Dx2zyBLP8fgLdpyGxiGNPRWeoBjCEctqTG2N3RwXoasl",
-  "verificado": "2026-12-06"
+  "vendedor_id": "pfbid0vJkciqtke2j1kzzzUCykk7UE2kxeeWY28jKzqzV64weiHna4b6SeJFzCRdbkUrqvl",
+  "verificado": "2026-12-15"
  },
  "1790617062163119": {
   "cat": "iPhone",
@@ -37002,11 +37027,11 @@
   "status": "ativo",
   "titulo": "Vendo PS4 em ótimo estado de conservação. Leia descrição",
   "ultima_coleta": "2026-11-13",
-  "ultimo_ativo": "2026-12-06",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Alessandro Alves De Carvalho",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid06rKpgBdcrzi28PWNxD1kHA9CBz1DwN6efTsRcdjVKKWxsouruN8TN2umxLh16i2Ul",
-  "verificado": "2026-12-06"
+  "vendedor_id": "pfbid02AV73Ew3hG9UxZx72UziLcgEy3iKZcPCnEwihnmzzXmYcG288doGshEKbwhR5xhJwl",
+  "verificado": "2026-12-15"
  },
  "1821037662545978": {
   "cat": "iPhone",
@@ -42899,11 +42924,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Adelaide Tavares",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid0Nqr7husjBoG6tHEij9BRLHzUHrvxS6SBhVf8MTJBQFAStaA9FDZ2qsVaRnZAxWQxl",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid0P799edwBYymcNAeUHrJQd3SatfjpShag5f52tGNmTqwaJGeKKUcQJyv1b8ZRvLiAl",
+  "verificado": "2026-12-15"
  },
  "2067409447242510": {
   "cat": "iPhone",
@@ -54957,7 +54982,7 @@
  },
  "29345386955127660": {
   "cat": "Videogame",
-  "data_status": "2026-12-07",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "PlayStation 4",
   "precos": [
@@ -54967,13 +54992,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-07",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "PS4 PlayStation 4 + 2 Controles + 5 Jogos – Completo",
   "ultima_coleta": "2026-12-07",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "Paulo Eduardo",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid023SSGSCS2uVVn2iqiyy3RxHKxGPu4C7e3JiPqFSwTwefe4izMgzsqaYeYByFXWmpul"
+  "vendedor_id": "pfbid037FNVJ67r84nf24qrTBY8he43V3ssEcqEuNs1u51h5XWP4H6awyL9dojcHaaapNT3l",
+  "verificado": "2026-12-15"
  },
  "29353543290949768": {
   "cat": "iPhone",
