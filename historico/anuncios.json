@@ -1255,11 +1255,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro",
   "ultima_coleta": "2026-10-29",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Oliveira Junior",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0s2cYueW7x9F1nHrWifAD9wtrNvCxwpGLsDjY4QggzZSt62p1Zq9ZdsZH5UccCfmXl",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid0rox4HizNVdRQmqZRRmcEhcaNPr9GnLn22EHDKoAXtjaUrcpqFnJzF5nZQBGEVeHnl",
+  "verificado": "2026-12-15"
  },
  "1046284238462067": {
   "cat": "Videogame",
@@ -4182,11 +4182,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 pro Max",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Henrique Sousa",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid0U3vUYVUM4FXrCQ8jAUxX25k2qUWJCxxGjyJpkun3m6M97YTQFY1VePxy5CFPfazMl",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid0UKDWVDXoRUTaAmapnmyGkHCPpJMBxbGGNHZUdWSzgaos8SvACeAiZ9EeYzpWu3s7l",
+  "verificado": "2026-12-15"
  },
  "1101794899526162": {
   "cat": "Videogame",
@@ -9769,6 +9769,26 @@
   "vendedor_id": "pfbid0bhdjJktSZ2GBfTTNtBo7NrBmHcbet9pE6yLP9FrSyA41XYySUqH82FbZaCgXXaFrl",
   "verificado": "2026-11-21"
  },
+ "1144012274823021": {
+  "cat": "Videogame",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-12-15",
+    700
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "Xbox 360",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Jonathan Gabriel Gabriel",
+  "vendedor_desde": 2024,
+  "vendedor_id": "pfbid0rfDKfWcQE6KRqmeb3cU2ksTMDfdXXKyZLtEZE7Gxmcatq6khMSkNdtcBatBz9zjAl"
+ },
  "1144183124826306": {
   "cat": "iPhone",
   "data_status": "2026-11-17",
@@ -12235,11 +12255,11 @@
   "status": "ativo",
   "titulo": "Película bepro iPhone 16 pro max & 17 pro Max",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "João Gabriel Morais",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0R4iRyppgpi1nZfbDrn8YZVRArnbhQaRA7CU2pfSzFxwFhYKyq3DUuDmj6NMtLzWal",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid0Qr3wMuJwN9o9tjSUXRrmvqGEWv5PejqAhZJxArj1HmC9X2ThNVPw5Y62rggJne3Vl",
+  "verificado": "2026-12-15"
  },
  "1170621082290827": {
   "cat": "iPhone",
@@ -12551,6 +12571,26 @@
   "vendedor": "Erick Feitosa",
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid0J7jQcA3pLQqvZ7qFC2Wn9pqcRcgvZdrWBnqMjZtiT8egXqm9SKZeYDCWJbTLVDY4l"
+ },
+ "1174681252230272": {
+  "cat": "TV",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "TV",
+  "precos": [
+   [
+    "2026-12-15",
+    300
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "TV smart",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Delcilom Pereira",
+  "vendedor_desde": 2017,
+  "vendedor_id": "pfbid0szXuFmKjfpzi8ksbxy8oSXXp8Qg8Pjydmmg2gQ9dry3RL98wmyhpG2HMsmab3KiEl"
  },
  "1174942508190474": {
   "cat": "iPhone",
@@ -23778,6 +23818,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid0338ducazK2R97FqMR5jyQpFHXwRUGHWJpNrpQKSNSxzawszYYe7XtjHobQQVrFDb5l"
  },
+ "1538541548119284": {
+  "cat": "Videogame",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-15",
+    1800
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "Xbox One X.",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Ruanni Emillio Vieira",
+  "vendedor_desde": 2015,
+  "vendedor_id": "pfbid02jauhZdXs53j1ezNKJ3G8TadWAtZGaBoLQP19A687E7bkFaYsMRedrMevm8hEFCiZl"
+ },
  "1539327541547209": {
   "cat": "iPhone",
   "data_status": "2026-10-31",
@@ -26912,11 +26972,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 256gb",
   "ultima_coleta": "2026-11-03",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Ambar Decantes",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0MiRuyH9dFa21pQEjsGwVyLAZmRW4TupmuVNjkcSW2yu8wpG2XWyyU5YjTu3Tb796l",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid0MVmRMMdso7piGYgwqssjfo1U5ZgtYKwaSTdkRbAxDuKxcBAuab6aNguuuQhd2U4Jl",
+  "verificado": "2026-12-15"
  },
  "1625954082593687": {
   "cat": "iPhone",
@@ -28785,11 +28845,11 @@
   "status": "ativo",
   "titulo": "Controle Gamer Sem fio RGB - Tv, PC, Windows, iOS, Android, Steam e Switch.",
   "ultima_coleta": "2026-11-15",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0J9FxnpRA8n4X86vwnUh68p62JKKsSMcb9XeXfb1jjk6jW5x6Y8eUtZQX3imVJLwml",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid02Mn3BMZqEXnfWkEfpRJhir5ARMG5sXYpnjTtoTK26M3KUJq1DByyxBNyTeQPehhFgl",
+  "verificado": "2026-12-15"
  },
  "1661036075685292": {
   "cat": "iPhone",
@@ -29719,7 +29779,7 @@
  },
  "1672141671362868": {
   "cat": "TV",
-  "data_status": "2026-11-22",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "TV 43 pol",
   "precos": [
@@ -29729,14 +29789,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-22",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "TV AOC 43” Smart",
   "ultima_coleta": "2026-11-22",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "Pedro Henrique Lopes Rodrigues",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02SMQvuzXGZJoPv5yzTuSAQEjuMe9ndz56e7FW8zvVUoDfksqmqt1QArRKf3NkFosel",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1672150581184088": {
   "cat": "iPhone",
@@ -31390,6 +31450,26 @@
   "vendedor_desde": 2013,
   "vendedor_id": "100005712154354",
   "verificado": "2026-11-14"
+ },
+ "1691667942417612": {
+  "cat": "Videogame",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-15",
+    1100
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "Xbox One S Console com 2 Controles",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Manoel Aquino",
+  "vendedor_desde": 2024,
+  "vendedor_id": "61559404096107"
  },
  "1691743865889557": {
   "cat": "iPhone",
@@ -48125,11 +48205,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Hygor Barbosa",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0jeWWsxJUuBDu1TgER5awd8DxEYuhjWGqePYxZS1U5wGWW4WTx97da9Dw4RYzWmbCl",
-  "verificado": "2026-12-07"
+  "vendedor_id": "pfbid02oHHjShiZJN2VsJueJPz2iPFt3hZgDzp9muW1hVPTcCmjHiDMQBN9zWtZjqNt55xEl",
+  "verificado": "2026-12-15"
  },
  "2300412407478911": {
   "cat": "iPhone",
@@ -54902,11 +54982,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 14 Pro Max 128GB",
   "ultima_coleta": "2026-10-17",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Victoria Pinheiro",
   "vendedor_desde": 2013,
   "vendedor_id": "100006904834500",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "29139542032332878": {
   "cat": "iPhone",
@@ -55633,6 +55713,26 @@
   "vendedor_desde": 2019,
   "vendedor_id": "pfbid02w3zqyQb9ADoVavjHiCmj837W7GWBjfN2cmMLj8ayvxdEbaAA78G9nuGinUtcLJvyl",
   "verificado": "2026-12-14"
+ },
+ "29507098692280481": {
+  "cat": "Videogame",
+  "data_status": "2026-12-15",
+  "local": "Porto Nacional, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-15",
+    1000
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "Xbox one",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Romulo Azevedo",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid02MsiZG75WoiEd4xn9zWgCaLe3a4pBQLKnnRPFFXJmvH9MP5NR7nR9eBnjSBazcHAhl"
  },
  "29533746252979643": {
   "cat": "iPhone",
@@ -56453,11 +56553,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 50 polegadas 4K",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "30531378063118873": {
   "cat": "iPhone",
@@ -58313,11 +58413,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 50 polegadas 4K",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "3994383734078140": {
   "cat": "iPhone",
@@ -58778,6 +58878,26 @@
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid02AsvnWMEBvzZALSzaHcsQHdxY3uNhASZsQReqwFGRQQX5oHdZMKCuKB8oaEtYDZnMl",
   "verificado": "2026-12-12"
+ },
+ "4202117209925135": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-15",
+    499
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "Xbox 360 dois jogos controle ele ta no gabinete do PC game aceito tudo vem com proposta 🔥",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Rafael Sidney",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid02nVRMEM67YYg9LoFGhV5UG7YW9e8g2HEWtVt2H1GgJQiLQSFXgX4We5YGh3jQtwcwl"
  },
  "4220974971526405": {
   "cat": "iPhone",
