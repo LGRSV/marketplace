@@ -4180,11 +4180,11 @@
   "status": "ativo",
   "titulo": "Apple iPhone 14",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Caroline Cabral",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02xxdE9JJEZXsYZX5Jbhm9ApbQvEKtyZbcbe27t67MrdA8jSKbTnJCGdd4Bt51bgNLl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid02yDvG62MgvmHTDuHrJbX9M69MjRwv5Pxe15xtzoTVUKoYJC2bFaRz4LCYbgKVjKaGl",
+  "verificado": "2026-12-16"
  },
  "1100858875919706": {
   "cat": "iPhone",
@@ -9758,7 +9758,7 @@
  },
  "1143206655227249": {
   "cat": "TV",
-  "data_status": "2026-11-28",
+  "data_status": "2026-12-16",
   "local": "Palmas, TO",
   "mod": "TV 60 pol",
   "precos": [
@@ -9768,14 +9768,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-28",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Tv smart HQ screen 60 polegadas nova na caixa.",
   "ultima_coleta": "2026-11-28",
   "ultimo_ativo": "2026-12-08",
   "vendedor": "Francilúcia Britto",
   "vendedor_desde": 2017,
   "vendedor_id": "pfbid02QmTbTpKEYkrRw8q8jSNkW65JSR43cVkHcr1J65W6DFqnCnY3mGypyPXHo6fwQ77ul",
-  "verificado": "2026-12-08"
+  "verificado": "2026-12-16"
  },
  "1143368551642127": {
   "cat": "iPhone",
@@ -10075,6 +10075,23 @@
   "vendedor_desde": 2023,
   "vendedor_id": "pfbid02jJJvp4TDo7NXnumFg63cunPxtT7Zxx9SHMscFdV8nvpje3mC4fXYfqLyopeWAUywl",
   "verificado": "2026-12-16"
+ },
+ "1146314645066089": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-16",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-16",
+    179
+   ]
+  ],
+  "primeiro_visto": "2026-12-16",
+  "status": "ativo",
+  "titulo": "Controle EasySMX X05 Sem Fio Tri-Mode RGB Hall Effect – TV, PC e Switch | Palmas/TO",
+  "ultima_coleta": "2026-12-16",
+  "ultimo_ativo": "2026-12-16"
  },
  "1146585968433595": {
   "cat": "iPhone",
@@ -10427,7 +10444,7 @@
  },
  "1149342300833973": {
   "cat": "Videogame",
-  "data_status": "2026-11-28",
+  "data_status": "2026-12-16",
   "local": "Palmas, TO",
   "mod": "Nintendo Switch",
   "precos": [
@@ -10437,14 +10454,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-28",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Nintendo switch 2",
   "ultima_coleta": "2026-11-28",
   "ultimo_ativo": "2026-12-08",
   "vendedor": "Lucas Pereira",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid028zVTfoq6kZ42Toh6koVwGkcaDyqvkvrbcU1HbCyAiVPv7K1HszZVFGPkuDNWmC8al",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid05KKonJUhzm5vbwc4kg86YerLwnbCfR6FpN1FynShHnkkcaA6wqwqvpXrQ5vKYSyRl",
+  "verificado": "2026-12-16"
  },
  "1149661210969912": {
   "cat": "iPhone",
@@ -20785,10 +20802,11 @@
   "status": "ativo",
   "titulo": "iphone 16 pro Max 256 gb",
   "ultima_coleta": "2026-12-08",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Arthur Oliveira",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid0dRTkCQRmPhtPKrAYcYBD6DkskX45UHaPc8oftacXqjWbvwERAb97HS9cLSZzZM7sl"
+  "vendedor_id": "pfbid0dCoFaUv1wCNTV8trKcESWnD2HnVAV3YKcw6ErUYVngUXGhPxEWp2fBU5rypgDPwul",
+  "verificado": "2026-12-16"
  },
  "1467360092129491": {
   "cat": "iPhone",
@@ -22635,6 +22653,23 @@
   "vendedor_desde": 2013,
   "vendedor_id": "pfbid0kuU3pA998RETVBM1NqRcpjMoMBXb6dSw73X8WemrQcrcBskVuh3fxQpfaErNShDql",
   "verificado": "2026-12-16"
+ },
+ "1499055635654882": {
+  "cat": "iPhone",
+  "data_status": "2026-12-16",
+  "local": "Palmas, TO",
+  "mod": "iPhone 17 Pro Max",
+  "precos": [
+   [
+    "2026-12-16",
+    5800
+   ]
+  ],
+  "primeiro_visto": "2026-12-16",
+  "status": "ativo",
+  "titulo": "iPhone 17 pro Max 256",
+  "ultima_coleta": "2026-12-16",
+  "ultimo_ativo": "2026-12-16"
  },
  "1499105995401074": {
   "cat": "iPhone",
@@ -24807,11 +24842,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 256gb preto",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Rodrigo Maciel Costa",
   "vendedor_desde": 2020,
   "vendedor_id": "100055179245335",
-  "verificado": "2026-12-08"
+  "verificado": "2026-12-16"
  },
  "1566003578701857": {
   "cat": "iPhone",
@@ -26421,11 +26456,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 pro max",
   "ultima_coleta": "2026-11-15",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid09djoLCQig3iiXorbbTa9LjsrAVuxS6mmkxvQ4TbcT1otHCvoBmVu8WfZKT8fiYYpl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid02DGX1twpo4ykevGdXTx85XJmk3homrHBK51Ty6nWbicGP4MN9L9F4vJ3PqKAQGbeFl",
+  "verificado": "2026-12-16"
  },
  "1612571597286872": {
   "cat": "iPhone",
@@ -30082,10 +30117,11 @@
   "status": "ativo",
   "titulo": "Xbox 360 desbloqueado RGH + Hd 500 gb e 5 controles (em otimo estado)",
   "ultima_coleta": "2026-12-08",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Guilherme Ap",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0bxVkNjF77rvEX7J43aJXMY6s9RzvtXAYpb4BrVSdKD1gusj9CDHeSYgtbs26WRA1l"
+  "vendedor_id": "pfbid0bjqFkojMfRZdRWrqYVATRS6nC8kcfnLzbV9me3CVcPoVoMgojoRibtAKwJr5MDRul",
+  "verificado": "2026-12-16"
  },
  "1671675624683318": {
   "cat": "TV",
@@ -31939,7 +31975,7 @@
  },
  "1693112995735243": {
   "cat": "iPhone",
-  "data_status": "2026-11-28",
+  "data_status": "2026-12-16",
   "local": "Paraíso do Tocantins, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -31953,14 +31989,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-28",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-28",
   "ultimo_ativo": "2026-12-08",
   "vendedor": "Tatiany Guida",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid02NnThNQaYyPtY7PkusdJzSyykUqc4AYjEkbwuh2VSPkTJ5yRe3BfGBKeZpV97Wdxil",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid0K2A1qKSSfxZ8GN9TZUrjntSB5DQSnYEZXXCaohMhc7DNL4mzTaxub2ANtaH55m2Hl",
+  "verificado": "2026-12-16"
  },
  "1693573682165629": {
   "cat": "Videogame",
@@ -32239,10 +32275,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 Pro Max - Laranja",
   "ultima_coleta": "2026-12-08",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Edilene Donato",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02pf1SYJH2cVeWK88qN7W6VBxr8TiqQcUjYL9GBuz9gcMtKnw8kRNrfvuhs9YNV3Szl"
+  "vendedor_id": "pfbid02pvJUV2LUyrN3rcHyUbZTE2ocbMDvQcKCixtpnimfYVYmEkW3UEUQ4ShxxrFE7M1Wl",
+  "verificado": "2026-12-16"
  },
  "1698129118382204": {
   "cat": "Galaxy",
@@ -41328,6 +41365,23 @@
   "vendedor_id": "100023424185735",
   "verificado": "2026-12-13"
  },
+ "1905093290918151": {
+  "cat": "Videogame",
+  "data_status": "2026-12-16",
+  "local": "Palmas, TO",
+  "mod": "Nintendo Switch",
+  "precos": [
+   [
+    "2026-12-16",
+    1300
+   ]
+  ],
+  "primeiro_visto": "2026-12-16",
+  "status": "ativo",
+  "titulo": "NINTENDO SWITCH LITE DESBLOQUADO",
+  "ultima_coleta": "2026-12-16",
+  "ultimo_ativo": "2026-12-16"
+ },
  "1905664617097938": {
   "cat": "TV",
   "data_status": "2026-12-12",
@@ -48023,6 +48077,23 @@
   "vendedor_id": "pfbid0vW79codQdW4hJCxbUud6UnKcy6vfktNHi1H6SawHsaeQBZKCWXzwGyorDpJ4pLxRl",
   "verificado": "2026-12-09"
  },
+ "2257260388541311": {
+  "cat": "Videogame",
+  "data_status": "2026-12-16",
+  "local": "Palmas, TO",
+  "mod": "Nintendo Switch",
+  "precos": [
+   [
+    "2026-12-16",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-12-16",
+  "status": "ativo",
+  "titulo": "Nintendo switch oled desbloqueado",
+  "ultima_coleta": "2026-12-16",
+  "ultimo_ativo": "2026-12-16"
+ },
  "2257308701504609": {
   "cat": "TV",
   "data_status": "2026-11-08",
@@ -49095,11 +49166,11 @@
   "status": "ativo",
   "titulo": "Xbox Series S",
   "ultima_coleta": "2026-11-03",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-16",
   "vendedor": "Gerenciador Baroi",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02euWzwecug878Y4QTRfFL4ZccTd9PLmTDeYnySXodqxd2LcXB9WGLS1r8bX5gcUhyl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid0b9DKQZUoNa2XJmRL4w9avMZYku6BGrQeMXpJjFa6XPBHCaJ5QdFqzJpvdkRjyQ8nl",
+  "verificado": "2026-12-16"
  },
  "2316585935759046": {
   "cat": "iPhone",
@@ -49373,6 +49444,23 @@
   "vendedor_desde": 2019,
   "vendedor_id": "pfbid0qTjYSXkwbmxwtxbNrhpCoJ8mRZCP5CZetqKTzuvxVuY4QjzLkJ2YAHBsYKuXah5vl",
   "verificado": "2026-11-08"
+ },
+ "2333091184206017": {
+  "cat": "Videogame",
+  "data_status": "2026-12-16",
+  "local": "Porto Nacional, TO",
+  "mod": "Nintendo Switch",
+  "precos": [
+   [
+    "2026-12-16",
+    149
+   ]
+  ],
+  "primeiro_visto": "2026-12-16",
+  "status": "ativo",
+  "titulo": "Teclado mecânico switch azul",
+  "ultima_coleta": "2026-12-16",
+  "ultimo_ativo": "2026-12-16"
  },
  "2333418777509342": {
   "cat": "iPhone",
