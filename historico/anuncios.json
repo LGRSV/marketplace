@@ -12835,11 +12835,11 @@
   "status": "ativo",
   "titulo": "Vendo TV SEMP",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Marcos Alves",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02ddFkdqQAPJUz4Y1oTpXWCQPaWpnW17K8rnVXXVsXEecxGhWe1576XEAQMuDU6Cwjl",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1177007488016379": {
   "cat": "iPhone",
@@ -14175,6 +14175,26 @@
   "vendedor": "Francilúcia Britto",
   "vendedor_desde": 2017,
   "vendedor_id": "pfbid0LsWPxN9Q4WQpMtRj8Wda7yYZ2PLQVbDozo42iCpUqB736nzVF17HAsuWGWEAvibml"
+ },
+ "1202535059123147": {
+  "cat": "Videogame",
+  "data_status": "2026-12-15",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-12-15",
+    750
+   ]
+  ],
+  "primeiro_visto": "2026-12-15",
+  "status": "ativo",
+  "titulo": "Xbox 360 super slim desbloqueado com aurora pra ir embora hoje. Vendo ou troco",
+  "ultima_coleta": "2026-12-15",
+  "ultimo_ativo": "2026-12-15",
+  "vendedor": "Arlene Gomes",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid02PZTesVZohRUyFguApgGAky32UHpjZP2KjTuLW9GwyKrTyZ9mrZ8BturbaD2ZNobEl"
  },
  "1205505025261084": {
   "cat": "TV",
@@ -18470,11 +18490,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 50 polegadas 4K",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1439707548028982": {
   "cat": "iPhone",
@@ -24599,11 +24619,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro 128gb",
   "ultima_coleta": "2026-10-11",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Willian Montfort Moreira",
   "vendedor_desde": 2010,
   "vendedor_id": "pfbid02dSsyqM4UMGS7xiiqAMBv3AMJ2xMos51Sq8LnyuwKpCJGUvKKdWPncNZ248g1yDgZl",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1572514751227591": {
   "cat": "iPhone",
@@ -26108,11 +26128,11 @@
   "status": "ativo",
   "titulo": "IPHONE 17 PRO MAX",
   "ultima_coleta": "2026-11-25",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Artur Assis Garcia",
   "vendedor_desde": 2012,
   "vendedor_id": "pfbid02pQbJaK1gEAxB3g2ZVoPfGGxMWBVo1DFDBJJLLwaiYxWXUxd9QGxTFsxHqeYGtcTbl",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "1614589990118216": {
   "cat": "iPhone",
@@ -47419,10 +47439,11 @@
   "status": "ativo",
   "titulo": "Sony PlayStation 5 modelo SLIM completo",
   "ultima_coleta": "2026-12-07",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Vanessa Rocha",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0eXTXehRVjd5Hpt5t4Sq2eopcw9NPvadkzu5fmFTdFy24z3RH9VkS9zXdCjr9GJggl"
+  "vendedor_id": "pfbid0eXTXehRVjd5Hpt5t4Sq2eopcw9NPvadkzu5fmFTdFy24z3RH9VkS9zXdCjr9GJggl",
+  "verificado": "2026-12-15"
  },
  "2256436588639128": {
   "cat": "iPhone",
@@ -49246,7 +49267,7 @@
  },
  "2352432412179811": {
   "cat": "iPhone",
-  "data_status": "2026-12-07",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -49256,13 +49277,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-07",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 14 impecável",
   "ultima_coleta": "2026-12-07",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "Ozklautau Pa",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid071HFW3AEq8sFtaoyesicneTHEWFpzJKPjyuEDY2rq7KoLtpcJ8pZ7kcCfKv2Dy9zl"
+  "vendedor_id": "pfbid071HFW3AEq8sFtaoyesicneTHEWFpzJKPjyuEDY2rq7KoLtpcJ8pZ7kcCfKv2Dy9zl",
+  "verificado": "2026-12-15"
  },
  "2352464805509523": {
   "cat": "iPhone",
@@ -50922,11 +50944,11 @@
   "status": "ativo",
   "titulo": "TV LG 60 polegadas",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Estevão Alves",
   "vendedor_desde": 2014,
   "vendedor_id": "100007881392037",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "2486411268546987": {
   "cat": "iPhone",
@@ -57426,7 +57448,7 @@
  },
  "3417371335116381": {
   "cat": "iPhone",
-  "data_status": "2026-12-07",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "iPhone 13",
   "precos": [
@@ -57436,13 +57458,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-07",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 128gb",
   "ultima_coleta": "2026-12-07",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "Francisco Vasco",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid02uaUykqWoXjVjkfdskcYZATAj2YsGsFAmjy3hL1QXvWE6Vm26m863djsV3SZPjdN7l"
+  "vendedor_id": "pfbid02uaUykqWoXjVjkfdskcYZATAj2YsGsFAmjy3hL1QXvWE6Vm26m863djsV3SZPjdN7l",
+  "verificado": "2026-12-15"
  },
  "3422156341324977": {
   "cat": "TV",
@@ -60287,11 +60310,11 @@
   "status": "ativo",
   "titulo": "Smart TV TCL 50P7K QLED UHD 50 Google TV",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-12-07",
+  "ultimo_ativo": "2026-12-15",
   "vendedor": "Calvin Klein",
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid02YQdhT1Pa2om6dg4hYiAbc275eGjNKb6A3xPkeDtVnbPQbisjiLbmZuaHUJxVkHsTl",
-  "verificado": "2026-12-07"
+  "verificado": "2026-12-15"
  },
  "4653883551555389": {
   "cat": "TV",
@@ -63136,7 +63159,7 @@
  },
  "991637390362260": {
   "cat": "iPhone",
-  "data_status": "2026-12-07",
+  "data_status": "2026-12-15",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -63146,13 +63169,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-07",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "IPHONE 14 PRO MAX 128gb",
   "ultima_coleta": "2026-12-07",
   "ultimo_ativo": "2026-12-07",
   "vendedor": "João Vitor Carvalho Dos Santos",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid0cj458BY444e2QuHgLob6PhcWnHDcam7kXi8Y9Goeb6zWbR2y6DB6URiHLBsiEsLEl"
+  "vendedor_id": "pfbid0cj458BY444e2QuHgLob6PhcWnHDcam7kXi8Y9Goeb6zWbR2y6DB6URiHLBsiEsLEl",
+  "verificado": "2026-12-15"
  },
  "992976220506200": {
   "cat": "TV",
