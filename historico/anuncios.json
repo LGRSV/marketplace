@@ -7596,11 +7596,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 50 polegadas 4K",
   "ultima_coleta": "2026-11-28",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-08"
+  "verificado": "2026-12-17"
  },
  "1128184956530728": {
   "cat": "Videogame",
@@ -8027,10 +8027,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 PRO 256GB - TODO ORIGINAL",
   "ultima_coleta": "2026-12-08",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid02Z9fSaZg5L67PdF37xcsSvzkHtnj4SMN8Ko6ffkQdiH7qc2doPddysQfoA3daZXBJl"
+  "vendedor_id": "pfbid02ZQxUXHjXhN43ZwouRhrRuVk6USTrp7KCZBZNkgYHvMAiTrhWvBasphSH9Ep7r51jl",
+  "verificado": "2026-12-17"
  },
  "1131053036147231": {
   "cat": "iPhone",
@@ -11760,6 +11761,26 @@
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid0GBZoWFhfU8QW1PYABWnTp31uhpwSxAfifJYipZxbAeYtZLN86TPfW9BoaYCMrJ3ql",
   "verificado": "2026-11-28"
+ },
+ "1162630389837007": {
+  "cat": "TV",
+  "data_status": "2026-12-17",
+  "local": "Palmas, TO",
+  "mod": "TV",
+  "precos": [
+   [
+    "2026-12-17",
+    900
+   ]
+  ],
+  "primeiro_visto": "2026-12-17",
+  "status": "ativo",
+  "titulo": "Tv smart com Android wifi",
+  "ultima_coleta": "2026-12-17",
+  "ultimo_ativo": "2026-12-17",
+  "vendedor": "Victor Lino",
+  "vendedor_desde": 2010,
+  "vendedor_id": "pfbid02biQskBfE19VR1SMZLvBr6nmQuyc76hBseg9tCXighsTEeqKUzcQsdXiNF9fFPBmGl"
  },
  "1162933280044741": {
   "cat": "TV",
@@ -16805,7 +16826,7 @@
  },
  "1411276964189169": {
   "cat": "iPhone",
-  "data_status": "2026-12-08",
+  "data_status": "2026-12-17",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -16815,13 +16836,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-08",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 14 128gb Todo original 83%",
   "ultima_coleta": "2026-12-08",
   "ultimo_ativo": "2026-12-08",
   "vendedor": "Vanessa Reis",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0334Nhe35Pwj7gBhATvPcZN4dUhSKzeixUunxWJsGPSBR7DbeBf4gtBYfwNTAroAn4l"
+  "vendedor_id": "pfbid0334Nhe35Pwj7gBhATvPcZN4dUhSKzeixUunxWJsGPSBR7DbeBf4gtBYfwNTAroAn4l",
+  "verificado": "2026-12-17"
  },
  "1411391057107840": {
   "cat": "iPhone",
@@ -19613,11 +19635,11 @@
   "status": "ativo",
   "titulo": "Xbox 360 Com Jogos + Controles",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Eduarda Vidal",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02dff74J1CokYkkC54Uv5Cz2rPqXFVn9An9sss2vqBC1SCySz7ifRBsYcrKFfG1uPkl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid0ZuMRXCs6WALFBECAFTXGi5iyHYXWpLiNG1M5Sep9c1nFCQwPowz372zjwtpAVt6El",
+  "verificado": "2026-12-17"
  },
  "1451676127079060": {
   "cat": "Videogame",
@@ -21775,11 +21797,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 65 polegadas 4K",
   "ultima_coleta": "2026-10-16",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-08"
+  "verificado": "2026-12-17"
  },
  "1481167680640027": {
   "cat": "iPhone",
@@ -29110,11 +29132,11 @@
   "status": "ativo",
   "titulo": "iPhone 13",
   "ultima_coleta": "2026-10-29",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Isabelly Barreto",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid073nzBAoFruzaPcWX5k6W8sMbr1bPcoKiqWjNZtYPuv4GnHL1RuQrv7kvDdXYN7Wjl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid02AgaCjvDLFtHH69ujRYjYVFphe3Y7nAgQjAGLcAQztStdGYxBNpVGCtSJuxLdgadBl",
+  "verificado": "2026-12-17"
  },
  "1652271773043385": {
   "cat": "iPhone",
@@ -50773,7 +50795,7 @@
  },
  "2380633389447157": {
   "cat": "Videogame",
-  "data_status": "2026-12-08",
+  "data_status": "2026-12-17",
   "local": "Palmas, TO",
   "mod": "Xbox 360",
   "precos": [
@@ -50783,13 +50805,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-08",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Xbox 360 slim",
   "ultima_coleta": "2026-12-08",
   "ultimo_ativo": "2026-12-08",
   "vendedor": "João Wilson Carvalho Lima de Oliveira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02f7kTFanmVYDwn1sTJXg7uisvSSC9ustwCYP4pKXmCzUTipeuyC7Ajv5X4Q1QeXMYl"
+  "vendedor_id": "pfbid02f7kTFanmVYDwn1sTJXg7uisvSSC9ustwCYP4pKXmCzUTipeuyC7Ajv5X4Q1QeXMYl",
+  "verificado": "2026-12-17"
  },
  "2380865196037617": {
   "cat": "iPhone",
@@ -52126,7 +52149,7 @@
  },
  "2524342661426523": {
   "cat": "iPhone",
-  "data_status": "2026-11-28",
+  "data_status": "2026-12-17",
   "local": "Palmas, TO",
   "mod": "iPhone 16 Pro Max",
   "precos": [
@@ -52136,14 +52159,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-28",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 16 Pro Max",
   "ultima_coleta": "2026-11-28",
   "ultimo_ativo": "2026-12-08",
   "vendedor": "Filipe Borges",
   "vendedor_desde": 2009,
-  "vendedor_id": "pfbid02sDXw9viXCKjrhbieptt9pb6MVL6GKeer2ePBUbMqVRNUSLaV2KDZDu3ygnz9YcJal",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid0oTEFcqaQthihJioYWLQsCESrEHbYkEKW3LmPSMdKCWf5w1ZEQYrhKDtygKo26amol",
+  "verificado": "2026-12-17"
  },
  "2526506321170720": {
   "cat": "iPhone",
@@ -53072,11 +53095,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 pro 256gb",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Erik Vinicius P Melo",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid06WtSH3r8yLX561F2WTgJH4ARuMRdR1p2AH1dmaxvbYPAXWmD9cr9Va8VreXaXakdl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid06nBUDmubLiQw8od22e99oCPfDge3cVazVsnVMxScJjckfenSJZcFE5D1uspzuuLvl",
+  "verificado": "2026-12-17"
  },
  "2605727146518421": {
   "cat": "iPhone",
@@ -60613,11 +60636,11 @@
   "status": "ativo",
   "titulo": "PS5 impecável",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-12-08",
+  "ultimo_ativo": "2026-12-17",
   "vendedor": "Lázaro Basto",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid02c3JPkRZ2Y6oQvcZT8GUVnVNShfroRga6UeTW7ZKADXjHUsyszxLpnarHHJegwsfbl",
-  "verificado": "2026-12-08"
+  "vendedor_id": "pfbid0YkxEmyz849pqf55jBaiZybjpjaESrEt9hrj7eUyJDsxbBgWCCwWVYL7jZfp6MkVsl",
+  "verificado": "2026-12-17"
  },
  "4467447360235660": {
   "cat": "iPhone",
