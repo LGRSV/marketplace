@@ -937,6 +937,26 @@
   "vendedor_id": "100007486656165",
   "verificado": "2026-11-18"
  },
+ "1030081872870070": {
+  "cat": "iPhone",
+  "data_status": "2026-12-18",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-18",
+    1600
+   ]
+  ],
+  "primeiro_visto": "2026-12-18",
+  "status": "ativo",
+  "titulo": "iPhone 13 Pro Max azul 128 gb",
+  "ultima_coleta": "2026-12-18",
+  "ultimo_ativo": "2026-12-18",
+  "vendedor": "Anthony Paula Falcao",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid02sSD2DVagoH17ZCQhGnSWjRKL1qaiDoPaQKBtNiqwkzKTbfQmvPfNh6r4kJcwww4Tl"
+ },
  "1031170410020030": {
   "cat": "TV",
   "data_status": "2026-11-19",
@@ -4923,7 +4943,7 @@
  },
  "1106723452265808": {
   "cat": "Videogame",
-  "data_status": "2026-11-05",
+  "data_status": "2026-12-18",
   "local": "Palmas, TO",
   "mod": "PlayStation 4",
   "precos": [
@@ -4933,14 +4953,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-05",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "PS4 slim 500gb Controle Base de carregamento *dispenso curiosos*",
   "ultima_coleta": "2026-11-05",
   "ultimo_ativo": "2026-12-09",
   "vendedor": "Mada Fialho",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid053bSJmQ9v9wWDw1xDHta3kZd3qLZz6jPwxr9zS7tAbf7466PBGqGKVDdfPpjNY1Fl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid028gNesWpEJzbTNFiVFxhZkWrPDradjtDD6hcZEoh48bnSLs1GBJD1Ka72pqP4mNfwl",
+  "verificado": "2026-12-18"
  },
  "1107684978798366": {
   "cat": "iPhone",
@@ -6297,7 +6317,7 @@
  },
  "1118978957805479": {
   "cat": "TV",
-  "data_status": "2026-12-09",
+  "data_status": "2026-12-18",
   "local": "Palmas, TO",
   "mod": "TV 32 pol",
   "precos": [
@@ -6307,13 +6327,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-09",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Televisão 32 polegadas",
   "ultima_coleta": "2026-12-09",
   "ultimo_ativo": "2026-12-09",
   "vendedor": "Erasmo Nt",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid02Mfoucu4B4SpXh7fjWgAhyGy2bKuc42qqJE3YjNGJfcQ84TuTUj8Q3pUqyE9aJzb6l"
+  "vendedor_id": "pfbid02Mfoucu4B4SpXh7fjWgAhyGy2bKuc42qqJE3YjNGJfcQ84TuTUj8Q3pUqyE9aJzb6l",
+  "verificado": "2026-12-18"
  },
  "1119547187653475": {
   "cat": "iPhone",
@@ -11945,11 +11966,11 @@
   "status": "ativo",
   "titulo": "PlayStation 5 Slim 1TB (Com Leitor de Disco) + 2 Jogos",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "João Victor",
   "vendedor_desde": 2022,
   "vendedor_id": "100086634500527",
-  "verificado": "2026-12-09"
+  "verificado": "2026-12-18"
  },
  "1163380426207722": {
   "cat": "Jogos e acessórios",
@@ -17247,6 +17268,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "pfbid02pd2MwDKzbjwdY3TEQx3Z7WWVUBQ4VsQrtuv2FJn4waUrU65KSN9BwmHZ2ynhPwHgl",
   "verificado": "2026-11-11"
+ },
+ "1414200407274968": {
+  "cat": "iPhone",
+  "data_status": "2026-12-18",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-18",
+    1090
+   ]
+  ],
+  "primeiro_visto": "2026-12-18",
+  "status": "ativo",
+  "titulo": "IPhone 13 Pro Max",
+  "ultima_coleta": "2026-12-18",
+  "ultimo_ativo": "2026-12-18",
+  "vendedor": "Michel Souza",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0675t3gzUfQ2yyCBDqrsADrThV82hQEfud3Swir2hF8zik2WvKxgDUHkP1SmfYgfYl"
  },
  "1414423351749283": {
   "cat": "iPhone",
@@ -23568,11 +23609,11 @@
   "status": "ativo",
   "titulo": "Xbox one fat",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Gabriel Lopes",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid02ZpKRSFXz4DciuR88Lg67PKYGgp9hyEj2rCax4BZkRM4Q3u5wLjsir8VjKRsQcw3Al",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid0W99mYkBbJKee4BJ8bcZxLjqcWfZFRAAfD9rY2eVF7Bo76Z2jQp2H6STCRs8JR3qjl",
+  "verificado": "2026-12-18"
  },
  "1508282857901206": {
   "cat": "Videogame",
@@ -32544,11 +32585,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 14 Pro",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Victor Rodrigues Carvalho",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid02tsy3c7ncna4c3bVADzaDBtrkThDoegaa2k4hZaDWt7VPjw8dvfAagWhdnhpjF9BDl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid0q7fN52eWUvcEyWKTomdKShZydARWAAxtBdQHsExGQdgvWF8sSXBUL2T6gJZSJFJWl",
+  "verificado": "2026-12-18"
  },
  "1692121585665795": {
   "cat": "iPhone",
@@ -34149,11 +34190,11 @@
   "status": "ativo",
   "titulo": "Vendo televisão smart 32 polegadas com defeito na tela",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Felipy Noleto",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0EytciBpZ1TzUgFb8HJKUDw5Qv275nLae6N8wFkpU3ueuZgYaBCE4PNxABbcGdag2l",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid02JhorvX2LxFu22jiN8K6m8GB4mVmFQ4p92vPAs5Mab2JsjSGfiDvDaUcvzUiwJpPRl",
+  "verificado": "2026-12-18"
  },
  "1720689689580884": {
   "cat": "TV",
@@ -35704,11 +35745,11 @@
   "status": "ativo",
   "titulo": "Suporte para controle de Ps5 Máscara One",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Teixeira Daniel",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid02MxJ2LD4jVKCt3nVqL9vwb545VMSrwQoB1qtS8iNxtePtimKfZyjjAwFwTtsJBc2Ll",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid0JH8NShiLjNMyENcMcWP8AQYN5eucaDhpH7n7vLfttxzSHyt5V6VGdFYuKtN8fFMFl",
+  "verificado": "2026-12-18"
  },
  "1765800128040898": {
   "cat": "iPhone",
@@ -40695,10 +40736,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max",
   "ultima_coleta": "2026-12-09",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Jheiferson Ramos Soares",
   "vendedor_desde": 2013,
-  "vendedor_id": "100006149713567"
+  "vendedor_id": "100006149713567",
+  "verificado": "2026-12-18"
  },
  "1864970808372720": {
   "cat": "iPhone",
@@ -44064,11 +44106,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 55 polegadas Samsung",
   "ultima_coleta": "2026-11-28",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-09"
+  "verificado": "2026-12-18"
  },
  "2017174658816183": {
   "cat": "iPhone",
@@ -63899,11 +63941,11 @@
   "status": "ativo",
   "titulo": "Desbloqueio Nintendo Switch",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Baroi Info Games",
   "vendedor_desde": 2022,
   "vendedor_id": "100078775220646",
-  "verificado": "2026-12-09"
+  "verificado": "2026-12-18"
  },
  "926101430440036": {
   "cat": "iPhone",
