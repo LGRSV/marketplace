@@ -9406,5 +9406,167 @@
    9192,
    20
   ]
+ },
+ "2026-12-18": {
+  "Galaxy S25 Ultra": [
+   4779,
+   14
+  ],
+  "Galaxy S26": [
+   3233,
+   3
+  ],
+  "Galaxy S26 Ultra": [
+   7066,
+   3
+  ],
+  "Nintendo Switch": [
+   1976,
+   23
+  ],
+  "PlayStation 3": [
+   803,
+   6
+  ],
+  "PlayStation 4": [
+   1508,
+   44
+  ],
+  "PlayStation 5": [
+   4120,
+   31
+  ],
+  "PlayStation Portal": [
+   1075,
+   2
+  ],
+  "TV 32 pol": [
+   696,
+   42
+  ],
+  "TV 40 pol": [
+   1050,
+   4
+  ],
+  "TV 42 pol": [
+   650,
+   8
+  ],
+  "TV 43 pol": [
+   1118,
+   21
+  ],
+  "TV 50 pol": [
+   1447,
+   30
+  ],
+  "TV 55 pol": [
+   1585,
+   17
+  ],
+  "TV 60 pol": [
+   1375,
+   2
+  ],
+  "TV 65 pol": [
+   2507,
+   7
+  ],
+  "TV 75 pol": [
+   4579,
+   5
+  ],
+  "Xbox 360": [
+   662,
+   17
+  ],
+  "Xbox One": [
+   1185,
+   26
+  ],
+  "Xbox Series S": [
+   2240,
+   2
+  ],
+  "iPhone 13": [
+   1886,
+   74
+  ],
+  "iPhone 13 Pro": [
+   2177,
+   26
+  ],
+  "iPhone 13 Pro Max": [
+   2630,
+   68
+  ],
+  "iPhone 14": [
+   2274,
+   61
+  ],
+  "iPhone 14 Plus": [
+   2419,
+   8
+  ],
+  "iPhone 14 Pro": [
+   2827,
+   29
+  ],
+  "iPhone 14 Pro Max": [
+   3148,
+   89
+  ],
+  "iPhone 15": [
+   2875,
+   41
+  ],
+  "iPhone 15 Pro": [
+   3487,
+   44
+  ],
+  "iPhone 15 Pro Max": [
+   3996,
+   62
+  ],
+  "iPhone 16": [
+   3623,
+   38
+  ],
+  "iPhone 16 Plus": [
+   4025,
+   2
+  ],
+  "iPhone 16 Pro": [
+   4570,
+   30
+  ],
+  "iPhone 16 Pro Max": [
+   5099,
+   89
+  ],
+  "iPhone 16e": [
+   2933,
+   3
+  ],
+  "iPhone 17": [
+   5187,
+   20
+  ],
+  "iPhone 17 Pro": [
+   6225,
+   14
+  ],
+  "iPhone 17 Pro Max": [
+   6900,
+   72
+  ],
+  "iPhone 18 Pro": [
+   8850,
+   2
+  ],
+  "iPhone 18 Pro Max": [
+   9192,
+   20
+  ]
  }
 }
