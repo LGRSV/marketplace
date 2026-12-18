@@ -35,11 +35,11 @@
   "status": "ativo",
   "titulo": "Tv Samsung",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Izabela Silva",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid029cKUC3cnh2oBca7cNAcQ9R6muZNCZr4GNKypyw8uA8UzNpDkm1B8iqzQHVWsbmw6l",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid05r1nexUgPPrhg3KYddxAAJK8Px2SV9dpCdwnJ4ccmPMLUCmEJLzQuMRCTqXtjfGgl",
+  "verificado": "2026-12-18"
  },
  "1000623946094987": {
   "cat": "iPhone",
@@ -8999,10 +8999,11 @@
   "status": "ativo",
   "titulo": "Iphone 17 256GB",
   "ultima_coleta": "2026-12-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Haylon Vinicius Mesquita Teles",
   "vendedor_desde": 2011,
-  "vendedor_id": "100002860991939"
+  "vendedor_id": "100002860991939",
+  "verificado": "2026-12-18"
  },
  "1136795395626591": {
   "cat": "iPhone",
@@ -14930,6 +14931,23 @@
   "vendedor_id": "100032262983675",
   "verificado": "2026-12-13"
  },
+ "1220328880651288": {
+  "cat": "iPhone",
+  "data_status": "2026-12-18",
+  "local": "Palmas, TO",
+  "mod": "iPhone 18 Pro Max",
+  "precos": [
+   [
+    "2026-12-18",
+    8750
+   ]
+  ],
+  "primeiro_visto": "2026-12-18",
+  "status": "ativo",
+  "titulo": "iPhone 18 pro max",
+  "ultima_coleta": "2026-12-18",
+  "ultimo_ativo": "2026-12-18"
+ },
  "1225218363498563": {
   "cat": "Galaxy",
   "data_status": "2026-11-19",
@@ -16419,11 +16437,11 @@
   "status": "ativo",
   "titulo": "Playstation 5 fat 825 gb com um controle e um jogo acompanha nota fiscal e caixa midia fisica soment",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Eduardo Batista de Souza",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02sJEMV7T2o4MP6F348XvdMQJuAjCBZZ4PxQt335FACFg36BwwLmEoRJYre6MzRBpel",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid02s5ZrsBwHLWdguwSYPTJHFXzUQ8dRz5GJH1u4AFHL8Cog4aVkHYsxYpoNoZEQn2sdl",
+  "verificado": "2026-12-18"
  },
  "1394864532717779": {
   "cat": "iPhone",
@@ -22173,7 +22191,7 @@
  },
  "1481665786844762": {
   "cat": "iPhone",
-  "data_status": "2026-12-09",
+  "data_status": "2026-12-18",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro Max",
   "precos": [
@@ -22183,10 +22201,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-09",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 15 Pro Max - 256GB",
   "ultima_coleta": "2026-12-09",
-  "ultimo_ativo": "2026-12-09"
+  "ultimo_ativo": "2026-12-09",
+  "vendedor": "Stanley Ribeiro",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100003094291733",
+  "verificado": "2026-12-18"
  },
  "1482005806592363": {
   "data_status": "2026-12-11",
@@ -25945,17 +25967,21 @@
    [
     "2026-10-24",
     5500
+   ],
+   [
+    "2026-12-18",
+    4900
    ]
   ],
   "primeiro_visto": "2026-10-24",
   "status": "ativo",
   "titulo": "iPhone 16 pro Max",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Dhone Milton",
   "vendedor_desde": 2013,
   "vendedor_id": "100005712154354",
-  "verificado": "2026-12-09"
+  "verificado": "2026-12-18"
  },
  "1587099000102123": {
   "cat": "Videogame",
@@ -43131,11 +43157,11 @@
   "status": "ativo",
   "titulo": "Tv Toshiba 43 pegadas smart nova",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Wender Maciel",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0o3rTut2Xz5jpSP59wZDtiu7QxjxyhmeWr6712rpj1LP5UrQkWLRbmJnacJj3gkiRl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid02rgdgUdScP3FxCAyyLWCsWAMg3nZHCwwtTMuSC8FZbwA6d1UCai8veQ35qH3P6TiAl",
+  "verificado": "2026-12-18"
  },
  "1951580492494442": {
   "cat": "iPhone",
@@ -56793,11 +56819,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 pro Max novo! Versão Americana! Na Garantia! Bateria 🔋 100%",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Binho Santos",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid0NufryUa3MfdyqpaNhy3uEmLva8weehgbGC5iTdRFNFXUamsagHCDHhoSJZUWNHCjl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid02SYT5YDz7koackLVkF4gTiBWy11N4ytcyx1qWDK1VUCEcej5GxKwKbD6PsbRwhbvGl",
+  "verificado": "2026-12-18"
  },
  "2907315902973855": {
   "cat": "iPhone",
@@ -63992,11 +64018,11 @@
   "status": "ativo",
   "titulo": "CINEMA ou JOGOS no FIRE TV stick 4k + Controle Gamer sem fio — Assista ou Jogue em Alta Definição 4K",
   "ultima_coleta": "2026-10-15",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02MpYfgM5FAnuS581DNNohJexQEa7G6Hyjaw4roKzbmZhTFPZyr5FsizDmrmxPmXnMl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid02MbtB4RZViNcoeDLJmh6npBXnEJxizqAhmTMoVBwVbwvJjhTU6SUDGgKj54Yaxrwrl",
+  "verificado": "2026-12-18"
  },
  "925523606818938": {
   "cat": "Jogos e acessórios",
@@ -64841,11 +64867,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 256 gb",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Ana Gabriele Silva",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid0dcpW1UvKwgcePWzzYiU8MECHBq5fKbn44qQZz75aZQDg44PBk2yF8g5mzboK7uwPl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid0dE116R8qfhQMQRsGnYY1qseFwAFnq1MyvVgysjykAv6eZLLVmgjbMJHxCYmQyeCEl",
+  "verificado": "2026-12-18"
  },
  "966704249393083": {
   "cat": "iPhone",
@@ -65113,11 +65139,11 @@
   "status": "ativo",
   "titulo": "Xbox 360 com Kinect, controle e varios jogos",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-12-09",
+  "ultimo_ativo": "2026-12-18",
   "vendedor": "Helio Augusto de Lima",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0YXQaPjeAP4itHTsLJVwLd9fLg7jy1S5LSz3Q96RMHdraTLkmFmdfbJkGreKNi9HVl",
-  "verificado": "2026-12-09"
+  "vendedor_id": "pfbid02cABnxV4EmzwT8kuegNy5UGLJpZ7PoAv2oziVARA2DRqAUGH2YG45EDHiARNzEPCGl",
+  "verificado": "2026-12-18"
  },
  "979961764967677": {
   "cat": "iPhone",
