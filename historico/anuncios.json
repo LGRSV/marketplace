@@ -8754,11 +8754,11 @@
   "status": "ativo",
   "titulo": "Tv Philco nova de 50 polegadas nova",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Wender Maciel",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid02ruJB6YxMqSLtM4cZcDhTocxQynFd1JCRsfzxAJ6yJDFbDFA33hyieo25vfneFhFBl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0o8zVZTpFXwWaNA3ZFovHGeCxaKnyGdFAEKroTbNLw4XSrNi4KEzLjweYtXuf4NWHl",
+  "verificado": "2026-12-19"
  },
  "1135812632201885": {
   "cat": "iPhone",
@@ -10476,6 +10476,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid0bPxG3Gtfph4hUN1N3Aj2CTx1SWQiS2XC9ZYWoZLE3pCp3RzMMQXLCoJvieCqLyhzl"
  },
+ "1148503237811018": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-19",
+    479
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "🔴🟡 ‼️PROMOÇÃO‼️RACK PARA TELEVISÃO",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Ana Vitoria Bueno",
+  "vendedor_desde": 2026,
+  "vendedor_id": "61592132510658"
+ },
  "1148596178120139": {
   "cat": "Videogame",
   "data_status": "2026-10-31",
@@ -11821,6 +11841,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "100000795556819",
   "verificado": "2026-12-16"
+ },
+ "1161765410091749": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-19",
+    419
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "🔴🟡 ‼️PROMOÇÃO‼️RACK PARA TELEVISÃO",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Ana Vitoria Bueno",
+  "vendedor_desde": 2026,
+  "vendedor_id": "61592132510658"
  },
  "1161821883409712": {
   "cat": "iPhone",
@@ -18432,11 +18472,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Mylena Oliveira",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02R3qpdA5qAK6r1MLo6Kk5WtAavVqgj3rvebxvq4MRVXXjsY7CrppLSgoQHF1WarGsl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0MHY964wirdd34Yi9kgLHpnDQvD1QTvAYhW6sutQkbCVU9fRfoiN7F78Ro37szXwVl",
+  "verificado": "2026-12-19"
  },
  "1426243746290194": {
   "cat": "iPhone",
@@ -22951,6 +22991,26 @@
   "vendedor": "Jhoon Laerte",
   "vendedor_desde": 2018,
   "vendedor_id": "100025342732043"
+ },
+ "1489812154218747": {
+  "cat": "TV",
+  "data_status": "2026-12-19",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-19",
+    450
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Televisão 32 polegadas",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Mateuz Moreira",
+  "vendedor_desde": 2020,
+  "vendedor_id": "100055448891097"
  },
  "1490058969699339": {
   "cat": "iPhone",
@@ -33414,7 +33474,7 @@
  },
  "1698781425252066": {
   "cat": "TV",
-  "data_status": "2026-12-10",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "TV 32 pol",
   "precos": [
@@ -33424,10 +33484,11 @@
    ]
   ],
   "primeiro_visto": "2026-12-10",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Televisão 32 polegadas obs não é smart",
   "ultima_coleta": "2026-12-10",
-  "ultimo_ativo": "2026-12-10"
+  "ultimo_ativo": "2026-12-10",
+  "verificado": "2026-12-19"
  },
  "1698881314536920": {
   "cat": "iPhone",
@@ -34043,11 +34104,11 @@
   "status": "ativo",
   "titulo": "🔥 PLAYSTATION 5 – 30TH ANNIVERSARY EDITION",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Cadu Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02wj6MqnaxKXadSUb7TVysGzFdA7E4oSDLcvbYKobsksgKAJMujXGPoFViiBc5gkmJl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0sxngJhSr1o5k7wd9y3tXgZn8GjW5tcvs2oTRssr6gLAwC3mKj58wwWmBSLEv1Pzyl",
+  "verificado": "2026-12-19"
  },
  "1709574764067759": {
   "cat": "Videogame",
@@ -37410,11 +37471,11 @@
   "status": "ativo",
   "titulo": "Teclado gamer com RGB com switch vermelho perfeito para jogos e para digitação",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Douglas Gabriel Sousa Silva",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid0311EBJdaacMrX75NKYizyKZsD65FgXnuhT1j7hFaJicKSa5WSrBeVNVFZZFjVLKfGl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0wEvVmYSUJrAXjxZH7NS5yMi2WVGSMsUsHewrhCYmru9DDqvWWbXZNss3k2TFvv9ul",
+  "verificado": "2026-12-19"
  },
  "1791479861905319": {
   "cat": "iPhone",
@@ -37436,6 +37497,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid0H3GRgspSBhUEZCiSPy1gkmybwgayCcpHq5RStd85EPNbHokFC86PWEfMYXwFg3esl",
   "verificado": "2026-12-16"
+ },
+ "1791718695242066": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-19",
+    269
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "🔴🟡 ‼️PROMOÇÃO‼️ RACK PARA TELEVISÃO",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Ana Vitoria Bueno",
+  "vendedor_desde": 2026,
+  "vendedor_id": "61592132510658"
  },
  "1792091042094079": {
   "cat": "Videogame",
@@ -40576,7 +40657,7 @@
  },
  "1847698852798472": {
   "cat": "iPhone",
-  "data_status": "2026-12-10",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro Max",
   "precos": [
@@ -40586,13 +40667,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-10",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 Pro Max",
   "ultima_coleta": "2026-12-10",
   "ultimo_ativo": "2026-12-10",
   "vendedor": "Kelry Laynne",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02m7aunnYFsGChomSRvtg7gjGmYBRuaHy8TzzB8DcNwBzK2JhUAV278pZPwT6FV9pxl"
+  "vendedor_id": "pfbid02m7aunnYFsGChomSRvtg7gjGmYBRuaHy8TzzB8DcNwBzK2JhUAV278pZPwT6FV9pxl",
+  "verificado": "2026-12-19"
  },
  "1847700019573857": {
   "cat": "iPhone",
@@ -40859,11 +40941,11 @@
   "status": "ativo",
   "titulo": "Capa de iPhone 13 i 14",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Poliana Pereira da Silva",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid03bqAZnoDY3nmkeb1bAEMkXAh4Ncv7ZXivW9CcPugvFRNU5KFft2paWvUhcBoeVp7l",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid027EcP8YDHw5Unajjsz9N9dSc3J7drmBcT67Vz7C5pcs27ubF9xA6RtjLSkqHDmpQMl",
+  "verificado": "2026-12-19"
  },
  "1853011882805518": {
   "cat": "iPhone",
@@ -43249,6 +43331,26 @@
   "vendedor": "Amanda Pereira",
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid02aNDbf5GbHrFQNVQGDy7m36tepnwvLukGwFaJaQP8SmmdbcrPkKkp9ekuqdiYXNsgl"
+ },
+ "1920554755864661": {
+  "cat": "TV",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "TV",
+  "precos": [
+   [
+    "2026-12-19",
+    300
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Televisão tá boa e nova só tá com essa listra aí",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Valdemar Ferreirasantos",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid02nkvxCY6iQfHy31hVyujs33YyGoyFR3fiCtcnkygyfU6WjJrkVgRh9oEr5Sgb2L2il"
  },
  "1921328472166484": {
   "cat": "iPhone",
@@ -58280,7 +58382,7 @@
  },
  "2936056373442088": {
   "cat": "iPhone",
-  "data_status": "2026-11-30",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "iPhone 15",
   "precos": [
@@ -58290,14 +58392,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-30",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 15 Branco 128GB — R$ 2.700,00",
   "ultima_coleta": "2026-11-30",
   "ultimo_ativo": "2026-12-10",
   "vendedor": "Pedro Pires",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0yhYeVQSvge2cGGyMi6yXkZPVXntybR17MPdECM1HbynxzinwGTVUMVT2tg2cRG9ml",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid033LKs49s15a41zYYzQ2EXB6nFKSP4ZS1ZWDPUxknA95qrNgAGMV4zQfwStqwRr63wl",
+  "verificado": "2026-12-19"
  },
  "29384422731245647": {
   "cat": "iPhone",
@@ -59064,7 +59166,7 @@
  },
  "29950697261199931": {
   "cat": "TV",
-  "data_status": "2026-11-10",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "TV 32 pol",
   "precos": [
@@ -59078,14 +59180,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-10",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Vendo televisão 32 polegadas",
   "ultima_coleta": "2026-11-10",
   "ultimo_ativo": "2026-12-10",
   "vendedor": "Camilly Barbosa",
   "vendedor_desde": 2017,
   "vendedor_id": "100021234563257",
-  "verificado": "2026-12-10"
+  "verificado": "2026-12-19"
  },
  "29954386817580539": {
   "cat": "Videogame",
@@ -63354,6 +63456,26 @@
   "vendedor_id": "pfbid0iu9weSEMhM7tkMAy38AC6QdmpLrUEoW87p1WHVK5w3ttiu8WLFyWRFdo1VfRt4CRl",
   "verificado": "2026-12-10"
  },
+ "4649657798641954": {
+  "cat": "TV",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "TV 86 pol",
+  "precos": [
+   [
+    "2026-12-19",
+    7800
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Tv 86 polegadas",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Thais Assunção",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid0SJFigLQgLercDJzoxMwLGAQVcpMyM4kGjM9KTYcXsvrba9mkPKwcW8kc7Lxjupaql"
+ },
  "4650066755225140": {
   "cat": "Jogos e acessórios",
   "data_status": "2026-10-29",
@@ -63990,11 +64112,11 @@
   "status": "ativo",
   "titulo": "🎮 PS5 30 ANOS – EDIÇÃO LIMITADA",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Cadu Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02wj6MqnaxKXadSUb7TVysGzFdA7E4oSDLcvbYKobsksgKAJMujXGPoFViiBc5gkmJl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0sxngJhSr1o5k7wd9y3tXgZn8GjW5tcvs2oTRssr6gLAwC3mKj58wwWmBSLEv1Pzyl",
+  "verificado": "2026-12-19"
  },
  "4744452672455294": {
   "cat": "TV",
