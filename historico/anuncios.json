@@ -6413,11 +6413,11 @@
   "status": "ativo",
   "titulo": "S25 ultra 256Gb",
   "ultima_coleta": "2026-10-12",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Jonathan Souza Passos",
   "vendedor_desde": 2009,
-  "vendedor_id": "pfbid0HnQER3pcBCci5F5ePxBw3Sp5vPa1fZkBbVQKh73RnuYM4Se3GG652tRQLcpvEdvrl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02MRBSyoEga8cu3YG99RLtPZq89sywFop5VtY9Lq1ZTmJWZ78curRwFmpdHhRxWJT7l",
+  "verificado": "2026-12-19"
  },
  "1119696780483598": {
   "cat": "iPhone",
@@ -9123,11 +9123,11 @@
   "status": "ativo",
   "titulo": "Vendo dois jogos de PS5",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Luis Eduardo",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid07PLt19pDZJezBotxzXzUrx2CYefgqdJvCcsJdH9aSZSYmMaToXYdnMdak3wRdLFzl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02B286ZuEHxSBuiAvigUj8gBANBuQELxeY245Y2y31SNZaBynskiKCH3AD5gLKMJMal",
+  "verificado": "2026-12-19"
  },
  "1137156065357266": {
   "cat": "iPhone",
@@ -10680,16 +10680,21 @@
    [
     "2026-12-10",
     35
+   ],
+   [
+    "2026-12-19",
+    20
    ]
   ],
   "primeiro_visto": "2026-12-10",
   "status": "ativo",
   "titulo": "Capinha iPhone 15 Pro Max com Suporte MagSafe (Azul-clara)",
   "ultima_coleta": "2026-12-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Ana Macedo",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02dygNPujXBk3px4oWzg93pG1AomZwAby7fv9pwjzyBPMiVnWUTmsKGH6XXwhyTCAwl"
+  "vendedor_id": "pfbid02eEyQLdnyZ45iX5tvKkY7VBh7x1FCQEjAgmdQczDFxPez4KK4hGU21cgGLgxy6Ptxl",
+  "verificado": "2026-12-19"
  },
  "1149946757566411": {
   "cat": "iPhone",
@@ -11485,6 +11490,26 @@
   "vendedor_desde": 2019,
   "vendedor_id": "pfbid02LDhxye4S2FYT9nKPQTzR3rXhciJ33Z8MHGRDXBtgsAXMYjZ4uUHGEkBvrNuXwkjwl",
   "verificado": "2026-12-05"
+ },
+ "1156953336959091": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-19",
+    950
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Vendo 11 pro max ou troco em iPhone 13 com volta minha",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Cleiton Rodrigues",
+  "vendedor_desde": 2014,
+  "vendedor_id": "pfbid02es823icNqv1JrLqXgsg7bp9QEqXnVr3n2XNDwLkJtVz6fKye6AGcNN6gC7oTC96sl"
  },
  "1157235543494990": {
   "cat": "iPhone",
@@ -14771,7 +14796,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max 128GB Cinza 100%",
   "ultima_coleta": "2026-12-10",
-  "ultimo_ativo": "2026-12-10"
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Jackson Ferreira",
+  "vendedor_desde": 2014,
+  "vendedor_id": "100007476306466",
+  "verificado": "2026-12-19"
  },
  "1197760752777568": {
   "cat": "iPhone",
@@ -17057,11 +17086,11 @@
   "status": "ativo",
   "titulo": "IPHONE 15 128GB TODO ORIGINAL",
   "ultima_coleta": "2026-11-11",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Gabriel Pimentel",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02kHyCtRUX6dPaLUZpz3AvGJxmCh8ZkWvPQnhx5EEqBug3hCoypsK6acHgUDnrhJxal",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0gXfXMLLQnxVtGRJb6tHXtoo6FaMVXgAqc85SjSoZ9jbKZWu55g1nUgJ9smviRGe7l",
+  "verificado": "2026-12-19"
  },
  "1405918804994590": {
   "cat": "Jogos e acessórios",
@@ -19529,10 +19558,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 Pro - 256 GB",
   "ultima_coleta": "2026-12-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Leonardo Ananias",
   "vendedor_desde": 2016,
-  "vendedor_id": "100012376392739"
+  "vendedor_id": "100012376392739",
+  "verificado": "2026-12-19"
  },
  "1440926920839860": {
   "cat": "iPhone",
@@ -20970,11 +21000,11 @@
   "status": "ativo",
   "titulo": "iPhone 18 pro max",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid09Tao348yrW8eg7Xxom2pqGJvoEfbCWYMNr1rRdfSi4GzVDxAN9eB1a3zR8cqNKZkl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02D6N1boZ4FVEjUgLDSLhvb1UAq31jkjAfMCP4ZnDiywzrLdrzMTgKrgzQp2Z1Awrml",
+  "verificado": "2026-12-19"
  },
  "1460622422230762": {
   "cat": "Videogame",
@@ -23889,7 +23919,7 @@
  },
  "1505982664991914": {
   "cat": "iPhone",
-  "data_status": "2026-12-10",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -23899,13 +23929,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-10",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Iphone 14 pro max",
   "ultima_coleta": "2026-12-10",
   "ultimo_ativo": "2026-12-10",
   "vendedor": "Luis Sampaio",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid02LKWKapYsG1bqkYXaRXR7TeBrZsgGKGYzUBuVctB7UzrRLZmzvetp8HumSKrDrbXRl"
+  "vendedor_id": "pfbid02LKWKapYsG1bqkYXaRXR7TeBrZsgGKGYzUBuVctB7UzrRLZmzvetp8HumSKrDrbXRl",
+  "verificado": "2026-12-19"
  },
  "1506790704630529": {
   "cat": "Videogame",
@@ -24869,6 +24900,26 @@
   "vendedor": "Jessica Ramos",
   "vendedor_desde": 2022,
   "vendedor_id": "pfbid02b5AquNNmupobSZ2GY17bAndsAeuzSwR6Xp4cNBjwCCzZuEV24nG8BZCR8TEfcxLEl"
+ },
+ "1529076652651546": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    2800
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Iphone 13 pro max 512gb",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Marcos Silas Silva Nunes",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid0SEsPFHemPxQbVNhswCk9yDCGc8goqPzPYVNUCnVrXqG1rAhXqaA2VcLtRD9Cb9CHl"
  },
  "1529116392456341": {
   "cat": "iPhone",
@@ -27783,17 +27834,21 @@
    [
     "2026-11-11",
     289
+   ],
+   [
+    "2026-12-19",
+    299
    ]
   ],
   "primeiro_visto": "2026-10-10",
   "status": "ativo",
   "titulo": "Controle Ultimate 2 Bluetooth Para N. Switch E PC - Com Sensor de movimentos (Giroscópios) Lacrado",
   "ultima_coleta": "2026-10-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02MpYfgM5FAnuS581DNNohJexQEa7G6Hyjaw4roKzbmZhTFPZyr5FsizDmrmxPmXnMl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0J4Ez9Fw8ryyi3eLB78CZQVgu1pLS3WXckh99SuWLj2nWjPoPbZZ2fyz6FooKd4TVl",
+  "verificado": "2026-12-19"
  },
  "1618665783258754": {
   "cat": "iPhone",
@@ -28431,6 +28486,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid0HDRRz26B1EsvspVtLescuLUmibdNhPWxWkz7884Zas78peFQJGXkGccEEe4txxdtl",
   "verificado": "2026-12-13"
+ },
+ "1627580269194989": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    4999
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "IPHONE 16 PRO MAX 256GB IMPECÁVEL",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Rosemir Pereira",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid02RtfUXLVCNtBjT4Pz86VBSFhtg5jEDhmPDtC359Rx8dCACBhp1qNQEkkC44Y1wj4Gl"
  },
  "1627776088358826": {
   "cat": "Videogame",
@@ -42772,6 +42847,26 @@
   "vendedor_id": "61592287096701",
   "verificado": "2026-12-16"
  },
+ "1895386848322786": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 14 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    2400
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Iphone 14 pro max 128gb",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Murilo Melo",
+  "vendedor_desde": 2024,
+  "vendedor_id": "61556933757419"
+ },
  "1896977111666476": {
   "cat": "iPhone",
   "data_status": "2026-12-05",
@@ -51647,11 +51742,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 todo original",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Rayssa Santos",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid02jLpR8qhERwnK1nvoCLm2PTALcdoJvzPU8Wdah589qcGKJqXcEp6WFVKcS4cxwxjNl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02jRxSnRUwytVwioJuBps3yxRRWpAM7vUx5Z4zYQWRcvawLV1FjonFsVuSCkcRxo1cl",
+  "verificado": "2026-12-19"
  },
  "2345125936274346": {
   "data_status": "2026-12-11",
