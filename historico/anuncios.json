@@ -690,17 +690,21 @@
    [
     "2026-12-01",
     1600
+   ],
+   [
+    "2026-12-19",
+    1450
    ]
   ],
   "primeiro_visto": "2026-12-01",
   "status": "ativo",
   "titulo": "Ps4",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Lucas Souza",
   "vendedor_desde": 2011,
   "vendedor_id": "100003206094570",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-19"
  },
  "1020763447703487": {
   "cat": "iPhone",
@@ -4923,6 +4927,26 @@
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid0p2D2cdfkDibHyEC45ZJW7zsdDT3X8T5Stt2xTCJhDFBN1CZciPz73Ne5ZvYmbtjXl",
   "verificado": "2026-12-13"
+ },
+ "1106459032450235": {
+  "cat": "Videogame",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "PlayStation 4",
+  "precos": [
+   [
+    "2026-12-19",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "PLAYSTATION 4 500mg",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Byanca L. Borges Tavares",
+  "vendedor_desde": 2009,
+  "vendedor_id": "pfbid09XJUi17dLDD2fSaZh4yuCHisMwMvHHeQJBerVoq5URdGMzwJ49xCgSYqbk4YejbZl"
  },
  "1106596985345513": {
   "cat": "iPhone",
@@ -11454,6 +11478,26 @@
   "vendedor_id": "pfbid0fPU3Q2AJFpPkMrsyBEsYG4ZCohhNHnQjgUJUnRc439FGNi8J7oCwrM3Qr89iYMg9l",
   "verificado": "2026-12-05"
  },
+ "1156188293787497": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    3100
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Iphone 15 pro max 256 - face id off",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Euris Espindola",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid02o63QkmYB2sEcaKjRsjRTq9cSFdqGVbmxyo6XVKf9gThYdp8SMNgXqVWbXwjh7YFbl"
+ },
  "1156361350373843": {
   "cat": "iPhone",
   "data_status": "2026-11-30",
@@ -13829,11 +13873,11 @@
   "status": "ativo",
   "titulo": "IPHONE 15 PRO 128g (Muito conservado)",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Murilo Melo",
   "vendedor_desde": 2024,
   "vendedor_id": "61556933757419",
-  "verificado": "2026-12-10"
+  "verificado": "2026-12-19"
  },
  "1179826591445962": {
   "cat": "iPhone",
@@ -24875,11 +24919,11 @@
   "status": "ativo",
   "titulo": "Iphone 13 Pro Max",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Felipe Kauan",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid037V2AQUuGor2kXo1FDz89shxAZbPxgDd8zVQ1ApFViTZLv4XcRAuvNkmPUt2cQyF7l",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid037kKCMCxjBAB7s9EDEjViLFbiGwxCcewXYaJLtxfvoMeKPXbAQCdJa4EHxbZwPXgil",
+  "verificado": "2026-12-19"
  },
  "1526117862684171": {
   "cat": "iPhone",
@@ -27237,11 +27281,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Iandro De Medeiros",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0vKx9KfMfpBAZr8Uh6SSLtrjdW73sCXQiAj62SL4bNp6PGFW51ZBKEUz8BUqa3gZzl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02yxjMtQmkD4zLsob2BGJW4K1i39ivwqbHqnoTzKXrM8cECH8ZcuQZX4gNUL9BQvD9l",
+  "verificado": "2026-12-19"
  },
  "1607477900850505": {
   "cat": "iPhone",
@@ -32979,11 +33023,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 32 polegadas",
   "ultima_coleta": "2026-11-18",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-19"
  },
  "1690024356254325": {
   "cat": "Videogame",
@@ -35199,11 +35243,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 pro Max",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Bruno Sampaio",
   "vendedor_desde": 2018,
   "vendedor_id": "100028442361125",
-  "verificado": "2026-12-10"
+  "verificado": "2026-12-19"
  },
  "1733843564552216": {
   "cat": "Videogame",
@@ -41973,6 +42017,26 @@
   "vendedor_id": "100003022591589",
   "verificado": "2026-12-19"
  },
+ "1871270810856060": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    5300
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "IPHONE 16 PRO MAX 256GB 💰 R$ 5300,00 Bateria 93% Celular impecável Não faço TROCAS NOVO",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02aC4bMvzrUNCMLdmS2hSZDvBpxA4UQ79Gno9DwLK4maSH7LecRfHbxagaVamfgQaGl"
+ },
  "1871865177460561": {
   "data_status": "2026-12-19",
   "local": "Miranorte, TO",
@@ -47250,7 +47314,7 @@
  },
  "2139260476796781": {
   "cat": "TV",
-  "data_status": "2026-11-18",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "TV 65 pol",
   "precos": [
@@ -47260,14 +47324,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "📺 Smart TV TCL 65\" – Excelente estado!",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Cristiano Mendes",
   "vendedor_desde": 2011,
   "vendedor_id": "100002988458229",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-19"
  },
  "2139811873300292": {
   "cat": "TV",
@@ -55810,6 +55874,26 @@
   "vendedor_id": "100023268409305",
   "verificado": "2026-11-26"
  },
+ "2665921533889112": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    5300
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "IPHONE 16 PRO MAX 256GIGAS",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02aC4bMvzrUNCMLdmS2hSZDvBpxA4UQ79Gno9DwLK4maSH7LecRfHbxagaVamfgQaGl"
+ },
  "2666180337157157": {
   "cat": "Videogame",
   "data_status": "2026-12-17",
@@ -56175,7 +56259,7 @@
  },
  "2716114895501995": {
   "cat": "Videogame",
-  "data_status": "2026-12-11",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "Xbox One",
   "precos": [
@@ -56185,13 +56269,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-11",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Xbox one",
   "ultima_coleta": "2026-12-11",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Daniel Hernandes Fidalgo Silva",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0JBt8b6NMTECrFurDtr5rtpyyc8ZAiM6bfyKvFgxFexvPUkkxd5Lp2WyAbiTEa6vYl"
+  "vendedor_id": "pfbid0JBt8b6NMTECrFurDtr5rtpyyc8ZAiM6bfyKvFgxFexvPUkkxd5Lp2WyAbiTEa6vYl",
+  "verificado": "2026-12-19"
  },
  "2718175305602273": {
   "cat": "Galaxy",
@@ -59027,10 +59112,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 PRO MAX DESERT 256G NÃO FAÇO TROCAS",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Amanda Pereira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0WZHNoBan5ByshDdbpfxGwbmVPotxdBKotVhPafKXm1FMykSAj2wtB6p8cg5uGvyJl"
+  "vendedor_id": "pfbid02aC4bMvzrUNCMLdmS2hSZDvBpxA4UQ79Gno9DwLK4maSH7LecRfHbxagaVamfgQaGl",
+  "verificado": "2026-12-19"
  },
  "29645369271742612": {
   "cat": "iPhone",
@@ -64368,11 +64454,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max 256gb",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Lidia Alencar",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid0D5A9WSkh5J1jocAAFjeFtrtkQqptAj88aPZPWxqTpdXwGsbppTj7GSZU3oEwQayRl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0DLTBTAp9SUPFkG2vXEdWm42bJcRDaq94eG7Ra4wRwX63HppaJyJfcpMZsMggo3Trl",
+  "verificado": "2026-12-19"
  },
  "4741368156094241": {
   "cat": "TV",
