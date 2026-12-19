@@ -3668,6 +3668,26 @@
   "vendedor_id": "pfbid0afmxDFoZmv87R3WY3AdY92mwPhwQ11qa8b27C2y6VNNdo5zvS2xkc5YFcdnNTN75l",
   "verificado": "2026-11-01"
  },
+ "1094991753562351": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    5300
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "OPORTUNIDADE ÚNICA iPhone 16 pro max 256GB DESERT",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WpaQjueESY9tr8NkUHSBtqSBYdZc5rZakvsrEvQm3wu4yXaxGRGSfZQnWiBXYueBl"
+ },
  "1095030800216760": {
   "cat": "iPhone",
   "data_status": "2026-12-13",
@@ -7079,6 +7099,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid0upuKoTWvPBxAvTHB4Nc8uWYK77KpyTkwX3kP3bpkMzFGSxBUWQBAbs7hUftvvE4vl",
   "verificado": "2026-12-13"
+ },
+ "1124700717236463": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    5300
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "IPHONE 16 pro max 256GB",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WpaQjueESY9tr8NkUHSBtqSBYdZc5rZakvsrEvQm3wu4yXaxGRGSfZQnWiBXYueBl"
  },
  "1124769063235481": {
   "data_status": "2026-10-15",
@@ -11909,7 +11949,7 @@
  },
  "1162342676657644": {
   "cat": "iPhone",
-  "data_status": "2026-12-10",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "iPhone 15",
   "precos": [
@@ -11919,13 +11959,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-10",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 15 128gb",
   "ultima_coleta": "2026-12-10",
   "ultimo_ativo": "2026-12-10",
   "vendedor": "Thiago Melo Leal",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid037NaRPHjUCEyScjbY17CJoSHoWnGznbPXs8JGLbsTRgo8r9P6ScKUuYm4GVqDmaAPl"
+  "vendedor_id": "pfbid037NaRPHjUCEyScjbY17CJoSHoWnGznbPXs8JGLbsTRgo8r9P6ScKUuYm4GVqDmaAPl",
+  "verificado": "2026-12-19"
  },
  "1162417276741017": {
   "cat": "iPhone",
@@ -12911,11 +12952,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 ORIGINAL - IMPECÁVEL",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Lucas Schiling",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0233WAMLrfU5wUgJvMcGyBXUMgfnGWsDESuxgVZ5gXRi1YpFmXMJ1ZEeNvXxQQvUcfl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid036gHNv6Gjry6moFtXfohd3ibDuAP3KxFs3bRi937tA1YpUCwcukkJNjxgQXypNKN7l",
+  "verificado": "2026-12-19"
  },
  "1173645211867040": {
   "cat": "iPhone",
@@ -13066,6 +13107,26 @@
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid0Hu4uzEY4syPiGSYmG3umpgW5hFsVJJ8GdDdwf5UjP3Poux6cfjD3JaY4sw9Hvrvbl",
   "verificado": "2026-12-19"
+ },
+ "1174536311786944": {
+  "cat": "TV",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "TV 75 pol",
+  "precos": [
+   [
+    "2026-12-19",
+    4699
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Smart TV TCL 75\" QLED 4K — NOVA E LACRADA",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Jessica Jarder",
+  "vendedor_desde": 2017,
+  "vendedor_id": "pfbid02vkdt9q4gReX75m6svpp8GC3pqzrjTGZo2jikmmgQsddv6jt4QuRXsMhizRV812z1l"
  },
  "1174681252230272": {
   "cat": "TV",
@@ -13764,6 +13825,26 @@
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
   "vendedor_id": "100078381526916"
+ },
+ "1181643537903063": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-19",
+    5300
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "iPhone 16 pro max 256GB 💰 R$ 5300,00 Bateria 93% Ótimo estado NÃO FAÇO TROCAS",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WpaQjueESY9tr8NkUHSBtqSBYdZc5rZakvsrEvQm3wu4yXaxGRGSfZQnWiBXYueBl"
  },
  "1182008770921941": {
   "cat": "Videogame",
@@ -14798,7 +14879,7 @@
  },
  "1201879802519793": {
   "cat": "TV",
-  "data_status": "2026-12-10",
+  "data_status": "2026-12-19",
   "local": "Palmas, TO",
   "mod": "TV 40 pol",
   "precos": [
@@ -14808,13 +14889,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-10",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "TV Samsung 40\" LED (Não é Smart)",
   "ultima_coleta": "2026-12-10",
   "ultimo_ativo": "2026-12-10",
   "vendedor": "Danielly Gomes",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0q2rPSXQKPwKVAEUohaVubTptNwd8m2hWrNaEx3xfyMSL4U8iSfGwTs6mmCHMXsatl"
+  "vendedor_id": "pfbid02tfdc1GpPnwppDfsAWzvSTKFYet2ArEASTtsQiRc1Us11syjYQiU4javZMRiSW97Vl",
+  "verificado": "2026-12-19"
  },
  "1202372155779184": {
   "cat": "TV",
@@ -19365,11 +19447,11 @@
   "status": "ativo",
   "titulo": "PlayStation 5 ! Lacrado!!! ‼️‼️‼️",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Breno Barbosa",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0ZtUYyhi6MxN6wWMWqhLAZyRvh5AnZYZg1rmbeeQPVnigPTE3wdVidayU62tSRxT6l",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02dXFmYT8AksZEY9vf5gRqcDnfDMg4NCojNfyqrVAEdYT9ZD3Ghbbt9eCMfjZJzzDwl",
+  "verificado": "2026-12-19"
  },
  "1440749601474549": {
   "data_status": "2026-12-10",
@@ -19468,11 +19550,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 256gb",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Wallysson Martins",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid0HnwuL4bUpN7cDHuMXtdLP5R9AvqwYmsLTQM1HJoVKFf7zetTjcH3rHvrfTLjStkRl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid02MRj7tp1ZDGFNy4ETz2wCnf2wv4buLXRiZbjNMhb5ZTuNRR9t5f6xzkCPqkUAYngLl",
+  "verificado": "2026-12-19"
  },
  "1441939747540836": {
   "cat": "iPhone",
@@ -40964,11 +41046,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Iandro De Medeiros",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0vKx9KfMfpBAZr8Uh6SSLtrjdW73sCXQiAj62SL4bNp6PGFW51ZBKEUz8BUqa3gZzl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0v7HehjqvMbXBbtczur7nL9J3vokG9AdoUUAkVLfnmkgT7oo8gTR5t5en6zwLJXLLl",
+  "verificado": "2026-12-19"
  },
  "1858373542147136": {
   "cat": "iPhone",
@@ -41555,10 +41637,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128GB Novo Lacrado",
   "ultima_coleta": "2026-12-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Juliana Freitas",
   "vendedor_desde": 2011,
-  "vendedor_id": "100003022591589"
+  "vendedor_id": "100003022591589",
+  "verificado": "2026-12-19"
  },
  "1871865177460561": {
   "data_status": "2026-12-19",
@@ -43040,6 +43123,26 @@
   "vendedor_id": "pfbid038J5UmgnTPRGH1T5h1WsJmNJGPF5w1JoAeF4mdNggztZbn4BZBrGWAhkZAYNnLC3al",
   "verificado": "2026-12-05"
  },
+ "1915104756320962": {
+  "cat": "TV",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-19",
+    1800
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Kit Completo de Informática – PC, Smart TV 32”, Impressoras, Nobreak e Acessórios",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Marcio Silva",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid0WtcoLeCzdZpWmo3LHEB3fMQuuJ36LtUNb5sWuvs7ii5BComdbRcvvijWXfHjqBgGl"
+ },
  "1915174613231302": {
   "cat": "iPhone",
   "data_status": "2026-12-16",
@@ -43937,11 +44040,11 @@
   "status": "ativo",
   "titulo": "TV smart 75 polegadas",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Eriky Supla",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid02KjsR7djPAGghQEh9Ff64TzGMd2jfwUeqckvghAvZSd3XxUmiAhw5CoD9MqTDW93nl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0FyZjaYbGrdut1BmEZmjPE76xkqxPUzvJx7pttYCmH2eaVP4fPTDSsRCQ4ua2YCcDl",
+  "verificado": "2026-12-19"
  },
  "1978146059521947": {
   "cat": "Videogame",
@@ -48686,11 +48789,11 @@
   "status": "ativo",
   "titulo": "Tv smart 32",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Rafaela Araújo",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02Yoa11k5kBwFmFUZzE5LSFaZWzsDQ5cKNg62LWrDUmDE5oXBP6Zq1p33TrhjchThcl",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0V3GKUewdtGRfLdno3H3XabSvctnoQEot23BZ7LAhfcGrWuKQ9u4uL6G2gimvBkUAl",
+  "verificado": "2026-12-19"
  },
  "2215318736006377": {
   "cat": "iPhone",
@@ -51527,11 +51630,11 @@
   "status": "ativo",
   "titulo": "Controle Gamer Sem Fio X15 Compatível com PC, Smart TV, TV Box, Nintendo Switch e Celulares (Android",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-10",
+  "ultimo_ativo": "2026-12-19",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0JGuUmBStKS3V3Pfmv1EdV9NXihvg3AfJbngQ8TxMfZKYH888XUuG5FvFuMtUSDY5l",
-  "verificado": "2026-12-10"
+  "vendedor_id": "pfbid0J4Ez9Fw8ryyi3eLB78CZQVgu1pLS3WXckh99SuWLj2nWjPoPbZZ2fyz6FooKd4TVl",
+  "verificado": "2026-12-19"
  },
  "2352008842250654": {
   "cat": "Jogos e acessórios",
@@ -58834,6 +58937,26 @@
   "vendedor_desde": 2022,
   "vendedor_id": "100082500743707",
   "verificado": "2026-12-14"
+ },
+ "29843862531914056": {
+  "cat": "iPhone",
+  "data_status": "2026-12-19",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-19",
+    1849
+   ]
+  ],
+  "primeiro_visto": "2026-12-19",
+  "status": "ativo",
+  "titulo": "Iphone 13 128GB IMPECÁVEL ORIGINAL",
+  "ultima_coleta": "2026-12-19",
+  "ultimo_ativo": "2026-12-19",
+  "vendedor": "Rosemir Pereira",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid02RtfUXLVCNtBjT4Pz86VBSFhtg5jEDhmPDtC359Rx8dCACBhp1qNQEkkC44Y1wj4Gl"
  },
  "29914532874849293": {
   "cat": "iPhone",
