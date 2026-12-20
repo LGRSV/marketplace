@@ -11267,11 +11267,11 @@
   "status": "ativo",
   "titulo": "iPhone 16e 256 gb",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Arthur Germano",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0uuNxC4YNvt8Ps5MfhforjMKE1JQsgvdEnVzhy8PssoUtewyCQBCJeEaoAnccEAvZl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02yYAAkoxTKkM274Zyj2yeH4U33i8dCgzt9ayQsHEkpq85Cq27jeY8pE4iJLf7rjttl",
+  "verificado": "2026-12-20"
  },
  "1155117540354808": {
   "cat": "iPhone",
@@ -14092,10 +14092,11 @@
   "status": "ativo",
   "titulo": "Vendo iphone 13 pro max",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Kauan Lima",
   "vendedor_desde": 2026,
-  "vendedor_id": "61590114908593"
+  "vendedor_id": "61590114908593",
+  "verificado": "2026-12-20"
  },
  "1183239467542524": {
   "cat": "iPhone",
@@ -22194,6 +22195,26 @@
   "vendedor_desde": 2014,
   "vendedor_id": "100007574412652"
  },
+ "1473861734953240": {
+  "cat": "Videogame",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-20",
+    1400
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "X box One S 1000GB",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Warlley Assis",
+  "vendedor_desde": 2014,
+  "vendedor_id": "pfbid058Wr4QxXHYixAemJdKkiXUGWBKAcTJ6EH4mJkWBz21sxUxGqqgsZnLPVsRj3r4uYl"
+ },
  "1473909681296384": {
   "cat": "TV",
   "data_status": "2026-11-22",
@@ -30206,6 +30227,26 @@
   "vendedor_id": "100002730958245",
   "verificado": "2026-12-12"
  },
+ "1649783986220450": {
+  "cat": "Videogame",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-12-20",
+    800
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "Xbox 360 desbloqueado, com jogos original",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Samuel Nascimento",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid036H2FFPnwoKD29YJaqgSuaTi9Z4TzpW2EwPeXYgQNE174JQKdxDVJaWYTGhLk17QCl"
+ },
  "1649974313543262": {
   "cat": "iPhone",
   "data_status": "2026-11-30",
@@ -35270,7 +35311,7 @@
  },
  "1726290235727810": {
   "cat": "Videogame",
-  "data_status": "2026-12-11",
+  "data_status": "2026-12-20",
   "local": "Palmas, TO",
   "mod": "Xbox One",
   "precos": [
@@ -35280,13 +35321,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-11",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Xbox one s",
   "ultima_coleta": "2026-12-11",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "João Ricardo Zampieri",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid025kf75TCZ55KmNGhea2NrqhoJQWGRfX83F5kyDCgDZi4T25qP3SRTJNEHJcxVRBMUl"
+  "vendedor_id": "pfbid0zMRYN4SmUSVpdYKvc6YpgUjcJk91Fi3dFvaVRoX36erdx1ULjgdWNQywMNF5hmEl",
+  "verificado": "2026-12-20"
  },
  "1729573045250089": {
   "cat": "Videogame",
@@ -37681,16 +37723,21 @@
    [
     "2026-12-11",
     2300
+   ],
+   [
+    "2026-12-20",
+    2100
    ]
   ],
   "primeiro_visto": "2026-12-11",
   "status": "ativo",
   "titulo": "IPHONE 14 128Gb",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "José Henrique",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid09cktdKB9gAHe18uRKJxmyWM9C5no1VsEk5tVX7TVWx91sSR6L32i6pofHqca5Ehdl"
+  "vendedor_id": "pfbid02DFY7C4bE5HPVY6NK9vdaPNP5GsVRZcKKp71E8bYUzHvNEWS1fW19J9mDW4JGoD7Rl",
+  "verificado": "2026-12-20"
  },
  "1786016312673579": {
   "cat": "iPhone",
@@ -39890,6 +39937,26 @@
   "vendedor_id": "pfbid0ASEkbocD6ujtwYnxwh7KVXwmL9pQSHW4bcvWXTYvskAf3D7mmeJxTmNMeQ9ai9mrl",
   "verificado": "2026-10-31"
  },
+ "1822112418905852": {
+  "cat": "Videogame",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "Xbox Series S",
+  "precos": [
+   [
+    "2026-12-20",
+    2499
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "Xbox series s",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Nycolas Ribeiro",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid02U2BVM2NW3ZUN44qc2Dd1UfWfu45MxYq9G9TW7w8LeYQLF6e2iuYa6N9hrHj8YPTyl"
+ },
  "1822672899551026": {
   "cat": "iPhone",
   "data_status": "2026-12-07",
@@ -41413,11 +41480,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max 128gb",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Filipe Aguiar",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid0uZwVVDqbX7wc9F8PxqrHV8DZxhXU1evVkQbaYEJLaD8fntphsPXmKXcn6T9jQEYgl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02yggEccpsjk2SDwdEuMPrdU6XCPp6WaUVBQNER2YCCwzueR8h7MzPArPo2ENLZgj4l",
+  "verificado": "2026-12-20"
  },
  "1853411212459680": {
   "cat": "iPhone",
@@ -42018,7 +42085,7 @@
  },
  "1868259431026731": {
   "cat": "Videogame",
-  "data_status": "2026-11-06",
+  "data_status": "2026-12-20",
   "local": "Palmas, TO",
   "mod": "Xbox One",
   "precos": [
@@ -42040,14 +42107,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-06",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Xbox one s",
   "ultima_coleta": "2026-11-06",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Davi Nascimento",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02k1hSHTfCcN89JC9rThF8LsyFP8zj5AseCD6ncCztSZu76oFW8PXJsGGQxEAEyLvQl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0gFPkkNX6JkXWcw1aMShr5YLNwxGmyhk9CkT6nH1jRJUj6sS6GqL3nTtkMM8BFUPhl",
+  "verificado": "2026-12-20"
  },
  "1868561124185351": {
   "cat": "iPhone",
@@ -46385,11 +46452,11 @@
   "status": "ativo",
   "titulo": "IPHONE 15 128gb SUPER NOVO",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Murilo Melo",
   "vendedor_desde": 2024,
   "vendedor_id": "61556933757419",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "2076743699674344": {
   "cat": "iPhone",
@@ -52195,10 +52262,11 @@
   "status": "ativo",
   "titulo": "ALUGUEL DE PS5",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Isac Ribeiro Luz",
   "vendedor_desde": 2011,
-  "vendedor_id": "100003265208200"
+  "vendedor_id": "100003265208200",
+  "verificado": "2026-12-20"
  },
  "2346408479427965": {
   "cat": "iPhone",
@@ -53896,6 +53964,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid02H1hkv9bp4zCQNrFMzgBRzqKbeuusfU2h9HYJeBrajMfoGX3ZiPVC73JRrbxYhXGCl",
   "verificado": "2026-10-27"
+ },
+ "2438154390056668": {
+  "cat": "Videogame",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-20",
+    900
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "Vendo Xbox one",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Éverton Bazilio",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid02NkB6j9bzkTTku1kxhhRgGDR8qqLR6bK7WbjVsrjdasSLsyoCfAAR172t5Ms4tEq2l"
  },
  "2446974339168510": {
   "cat": "iPhone",
@@ -60101,11 +60189,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 55 polegadas 4K",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "3019862595022533": {
   "cat": "iPhone",
@@ -64408,11 +64496,11 @@
   "status": "ativo",
   "titulo": "Vendo IPhone 14 Pro Max",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Imob Tropical",
   "vendedor_desde": 2017,
   "vendedor_id": "100015598214829",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "4672387753027904": {
   "cat": "iPhone",
@@ -65119,6 +65207,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
   "verificado": "2026-12-16"
+ },
+ "5262199637339784": {
+  "cat": "Videogame",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-20",
+    1150
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "XBOX ONE S 1TERA",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Tamires Amaral",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0NN1KVEHuixA9gHbX9vSXu7F4j4QAfeUCbQWA9WiK25Y8XJRzfNzWmAJTTosTKdFPl"
  },
  "5456449587914122": {
   "cat": "iPhone",
