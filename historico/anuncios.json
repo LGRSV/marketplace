@@ -7223,11 +7223,11 @@
   "status": "ativo",
   "titulo": "Ps5 slim 4 meses de uso!",
   "ultima_coleta": "2026-10-10",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Davyd Freitas",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02aTfmE2w7EoxfByRWStitXeYeUhXVqsvKEmUFdBKLc8eUFVMocB5eNmCM7xZBwNJZl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0WnW7LXaiUxF4YzmvZKSpnRQSbxeELWZYbJLQEjowsEu28q1jMgmJXwLbwojERSsjl",
+  "verificado": "2026-12-20"
  },
  "1124949627013136": {
   "cat": "iPhone",
@@ -12990,10 +12990,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128GB",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Thiago Henrique Reimão",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid0mz3PYsmQ3j8aC6PHp9o2Rk7p1f28WyEWsX1bSCoqoLGWabapGfM3gB5VgAqPievvl"
+  "vendedor_id": "pfbid02qcpc7dBUSfPAZCgLbh31tCiocuuGWE8DG1s3PL1vq9yubCaBoVGef9svwQFoUiQEl",
+  "verificado": "2026-12-20"
  },
  "1171500395232719": {
   "cat": "iPhone",
@@ -14507,6 +14508,26 @@
   "vendedor_id": "pfbid02LT9p7wwVbvucRLhiNmDoBUnQnUU4fXqeFSa4uBkAEGvHxBHc5pimaNgLBuA696pbl",
   "verificado": "2026-12-13"
  },
+ "1189108116831043": {
+  "cat": "iPhone",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "iPhone 17 Pro",
+  "precos": [
+   [
+    "2026-12-20",
+    6500
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "IPHONE 17 PRO 256GB 100% COM CAIXA (Garantia Apple 23/05/27)",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Rhuan Pablo",
+  "vendedor_desde": 2011,
+  "vendedor_id": "1235554750"
+ },
  "1189767106805799": {
   "cat": "iPhone",
   "data_status": "2026-12-08",
@@ -15128,6 +15149,26 @@
   "vendedor": "Lwkas Silwa",
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid0s52Grdhfy3ZXRQ679ubcaY9HVuRNxsuev65Qx1hBCwLLouhqd2VCSPH6xd8L9R9Fl"
+ },
+ "1204105881958132": {
+  "cat": "iPhone",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "iPhone 17 Pro",
+  "precos": [
+   [
+    "2026-12-20",
+    6400
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "iPhone 17 Pro - Semi novo",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Edilene Donato",
+  "vendedor_desde": 2015,
+  "vendedor_id": "pfbid02pZzTtjo1Lfpq2tnA91dHL9xK3qfCfEBh96evMXDrpA6nZUxFVRCiTfnV1JJvU2UKl"
  },
  "1205505025261084": {
   "cat": "TV",
@@ -28678,11 +28719,11 @@
   "status": "ativo",
   "titulo": "Ps4 pro desbloqueado",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Pedro Henrique",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0AJwvNNCQzcLy5khc7K8fzP3MLnQtVkS8jWSpEuw3FT1K64rqPi6ruDFQGWkpXNXDl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0AaExK6FsMvUhXAUjGHCGRF6m9gXEEA94SANvmYkYdhgDUDPvZ9CQho9VRpAhp8kzl",
+  "verificado": "2026-12-20"
  },
  "1628366265341835": {
   "cat": "iPhone",
@@ -30662,11 +30703,11 @@
   "status": "ativo",
   "titulo": "iphone 17, 256 gb!",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Thayla Barreto",
   "vendedor_desde": 2022,
   "vendedor_id": "100084425912399",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "1662249642194922": {
   "cat": "iPhone",
@@ -35759,10 +35800,11 @@
   "status": "ativo",
   "titulo": "iPhone 13",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Kaua Povoa",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0723iMdeAXVLBpQkzJWMh22rLC5TCmd2aR6bZghX7ryKFvDS5MFX3zdgtbSNbEhBUl"
+  "vendedor_id": "pfbid02AepvvP4EvUYCwURP68fp17pxRGK3kTSpGfptQj5ZLxEcuaqUsBkHkM1tbiJJiRLil",
+  "verificado": "2026-12-20"
  },
  "1744529390574870": {
   "cat": "iPhone",
@@ -47072,11 +47114,11 @@
   "status": "ativo",
   "titulo": "Xbox One S",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Lucas Nascimento",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0ffeDgAGdCnTu9M4dhVuqGzuuuxnymNct3MVew3i8pxoD2XbdmdccJreLEg8Vto3ml",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0fvwFctL5aGcfkZ4NJzgBUN93MGNcS99tYBsKq2LBRyhn1xqwC6Hmf4LGGFizWZuAl",
+  "verificado": "2026-12-20"
  },
  "2120761671891028": {
   "cat": "iPhone",
@@ -47859,11 +47901,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max 1TB Branco",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Wilma Marcondes",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0hQfHuA7xGVYLg7pLk8nHf1wSgpmAeuDdatwfZ8EAhR8AEd3SPHpBhuwMChRiJPiBl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02m3SWTuY2fRePJS3oMYLeaccNxTXkLr8DgT7H9dkxWYN6aD3564B88qPxdTfUJGWbl",
+  "verificado": "2026-12-20"
  },
  "2157796041814440": {
   "cat": "iPhone",
@@ -54343,10 +54385,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 PRO MAX 256 GIGAS BATERIA 93% Comprado em agosto de 2025 ZERADO",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Amanda Pereira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0WZHNoBan5ByshDdbpfxGwbmVPotxdBKotVhPafKXm1FMykSAj2wtB6p8cg5uGvyJl"
+  "vendedor_id": "pfbid02aC4bMvzrUNCMLdmS2hSZDvBpxA4UQ79Gno9DwLK4maSH7LecRfHbxagaVamfgQaGl",
+  "verificado": "2026-12-20"
  },
  "2518981201929028": {
   "cat": "iPhone",
@@ -62253,7 +62296,7 @@
  },
  "40306534555661124": {
   "cat": "iPhone",
-  "data_status": "2026-12-01",
+  "data_status": "2026-12-20",
   "local": "Paraíso do Tocantins, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -62267,14 +62310,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-01",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Iphone 14",
   "ultima_coleta": "2026-12-01",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Rogerio Britto",
   "vendedor_desde": 2014,
   "vendedor_id": "100008308830091",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "4050646071904695": {
   "cat": "TV",
@@ -63580,11 +63623,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 pro - azul",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Edilene Donato",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0kwDFKzNvwfMeZtCXafFJTvKZJnRqcbGb55oUZJjjsAF5a9VvnBbJZbkoYrUVDnZ8l",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02pZzTtjo1Lfpq2tnA91dHL9xK3qfCfEBh96evMXDrpA6nZUxFVRCiTfnV1JJvU2UKl",
+  "verificado": "2026-12-20"
  },
  "4535856846743597": {
   "cat": "iPhone",
