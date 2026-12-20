@@ -1517,17 +1517,21 @@
    [
     "2026-10-31",
     6899
+   ],
+   [
+    "2026-12-20",
+    7499
    ]
   ],
   "primeiro_visto": "2026-10-31",
   "status": "ativo",
   "titulo": "iPhone 17",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02DK2WDj4ohzCRNdM9GuU2q1pWFR9Y3XLhGezvSKpxMiMz1HqPWzPnj3DpZjSt2unFl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid09YipgdvhQHRZ3rFsfTQvjmMVR2Xvj2ZgJQfn2vDkJgAxjghfKrmB99ogUUG73Txjl",
+  "verificado": "2026-12-20"
  },
  "1052544597271905": {
   "cat": "Jogos e acessórios",
@@ -9331,11 +9335,11 @@
   "status": "ativo",
   "titulo": "Tv 32 Tcl Android Smart ultra fina - Passo Cartão",
   "ultima_coleta": "2026-11-18",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Lucas Macedo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0SojhghnpbtXZuyu5mRXXBMipsWpdeVtKi5siLPUgEiHFDjmZf3fXwYneECzsxUKGl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02WSWvFTCtzo5XCT2tzpJjCKJ6aP6MTJZshegTt3ps8dqZzRHRtHrXZZbd8YtQKDvFl",
+  "verificado": "2026-12-20"
  },
  "1138132262538547": {
   "cat": "iPhone",
@@ -10169,10 +10173,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Amanda Da Silva",
   "vendedor_desde": 2018,
-  "vendedor_id": "100025874629727"
+  "vendedor_id": "100025874629727",
+  "verificado": "2026-12-20"
  },
  "1144381954861225": {
   "cat": "iPhone",
@@ -10507,10 +10512,11 @@
   "status": "ativo",
   "titulo": "Xbox 360 Slim",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "João Wilson Carvalho Lima de Oliveira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0bPxG3Gtfph4hUN1N3Aj2CTx1SWQiS2XC9ZYWoZLE3pCp3RzMMQXLCoJvieCqLyhzl"
+  "vendedor_id": "pfbid02f2jUc2JkDhLVLY9aVH1uggybcURh3AYxCDvBmgEbnyRKtc8mXe6q9REFo6YmA3T9l",
+  "verificado": "2026-12-20"
  },
  "1148503237811018": {
   "cat": "Jogos e acessórios",
@@ -18284,11 +18290,11 @@
   "status": "ativo",
   "titulo": "ps5 Fat novinho!",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Davyd Freitas",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02aYonscipnZUfzsc85sx4MjGH4PXWj7XAaBYHaYXkYtrsbQK5ztaSTy9bn6xJaEmpl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0WnW7LXaiUxF4YzmvZKSpnRQSbxeELWZYbJLQEjowsEu28q1jMgmJXwLbwojERSsjl",
+  "verificado": "2026-12-20"
  },
  "1420952940102654": {
   "cat": "iPhone",
@@ -24234,7 +24240,7 @@
  },
  "1508282857901206": {
   "cat": "Videogame",
-  "data_status": "2026-12-11",
+  "data_status": "2026-12-20",
   "local": "Paraíso do Tocantins, TO",
   "mod": "Xbox One",
   "precos": [
@@ -24244,13 +24250,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-11",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "XBOX ONE S 500GB",
   "ultima_coleta": "2026-12-11",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Seabra Sasa",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0dffK8vjyH7dK3zJHusGTvbaNQ4NuwHNsJ76bq4pzMxPAsiqotawKhXTFKtYDkBmal"
+  "vendedor_id": "pfbid0dffK8vjyH7dK3zJHusGTvbaNQ4NuwHNsJ76bq4pzMxPAsiqotawKhXTFKtYDkBmal",
+  "verificado": "2026-12-20"
  },
  "1508497597225107": {
   "data_status": "2026-10-16",
@@ -41944,11 +41951,11 @@
   "status": "ativo",
   "titulo": "Ps4 500gb",
   "ultima_coleta": "2026-11-18",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Rodrigo Araújo",
   "vendedor_desde": 2013,
   "vendedor_id": "100005276350998",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "1867350427585855": {
   "cat": "iPhone",
@@ -49111,11 +49118,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 14 ORIGINAL",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Luis Nolasco",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02mJQ285u3ciSZ7w3ZkSLLpXcoWamwNGecodmquMYpz3dnzXarrsoU6TR9YqJcqo8fl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0hY6LazkwK1CBW3gacT8VufQjiCVpMJ5T6L4NadknDKvTrwHr8edHsvY4JWpxC4B2l",
+  "verificado": "2026-12-20"
  },
  "2204167767646398": {
   "cat": "iPhone",
@@ -49673,11 +49680,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro - 512gb",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Edilene Donato",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0kwDFKzNvwfMeZtCXafFJTvKZJnRqcbGb55oUZJjjsAF5a9VvnBbJZbkoYrUVDnZ8l",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02pZzTtjo1Lfpq2tnA91dHL9xK3qfCfEBh96evMXDrpA6nZUxFVRCiTfnV1JJvU2UKl",
+  "verificado": "2026-12-20"
  },
  "2226675681604029": {
   "data_status": "2026-11-28",
@@ -63881,10 +63888,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 256 gb",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Wallef Queiroz",
   "vendedor_desde": 2024,
-  "vendedor_id": "61562296337284"
+  "vendedor_id": "61562296337284",
+  "verificado": "2026-12-20"
  },
  "4578796915729280": {
   "cat": "iPhone",
