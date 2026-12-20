@@ -4092,11 +4092,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 15 Pro 128GB",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Victoria Pinheiro",
   "vendedor_desde": 2013,
   "vendedor_id": "100006904834500",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "1098792056525233": {
   "cat": "TV",
@@ -8761,7 +8761,7 @@
  },
  "1135244106182611": {
   "cat": "iPhone",
-  "data_status": "2026-12-11",
+  "data_status": "2026-12-20",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro Max",
   "precos": [
@@ -8771,13 +8771,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-11",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 15 pro Max 256 gb",
   "ultima_coleta": "2026-12-11",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Wallef Queiroz",
   "vendedor_desde": 2024,
-  "vendedor_id": "61562296337284"
+  "vendedor_id": "61562296337284",
+  "verificado": "2026-12-20"
  },
  "1135686085630202": {
   "cat": "TV",
@@ -11816,11 +11817,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 PRO MAX 128GB",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Zap Cell",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid025LdarsA8pyaXAkytZSpWScexL12gYAF3qhArS2kcjxGTCb2Q2nwK24NeogEgcKMEl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0aKuKn22XK4vP3VzTH5dUMfkQUP66z1xeYbwmzqfxBeF581noSiuVWUDe25JwKpZl",
+  "verificado": "2026-12-20"
  },
  "1159680276921725": {
   "cat": "TV",
@@ -15544,6 +15545,26 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid02QAjk8NBcbpE3YK4dJWC3oMUgtgRU3BgRCCHzaz2eobU5sc4toror5rbXbRfQptmal"
  },
+ "1238878478530852": {
+  "cat": "iPhone",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "iPhone 14 Pro",
+  "precos": [
+   [
+    "2026-12-20",
+    2600
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "IPhone 14 Pro",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Marcos Hortegal",
+  "vendedor_desde": 2012,
+  "vendedor_id": "100003470979603"
+ },
  "1248834887565027": {
   "cat": "iPhone",
   "data_status": "2026-12-15",
@@ -15868,16 +15889,21 @@
    [
     "2026-12-11",
     4427
+   ],
+   [
+    "2026-12-20",
+    4200
    ]
   ],
   "primeiro_visto": "2026-12-11",
   "status": "ativo",
   "titulo": "VENDO PS5 Zero, c/ Nota Fiscal",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Gustavo Lopes",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0oDgbEbETDd6PuEKATqknuafaASHU1xrSRckP9ub5wsRqPkq4rbkHAbxt6uPD4Ttsl"
+  "vendedor_id": "pfbid02rrTooLeXcbLdy6qTC2qT5ygKbHEGkGqHscJe8oohgJJLUCxJpCWdwyMgpK9cJ8Z1l",
+  "verificado": "2026-12-20"
  },
  "1310665564560495": {
   "cat": "iPhone",
@@ -21845,11 +21871,11 @@
   "status": "ativo",
   "titulo": "iPhone 14",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Júnior Oliveira",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid0K6CCxAtQ9HcPkcZ6i5fkcpmeg7gNTtLKiDpJvVLsszvP21bQEiA7H7TT824aSbXVl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02NiyRWvJUYHJG2Dm2girP3Bq9Rmrkzwy9kxutJRGTBk8mjXYtX6JdoQjvSckXWi2Tl",
+  "verificado": "2026-12-20"
  },
  "1468157412074553": {
   "cat": "iPhone",
@@ -23997,11 +24023,11 @@
   "status": "ativo",
   "titulo": "Televisão esmart 43 polegadas",
   "ultima_coleta": "2026-11-19",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Sara Lps",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid02WHEDVQNr1khXwuYao4QDV1yozqUF4zNcyUmMNJS5hSDkCdZEoTGx16VcfXcNJovAl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0Szt4WxowXq1yePLp5dTdfnT7Viv1efujqXQXqWjbkv1a11SUm24Mcem8FtaxLnjrl",
+  "verificado": "2026-12-20"
  },
  "1501133358532364": {
   "cat": "iPhone",
@@ -35060,11 +35086,31 @@
   "status": "ativo",
   "titulo": "IPHONE 13 PRO MAX 256G",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Jonathan Souza Passos",
   "vendedor_desde": 2009,
-  "vendedor_id": "pfbid02M9tR35BECoNqGNZP3mpduUyKoK6ZUq5v6LvVY2cD2111FrCDkk9FSKsc7c5ecTvdl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid0HPajVz37u9mHgb64KgYyUQ2aQexSFW3imTgtjqxBxY2zcT4o2GT88X537r2fhMyal",
+  "verificado": "2026-12-20"
+ },
+ "1717244656411591": {
+  "cat": "iPhone",
+  "data_status": "2026-12-20",
+  "local": "Palmas, TO",
+  "mod": "iPhone 14",
+  "precos": [
+   [
+    "2026-12-20",
+    2200
+   ]
+  ],
+  "primeiro_visto": "2026-12-20",
+  "status": "ativo",
+  "titulo": "iPhone 14 256g original pego pró ou pró Max",
+  "ultima_coleta": "2026-12-20",
+  "ultimo_ativo": "2026-12-20",
+  "vendedor": "Oliveira Marinho",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0J66iXB3WKuAUMsnK5QBFynszMcEGHzYtGg1WHeqRbfrU2uH9dswaoq8kWQnMnkbWl"
  },
  "1717669883357672": {
   "cat": "iPhone",
@@ -46315,16 +46361,21 @@
   "data_status": "2026-10-08",
   "local": "Palmas, TO",
   "mod": "",
-  "precos": [],
+  "precos": [
+   [
+    "2026-12-20",
+    75000
+   ]
+  ],
   "primeiro_visto": "2026-10-08",
   "status": "ativo",
   "titulo": "iPhone 17 pro Max- Branco lacrado",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Edilene Donato",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0kwDFKzNvwfMeZtCXafFJTvKZJnRqcbGb55oUZJjjsAF5a9VvnBbJZbkoYrUVDnZ8l",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid02pZzTtjo1Lfpq2tnA91dHL9xK3qfCfEBh96evMXDrpA6nZUxFVRCiTfnV1JJvU2UKl",
+  "verificado": "2026-12-20"
  },
  "2066757050649398": {
   "data_status": "2026-11-22",
@@ -46886,7 +46937,7 @@
  },
  "2090203878366814": {
   "cat": "iPhone",
-  "data_status": "2026-12-01",
+  "data_status": "2026-12-20",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro Max",
   "precos": [
@@ -46896,14 +46947,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-01",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 17 pro max 256 gigas",
   "ultima_coleta": "2026-12-01",
   "ultimo_ativo": "2026-12-11",
   "vendedor": "Sarah Mendes",
   "vendedor_desde": 2015,
   "vendedor_id": "100010700588800",
-  "verificado": "2026-12-11"
+  "verificado": "2026-12-20"
  },
  "2090984518448253": {
   "cat": "iPhone",
@@ -54832,11 +54883,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 lacrado",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-11",
+  "ultimo_ativo": "2026-12-20",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02DK2WDj4ohzCRNdM9GuU2q1pWFR9Y3XLhGezvSKpxMiMz1HqPWzPnj3DpZjSt2unFl",
-  "verificado": "2026-12-11"
+  "vendedor_id": "pfbid09YipgdvhQHRZ3rFsfTQvjmMVR2Xvj2ZgJQfn2vDkJgAxjghfKrmB99ogUUG73Txjl",
+  "verificado": "2026-12-20"
  },
  "2545660275941814": {
   "cat": "iPhone",
