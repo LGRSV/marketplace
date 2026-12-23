@@ -7795,11 +7795,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 55 polegadas 4K",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "1127385940270066": {
   "cat": "Galaxy",
@@ -16181,6 +16181,26 @@
   "ultima_coleta": "2026-12-18",
   "ultimo_ativo": "2026-12-18"
  },
+ "1221317753558938": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    2050
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 13 pro Max 256gb",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Emanuel Dos Santos",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid0Uqgze7VvqUNYtMG8ARgijwhaQwx97TD9uvZwkUJtZgjhmXEWMGq1qed17EVvXcHLl"
+ },
  "1225218363498563": {
   "cat": "Galaxy",
   "data_status": "2026-11-19",
@@ -19967,6 +19987,26 @@
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid02zZ84TqoSLNmACN1QCnh7aazN1Gei4oRrYjLaQGjMkLhL4rAKSQJFEmLEbtMS9mxrl",
   "verificado": "2026-12-12"
+ },
+ "1431033812438632": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    2699
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "IPhone 13 PRO MAX 128gb",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Pedro Victor Azevedo Rocha Azevedo",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid02sBuR7bBv4WgX4cUAz7z997GsQC2TBxBmK7MzAmtczGfAws7mgVQej4SysoeQ39Ajl"
  },
  "1431137219013462": {
   "cat": "iPhone",
@@ -24605,6 +24645,26 @@
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid0FGGihMPeRXT16tGpPizZJbYtWiDn2jTLxGDSX7Zhh4mhqN9DgxjooxfzgX6ozkaUl",
   "verificado": "2026-12-08"
+ },
+ "1496172726036558": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    2550
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "Iphone 13 Pro Max Gold 256gb",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Ítalo Manoel",
+  "vendedor_desde": 2018,
+  "vendedor_id": "pfbid02uGFfXhGTHYAt4eo8WKxR5VwwSMid6DTvJTYjgJXYWXj92wcM7oyvv71sfkgpyKAhl"
  },
  "1497044848923575": {
   "cat": "Videogame",
@@ -31050,11 +31110,11 @@
   "status": "ativo",
   "titulo": "Ps5 slim 4 meses de uso!",
   "ultima_coleta": "2026-10-10",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Ricardo Ramos",
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid02FuqqpxsrucVuZPfe7ms6byMmshEqmm6VFKRd2U5pMr2ypGcFGCQWVKErjGzSDkdRl",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "1641976360794079": {
   "cat": "iPhone",
@@ -34380,7 +34440,7 @@
  },
  "1685875139897694": {
   "cat": "TV",
-  "data_status": "2026-12-14",
+  "data_status": "2026-12-23",
   "local": "Palmas, TO",
   "mod": "TV 65 pol",
   "precos": [
@@ -34390,13 +34450,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-14",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "TV LG 65UN7310PSC 65 polegadas 4K Smart",
   "ultima_coleta": "2026-12-14",
   "ultimo_ativo": "2026-12-14",
   "vendedor": "Joseilson Farias",
   "vendedor_desde": 2012,
-  "vendedor_id": "100004091599758"
+  "vendedor_id": "100004091599758",
+  "verificado": "2026-12-23"
  },
  "1686080509705662": {
   "cat": "iPhone",
@@ -35545,6 +35606,26 @@
   "titulo": "iPhone 14 Pro Max 256GB",
   "ultima_coleta": "2026-12-18",
   "ultimo_ativo": "2026-12-18"
+ },
+ "1701430521686210": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro",
+  "precos": [
+   [
+    "2026-12-23",
+    1800
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 13PRO 128gb",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Brwno Rykardo",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0HJZTdbstZ3ncywizHysjEaeFPAvygygLnTBk7QQa1TNYKgi1UAytL3TRasr86v4nl"
  },
  "1701452594773341": {
   "data_status": "2026-12-23",
@@ -37433,11 +37514,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 pro max",
   "ultima_coleta": "2026-10-27",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid09bEK1RAi3Dqs9gE5fjPu6oUNGMs7YJFPdz71wVcGFdoZWTUAm35e6fTZ8PXkdbxHl",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "1744516680371112": {
   "cat": "iPhone",
@@ -41994,7 +42075,7 @@
  },
  "1830132561533224": {
   "cat": "iPhone",
-  "data_status": "2026-12-06",
+  "data_status": "2026-12-23",
   "local": "Palmas, TO",
   "mod": "iPhone 15 Pro Max",
   "precos": [
@@ -42004,14 +42085,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-06",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 15 pro max 256",
   "ultima_coleta": "2026-12-06",
   "ultimo_ativo": "2026-12-14",
   "vendedor": "Wynglesth Borges",
   "vendedor_desde": 2019,
   "vendedor_id": "pfbid0NckEgi4gLbZimHvttLhFSvDQfb27Yrdn7gX6pkoPJaqnPDFuDTp24Ha3DYs6x25wl",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "1830190878308440": {
   "cat": "iPhone",
@@ -48702,11 +48783,11 @@
   "status": "ativo",
   "titulo": "Amazon Fire Tv stick 4k Sua TV em uma Smart 4k Streaming e Para Jogos de Xbox original lacrado",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
   "vendedor_id": "100078381526916",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "2090030954972884": {
   "cat": "iPhone",
@@ -49015,11 +49096,11 @@
   "status": "ativo",
   "titulo": "XBOX 360 SLIM COM KINECT, 3 CONTROLES E ACESSÓRIOS",
   "ultima_coleta": "2026-10-29",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Rodrigo Luis Mendonça",
   "vendedor_desde": 2022,
   "vendedor_id": "pfbid0tEBefs2TspPRvzZz1XSUYNZMdMiP3ViogmiEoaJp8tHx2VzNzq9rh3BwEERsp7bDl",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "2115738822641778": {
   "cat": "iPhone",
@@ -56615,11 +56696,11 @@
   "status": "ativo",
   "titulo": "Controle Gamer X05 e X05 Pro Sem Fio RGB Para jogar em TVs, PC, Android, iOS E Switch",
   "ultima_coleta": "2026-11-07",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
   "vendedor_id": "100078381526916",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "2517154965438981": {
   "cat": "iPhone",
@@ -57894,11 +57975,11 @@
   "status": "ativo",
   "titulo": "Vendo ps4",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Kaua Alencar",
   "vendedor_desde": 2018,
   "vendedor_id": "pfbid07Wsnoj44adQTLZtHRz5eZRSgj8pcGSfTymdev8WgcyXmPSDkkbWJJ9bd1gcnbjAVl",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "2619185031870448": {
   "cat": "Videogame",
@@ -70324,11 +70405,11 @@
   "status": "ativo",
   "titulo": "Nintendo switch",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Elias Menezes de Souza",
   "vendedor_desde": 2014,
   "vendedor_id": "pfbid02C7MRAbk6bx3sL5Kqmt8HXCSH5EevcShMLKJimYxa61mUEiGrHpWMaZhCPuh2TRrpl",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "998752649487533": {
   "cat": "iPhone",
