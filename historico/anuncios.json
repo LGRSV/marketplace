@@ -4032,11 +4032,11 @@
   "status": "ativo",
   "titulo": "JOGOS PS5 E PS4",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Sofia Araujo",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid027Mba9dQ4daXJxd7aNBgdQz5yvH9piZP9enV5Q63gTVWCVFEoSfg3rwun6QAVNdHEl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid03bHtcYFxKp2RYJJcgzHtqwwAADePZsNYqbZNNAJV3TiJ23479SyKcq9hhrXUkyS2l",
+  "verificado": "2026-12-23"
  },
  "1096193899997160": {
   "cat": "Videogame",
@@ -5919,11 +5919,11 @@
   "status": "ativo",
   "titulo": "IPHONE 17 PRO MAX 256GB",
   "ultima_coleta": "2026-11-14",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Lucas Schiling",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid022ureNypwHL3MGZ9MNpGxMBPgASvyAnEWLwXgob1X7pALWsuTX5gWd9phtTTsgjaGl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid036ovttTJU3eajMVfPoTjsGBnq8T4gxpWhg7rG1k6rKCfxzf9nghCzArhQnbkKtFqsl",
+  "verificado": "2026-12-23"
  },
  "1112303701430942": {
   "cat": "iPhone",
@@ -7886,11 +7886,11 @@
   "status": "ativo",
   "titulo": "Vendo Tv smart 43 polegadas Funcionando perfeitamente, não acompanha controle!",
   "ultima_coleta": "2026-11-14",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Mateus Yago",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid09tvUTV5JGr7EeVc95LuEPQke2a8xojRgmJX1HUGRNTN9Fa1e4VPZ5mmPWK8UDdbbl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid02DXhh2EVNfhcPerm8UX1UaxikKPEHtWeVFRkFHZyX79vWotdtsgaUGeev5jipcbv6l",
+  "verificado": "2026-12-23"
  },
  "1127562389748756": {
   "cat": "iPhone",
@@ -22048,11 +22048,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro 📲",
   "ultima_coleta": "2026-12-05",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "João Dias",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02VSCEv7RLh9AYaRCRjqRF8Q8kZYKkPD6pEWGWREiyXJf22g4cN7QWbhVJmGaPTRNFl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0RftZP2HEPah9ThkzZAvWby16gzun6FEZtpCPKLMN9iR6v8CFyje85aMGcCUtmtfjl",
+  "verificado": "2026-12-23"
  },
  "1461097299447181": {
   "cat": "Videogame",
@@ -23318,6 +23318,26 @@
   "vendedor_desde": 2013,
   "vendedor_id": "100006911730152",
   "verificado": "2026-12-16"
+ },
+ "1478891404411095": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    5500
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "Vendo IPhone 16 Pro Max 256 GB Cor desert Valor R$ 5500,00",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WUGQ9d6koSv94YCRUaeJ2uArAojBWK5i3VPyWiHNaqnCQw76PBj3mZGWSYaMjHQHl"
  },
  "1478895334452773": {
   "cat": "TV",
@@ -25153,6 +25173,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "100000296188898",
   "verificado": "2026-12-18"
+ },
+ "1507548420710441": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    5500
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 16 Pro Max 256 Gb Cor desert Bateria 93 % 💰 R$ 5500,00 Não faço TROCAS",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WUGQ9d6koSv94YCRUaeJ2uArAojBWK5i3VPyWiHNaqnCQw76PBj3mZGWSYaMjHQHl"
  },
  "1507553357938825": {
   "cat": "iPhone",
@@ -31815,6 +31855,26 @@
   "vendedor_desde": 2014,
   "vendedor_id": "pfbid035VZiTQwoBaeWypct9AMPo2A3q3tbvm9XRxNxfHQgSioZnfXs3hCJbLUGvad7vSPBl",
   "verificado": "2026-11-10"
+ },
+ "1660091909491783": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    5500
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 16 Pro Max 256 Gb Cor desert Bateria 93 % 💰 R$ 5500,00 Não faço TROCAS",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WUGQ9d6koSv94YCRUaeJ2uArAojBWK5i3VPyWiHNaqnCQw76PBj3mZGWSYaMjHQHl"
  },
  "1660604335599236": {
   "cat": "iPhone",
@@ -44687,11 +44747,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13",
   "ultima_coleta": "2026-11-20",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Lázaro Basto",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid02cUkRzHtDizuf5aLadc4UzNbNpsMGeApPePTPoReVsrSb6j6oRrHs6M1trrXkxsgWl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0YiSkTCk7RJQK511YLyjhNK5rNsn12YqCxt8AV5wFcGRtUQ2PUQUrKpQakTLq9BB3l",
+  "verificado": "2026-12-23"
  },
  "1891024358547078": {
   "cat": "iPhone",
@@ -44931,7 +44991,7 @@
  },
  "1898724054831648": {
   "cat": "iPhone",
-  "data_status": "2026-12-14",
+  "data_status": "2026-12-23",
   "local": "Palmas, TO",
   "mod": "iPhone 16 Pro Max",
   "precos": [
@@ -44941,13 +45001,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-14",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 16 pro Max",
   "ultima_coleta": "2026-12-14",
   "ultimo_ativo": "2026-12-14",
   "vendedor": "Kauan Macedo",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0jPLK28npFjLgsBHMAvajbKzYvmg8PjCBRTiW8eqjwp8V74NHgLikUdbQh3Xkfij7l"
+  "vendedor_id": "pfbid0jPLK28npFjLgsBHMAvajbKzYvmg8PjCBRTiW8eqjwp8V74NHgLikUdbQh3Xkfij7l",
+  "verificado": "2026-12-23"
  },
  "1898901804621894": {
   "cat": "iPhone",
@@ -49553,11 +49614,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-13",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Samara Torres",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid02GAhZg7ZKQEN2MsMbiK9T1VwYtXRMNW9LcJK4Qv4nktTrtjRgktGtS7twuVYpnnDil",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0CQPt92RD6eoRVa7jnPEzW7joW2j69muLWQwRApPYJeqbK8D6dgrkRe4KcmSJFqfal",
+  "verificado": "2026-12-23"
  },
  "2149207515689850": {
   "cat": "Videogame",
@@ -55600,6 +55661,26 @@
   "vendedor_id": "pfbid02a6atp4pLGVjUutWuxRixt9ULyt6LWB9TBXXDwgTy2jcXEm4A4frdpym6YUWFd5sxl",
   "verificado": "2026-12-04"
  },
+ "2427084418029515": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    5500
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 16 Pro Max 256 Gb Cor desert Bateria 93 % 💰 R$ 5500,00 Não faço TROCAS",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WUGQ9d6koSv94YCRUaeJ2uArAojBWK5i3VPyWiHNaqnCQw76PBj3mZGWSYaMjHQHl"
+ },
  "2428201421047503": {
   "cat": "iPhone",
   "data_status": "2026-11-30",
@@ -57962,10 +58043,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 55 polegadas (pequeno detalhe)",
   "ultima_coleta": "2026-12-14",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
-  "vendedor_id": "100003505150456"
+  "vendedor_id": "100003505150456",
+  "verificado": "2026-12-23"
  },
  "2652268185236772": {
   "cat": "iPhone",
@@ -59593,17 +59675,21 @@
    [
     "2026-12-14",
     109900
+   ],
+   [
+    "2026-12-23",
+    3997
    ]
   ],
   "primeiro_visto": "2026-10-14",
   "status": "ativo",
   "titulo": "",
   "ultima_coleta": "2026-10-14",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Jv Real Haridade Ribeiro",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid0UHFUALJkshQY3CBecJj7kYdRKMHdp4MDwaJF6gYBhSUZZYwWNHmgpgE7kjQR3hnzl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0U4ayYQo1RCrhSE2X7FCWg9DruzsSPw2df1KWiTW9s1naA2fJEJTHtZYwUb8M2tkTl",
+  "verificado": "2026-12-23"
  },
  "28769691056048735": {
   "data_status": "2026-12-01",
@@ -61253,6 +61339,26 @@
   "vendedor_desde": 2015,
   "vendedor_id": "100008821351970"
  },
+ "29473755875616328": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    5500
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 16 Pro Max 256 Gb Cor desert Bateria 93 % 💰 R$ 5500,00 Não faço TROCAS",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WUGQ9d6koSv94YCRUaeJ2uArAojBWK5i3VPyWiHNaqnCQw76PBj3mZGWSYaMjHQHl"
+ },
  "2949755638728324": {
   "cat": "iPhone",
   "data_status": "2026-12-14",
@@ -61835,6 +61941,26 @@
   "vendedor": "Rosemir Pereira",
   "vendedor_desde": 2012,
   "vendedor_id": "pfbid02RtfUXLVCNtBjT4Pz86VBSFhtg5jEDhmPDtC359Rx8dCACBhp1qNQEkkC44Y1wj4Gl"
+ },
+ "29900267836302398": {
+  "cat": "iPhone",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "iPhone 16 Pro Max",
+  "precos": [
+   [
+    "2026-12-23",
+    5500
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "iPhone 16 Pro Max 256 Gb Cor desert Bateria 93 % 💰 R$ 5500,00 Não faço TROCAS",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Amanda Pereira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid0WUGQ9d6koSv94YCRUaeJ2uArAojBWK5i3VPyWiHNaqnCQw76PBj3mZGWSYaMjHQHl"
  },
  "29914532874849293": {
   "cat": "iPhone",
@@ -63743,11 +63869,11 @@
   "status": "ativo",
   "titulo": "Jogos Ps5/Ps4 Barato pra ir logo",
   "ultima_coleta": "2026-10-28",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Jerverson Henrique",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0J4ZqgTMrcPewxvTsjTVuqDohfKzCRoXwevxJ7qNbuSt5ZKgPztgDnjojJNQ64PWRl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid02MhM4FCmw1L5rSZ2G4RLmEC9Lan8xCySu5Tzvkji3fJytyJwrkncNjENti4BucAMwl",
+  "verificado": "2026-12-23"
  },
  "3633035950194028": {
   "cat": "iPhone",
