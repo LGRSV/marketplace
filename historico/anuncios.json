@@ -12894,6 +12894,26 @@
   "vendedor_desde": 2020,
   "vendedor_id": "100050629511049"
  },
+ "1167054736189889": {
+  "cat": "TV",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "TV",
+  "precos": [
+   [
+    "2026-12-23",
+    120
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "ROKU EXPRESS dispositivo streaming, conversor smart TV com controle remoto",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Geovana Moreira",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid0Gvid54vxt1ySs9hpTeam7kTxQiX5g2R2fG8Soii4CTWUfd4xfGLSRMsmJ1c95HbDl"
+ },
  "1167056796283698": {
   "cat": "iPhone",
   "data_status": "2026-12-08",
@@ -26665,6 +26685,26 @@
   "vendedor_id": "pfbid02PjahnjSpzUgKsrB7jPiE3rPdPptYjygCsL1g8YQ1nZrEn84reoYkSeviY8iAWcRrl",
   "verificado": "2026-10-14"
  },
+ "1539969554694046": {
+  "cat": "TV",
+  "data_status": "2026-12-23",
+  "local": "Porto Nacional, TO",
+  "mod": "TV 43 pol",
+  "precos": [
+   [
+    "2026-12-23",
+    1000
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "Smart TV da marca SEMP com sistema operacional Roku TV. 43 polegadas",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Verônica Rodrigues",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid0qBT8HDn99S7qWYdq1WNBzZS49tF3r17RBk7g7KdHsVxC8o55wpgyp5F79BBgzudl"
+ },
  "1542655980958498": {
   "cat": "Videogame",
   "data_status": "2026-11-02",
@@ -27260,6 +27300,26 @@
   "vendedor_id": "pfbid0362FXHRU4hKroiAsHvBgLjj4XTDh7VSUi14r26RaQ1pNHYHR4EeQpQb4dmhgEXwu3l",
   "verificado": "2026-11-06"
  },
+ "1563984018898550": {
+  "cat": "TV",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-23",
+    750
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "Smart TV 32 Polegadas TCL Qled",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Claudio Calebe",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid036HgKrKEttUApxG54QKb6MefPwh2X5nDQeVY3hszuE3GwijreMRLdVrQTA7x93X7cl"
+ },
  "1563998585554904": {
   "cat": "iPhone",
   "data_status": "2026-11-21",
@@ -27505,11 +27565,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro 256GB",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Wilber Felippe Assis",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid028KWhadTmo4JmLin8Uy9rRwub9WchM1BhWjCYyufdpLkXKZFPUvZuYFvVuhdJQS8Bl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid04ZD23YKfVNU1Fx4eaBMLq93TVk98WiGJWYyeGgwwz4GKUdaDRfWqqg6DTaZeTrFGl",
+  "verificado": "2026-12-23"
  },
  "1573827951165499": {
   "cat": "iPhone",
@@ -31011,11 +31071,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 branco 128g",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Pedro Amaral",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02qCMYtM19mk3XLyuSmotfH49akQJPahtQf8KCb7t34eewuiREBtcnSUj96WqJue6ul",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0mS3sMFs3U4TKQ5EA4Fr8BajJD3mAfigKjhGwZJmCt1Epa9Sp1qeTdwFaew5vVYCxl",
+  "verificado": "2026-12-23"
  },
  "1642179160453295": {
   "cat": "Videogame",
@@ -43217,7 +43277,7 @@
  },
  "1854955338949940": {
   "cat": "iPhone",
-  "data_status": "2026-12-14",
+  "data_status": "2026-12-23",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro Max",
   "precos": [
@@ -43227,13 +43287,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-14",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 PRO MAX",
   "ultima_coleta": "2026-12-14",
   "ultimo_ativo": "2026-12-14",
   "vendedor": "Fernando Dongenski",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid02pr3NFQyyFeRqNMY1ms6hwVnTJk4qNVN7pwJKcMd3nz79BWhzsBSjuknVRAZas3WBl"
+  "vendedor_id": "pfbid02pr3NFQyyFeRqNMY1ms6hwVnTJk4qNVN7pwJKcMd3nz79BWhzsBSjuknVRAZas3WBl",
+  "verificado": "2026-12-23"
  },
  "1855451389233466": {
   "cat": "iPhone",
@@ -45408,11 +45469,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128g todo original",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Murilo Melo",
   "vendedor_desde": 2024,
   "vendedor_id": "61556933757419",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "1909477403766268": {
   "cat": "iPhone",
@@ -48148,11 +48209,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 PRO",
   "ultima_coleta": "2026-10-27",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Gabriel Alves Teixeira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0vogq5FwcuLVdSgXSxJYWRav7VT7RWeaSEd9LKHA8T9utxxReyvFGw9q4f4TgDjZUl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid02zXc5Hb9QquLFTHRhpARkypTTghMrEpLEb23NRc36AmC1CzknMC39ZzoQRLsjHGnGl",
+  "verificado": "2026-12-23"
  },
  "2071610810159787": {
   "cat": "Videogame",
@@ -50302,7 +50363,7 @@
  },
  "2179512892695975": {
   "cat": "iPhone",
-  "data_status": "2026-12-14",
+  "data_status": "2026-12-23",
   "local": "Palmas, TO",
   "mod": "iPhone 16 Pro Max",
   "precos": [
@@ -50312,13 +50373,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-14",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 16 Pro Max 256",
   "ultima_coleta": "2026-12-14",
   "ultimo_ativo": "2026-12-14",
   "vendedor": "Joao Neto",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid07jSUBPF9jgWwM6bBbjJ1tbsNkMQ12NKVdgq94osaTKG2Gzyyg6HJQZ4tabazfTVCl"
+  "vendedor_id": "pfbid07jSUBPF9jgWwM6bBbjJ1tbsNkMQ12NKVdgq94osaTKG2Gzyyg6HJQZ4tabazfTVCl",
+  "verificado": "2026-12-23"
  },
  "2179891876253454": {
   "cat": "iPhone",
@@ -50461,11 +50523,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128GB",
   "ultima_coleta": "2026-12-05",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Wellikson Darli",
   "vendedor_desde": 2011,
   "vendedor_id": "100003116679948",
-  "verificado": "2026-12-14"
+  "verificado": "2026-12-23"
  },
  "2182796305606124": {
   "data_status": "2026-12-23",
@@ -53002,6 +53064,26 @@
   "vendedor_id": "pfbid02AXV1HtyLTxFL3L9Z26tC7i2sYHcdMeRm9BECdDUmQH6ESkqtw9jFr9sXtT4Xe3vEl",
   "verificado": "2026-11-02"
  },
+ "2286616615237894": {
+  "cat": "TV",
+  "data_status": "2026-12-23",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-23",
+    600
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "TV TCL SMART 32 POLEGADAS",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Jhonnlennon Costa",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid0c2ewd8iZBzjUbswYPqh22HYavTXCkF6GyGie2fxPStTXXRCAinue8mc75EQx8dFUl"
+ },
  "2289616131597927": {
   "cat": "Videogame",
   "data_status": "2026-11-20",
@@ -53609,11 +53691,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro 128 gb",
   "ultima_coleta": "2026-11-02",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Guilherme Pimenta",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02NbyqY4t6QfGQE8ABd5nv6EAXzx6KaS5mZQF3tdpLWx6bZBbUqssw2HWDAypbQxEwl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0Jqg9zyjz6y2skdJyUxjW6sykej45xPa26yzppeRfQANZrk3RS925CKtyNMd9D4GJl",
+  "verificado": "2026-12-23"
  },
  "2316306638774568": {
   "cat": "Videogame",
@@ -61859,11 +61941,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max",
   "ultima_coleta": "2026-12-06",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Filipe Borges",
   "vendedor_desde": 2009,
-  "vendedor_id": "pfbid02sB2Sq9UWZQTAaZZEE7uJrPNmENt2m4Dg3ERbArnoiQSJWEgNn5DDSkzTduRswiMol",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid0oQimJ4LQFpNnu8qLSwcwLMH9CvmafvbZ8LJQ175aJZdcNwx2TqgBRUaz3ZyH3Fdgl",
+  "verificado": "2026-12-23"
  },
  "29745820385049428": {
   "cat": "iPhone",
@@ -62260,6 +62342,26 @@
   "vendedor_desde": 2023,
   "vendedor_id": "pfbid034ip4SaYVvuLAhR8LLqu89r5B6nv9P9nMSgJSAaksy4N9zH4cctoVTbkzGT9LUq3Ml",
   "verificado": "2026-12-16"
+ },
+ "2997004724017083": {
+  "cat": "TV",
+  "data_status": "2026-12-23",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-23",
+    260
+   ]
+  ],
+  "primeiro_visto": "2026-12-23",
+  "status": "ativo",
+  "titulo": "Vendo tv LG 32 polegadas NÃO SMART FUNCIONA PERFEITAMENTE 260",
+  "ultima_coleta": "2026-12-23",
+  "ultimo_ativo": "2026-12-23",
+  "vendedor": "Silva Marques",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0UMqn2S3Q6i2EDqjQHMKCrV7TBWEwUzXFKirCnSNdRgFsqmN6y7JNYFQZfxVvAXkyl"
  },
  "29983585511239448": {
   "cat": "TV",
@@ -63012,11 +63114,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 pro max",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-14",
+  "ultimo_ativo": "2026-12-23",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02CxiVdSXL4jbdD1MJU7P8Gv16g1v3CuMS27zb5Nfbmst3r9kCd2drur5goy1i2NLfl",
-  "verificado": "2026-12-14"
+  "vendedor_id": "pfbid02DE1XaAanS8DFENv5xgUkWzvZrwD7gkALV9QVPyNvbDiiiWWrZ3vTXPQTZbJYFyhal",
+  "verificado": "2026-12-23"
  },
  "3142634142596964": {
   "cat": "iPhone",
