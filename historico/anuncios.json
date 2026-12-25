@@ -10765,11 +10765,11 @@
   "status": "ativo",
   "titulo": "Smart Tv AIWA 43 polegadas pouco dias de uso",
   "ultima_coleta": "2026-12-07",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Rayssa Santos",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid02jJJvp4TDo7NXnumFg63cunPxtT7Zxx9SHMscFdV8nvpje3mC4fXYfqLyopeWAUywl",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid02jPSxTeEwLsThwPwgSiV8eYhq2osrcUdMvfySdNDZynnNXzRcD2bGCZSX7o59dJppl",
+  "verificado": "2026-12-25"
  },
  "1146314645066089": {
   "cat": "Jogos e acessórios",
@@ -13072,10 +13072,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro max 256 bb",
   "ultima_coleta": "2026-12-16",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Gustavo Lopes",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02xRWCxexNXuNCfkKujG9wbPeK6qG2eERTYFktceJtbqgrwd8aar2YaDbw2J7iX4eWl"
+  "vendedor_id": "pfbid02xWeEcEk65eZ5aryQsjSNPofVsd2KEQeWYFk5cqiHguq7poBea8HrgRxucrkUDnUtl",
+  "verificado": "2026-12-25"
  },
  "1165173849233987": {
   "cat": "iPhone",
@@ -15770,6 +15771,26 @@
   "vendedor_id": "pfbid0dHPZSaefAKxBftiK59hLnddQEebDrCGeWYDzorp79zPLryfkYx7X67hUFZHKHc4tl",
   "verificado": "2026-12-24"
  },
+ "1192465089811802": {
+  "cat": "TV",
+  "data_status": "2026-12-25",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-25",
+    450
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "VENDO TV LG 32 POLEGADAS (NAO E SMART)",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Rodrigo Barros Soares",
+  "vendedor_desde": 2012,
+  "vendedor_id": "pfbid0iRKDjTZqkg6f4rXvDhZ3fbSVEUiwqmw8VSXvwpjFCPSFPoXSEQBEUnqbpsqPVnfWl"
+ },
  "1192526853131275": {
   "cat": "iPhone",
   "data_status": "2026-12-13",
@@ -15958,6 +15979,26 @@
   "vendedor_desde": 2022,
   "vendedor_id": "pfbid02MhZYxxomzMxSezYv1VMVmjE6pC4RyxG6TkVS8EBspbE28fLTLSocYWBtB3TRM6D1l",
   "verificado": "2026-12-18"
+ },
+ "1194685963229751": {
+  "cat": "TV",
+  "data_status": "2026-12-25",
+  "local": "Palmas, TO",
+  "mod": "TV 43 pol",
+  "precos": [
+   [
+    "2026-12-25",
+    780
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "TV Smart 43 Polegadas (entrego)",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Jose Pontes",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid02BaEYbNEqcTPFzw9d2qjT5AcuCzuEsqPY7rnNg3jcc2G6axPEwLcZTjNgJAKjidwwl"
  },
  "1195943969520825": {
   "cat": "iPhone",
@@ -17249,11 +17290,11 @@
   "status": "ativo",
   "titulo": "Nintendo Switch Oled desbloqueado + combo de jogos",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Antonio Carlos Novais",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0RKnr2ceo1nL5ZaEbHn9R8Rm3jy8wzNEZjvqgCB6Taw7T5DE5LtJ9MVTHP5oYyojFl",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid02Uxa4bN4sQeDSQDNusgb3F2ihiPi2ewd5YdFQH9WkrA1z9VLwQ2pax49KUi5eGuHAl",
+  "verificado": "2026-12-25"
  },
  "1309874481331810": {
   "cat": "Videogame",
@@ -32979,11 +33020,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max 512gb",
   "ultima_coleta": "2026-10-29",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Erik Vinicius P Melo",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02AKpf8wXxByiFdgVt5CS7xTY71A6BKGJQeWhVtQH1wBrnR5SMFxBaY3yDb9MTwk8Ql",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid06ZWybrPqtLiQTEvk9QwnamrxpqjPc1MgVySvmgpV56Uoi6H1rX4zSQiJJZRjdfuil",
+  "verificado": "2026-12-25"
  },
  "1659333568984693": {
   "cat": "iPhone",
@@ -33790,11 +33831,11 @@
   "status": "ativo",
   "titulo": "iPhone 18 Pro 256g caixa lacrada",
   "ultima_coleta": "2026-10-19",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Victória Couto",
   "vendedor_desde": 2010,
   "vendedor_id": "1093155798",
-  "verificado": "2026-12-16"
+  "verificado": "2026-12-25"
  },
  "1669807434524679": {
   "cat": "iPhone",
@@ -36910,7 +36951,7 @@
  },
  "1705157924585738": {
   "cat": "iPhone",
-  "data_status": "2026-12-16",
+  "data_status": "2026-12-25",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -36920,13 +36961,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-16",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 14 Pro Max 256",
   "ultima_coleta": "2026-12-16",
   "ultimo_ativo": "2026-12-16",
   "vendedor": "Felipe Noleto",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid0ZjXKdjJH7MueBhehRyt7zsXe8GZt2HwxKsgLdnfuUYhZt9opNnJDZeK5VX1jBtj6l"
+  "vendedor_id": "pfbid02dNJYCUiMWNi7D5eAvCp9P1aQ6yphCZbv5eR91DY9EGaNh6Q9XvYVUUZUqDS8swKfl",
+  "verificado": "2026-12-25"
  },
  "1705265970951758": {
   "cat": "iPhone",
@@ -37449,6 +37491,26 @@
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid02XZ2uwZNoFSb8nRggTMjumiy2Z63xZQkhBsPLQcyYWBWE7qL19FAstUBaKwhBfXkUl",
   "verificado": "2026-11-09"
+ },
+ "1713328556845617": {
+  "cat": "TV",
+  "data_status": "2026-12-25",
+  "local": "Palmas, TO",
+  "mod": "TV 43 pol",
+  "precos": [
+   [
+    "2026-12-25",
+    1200
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "Smart TV Samsung",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Gilvanio Santos",
+  "vendedor_desde": 2022,
+  "vendedor_id": "pfbid02UembCL3c5xBasXzZj7cY3HQrhijc4dZ2BQLuNnUHWFJsCWL7dEys7ftx3JEYEPmEl"
  },
  "1713473530433025": {
   "cat": "iPhone",
@@ -38768,6 +38830,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "pfbid0kNe9hvbBsgSnCt76jGDgFDyQ9sVumH3FUDsz79RCV7mboxrBCcQhW8BBJLQBWVysl",
   "verificado": "2026-10-26"
+ },
+ "1746748317042222": {
+  "cat": "TV",
+  "data_status": "2026-12-25",
+  "local": "Palmas, TO",
+  "mod": "TV 50 pol",
+  "precos": [
+   [
+    "2026-12-25",
+    1750
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "Vendo ou troco Smart TV Samsung 50 polegadas",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Flor Sal",
+  "vendedor_desde": 2023,
+  "vendedor_id": "pfbid02Lvu6KBsrqevZdujDpXjouPQqhg2XWAZX3nWFYwTtoDxUuht76s4ZmADCbTww91wol"
  },
  "1747083776357036": {
   "cat": "iPhone",
@@ -41275,11 +41357,11 @@
   "status": "ativo",
   "titulo": "IPhone 13 Pro Max - 128gb",
   "ultima_coleta": "2026-11-26",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Thaís Rodrigues",
   "vendedor_desde": 2011,
   "vendedor_id": "100002911221221",
-  "verificado": "2026-12-16"
+  "verificado": "2026-12-25"
  },
  "1795827531476699": {
   "cat": "TV",
@@ -46691,10 +46773,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 Pro Max",
   "ultima_coleta": "2026-12-16",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Ultras Assistência",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0NPRYHguUbbaZMeRUfkAyDeZAftCoCuShLWWV1eMqkjUuuSqQ27cJZqdYZPJqFh6Kl"
+  "vendedor_id": "pfbid02S2CkrSKYzT1RVdswSyFTiBx4MV1yFQqE7mzPP7V1qDHhEc3hAtD5A2HVBSzrKTrEl",
+  "verificado": "2026-12-25"
  },
  "1902188834110023": {
   "cat": "iPhone",
@@ -48125,11 +48208,11 @@
   "status": "ativo",
   "titulo": "📱 VENDO IPHONE 16 PRO MAX – 512GB 🖤 Cor: Titânio Preto 🔋 Saúde da bateria: 89% ✅ Único dono |",
   "ultima_coleta": "2026-12-08",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Marcos Missirolli",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0hvb2qLPuX1r8A13rzSwdjXpqk3z8AVWoK1FNTATu3A1heduPvuEfiksYQ3h3XEyRl",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid02mZNFQ5oyv8QVsxTgYk4Ayv9VPMJEDNZsMxSk7Bz5tu6sWwB9mDs79CzSbxncDo3Gl",
+  "verificado": "2026-12-25"
  },
  "1977905526239413": {
   "cat": "TV",
@@ -63567,10 +63650,11 @@
   "status": "ativo",
   "titulo": "Smart TV AOC Roku TV 50 polegadas",
   "ultima_coleta": "2026-12-16",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Lucas Moura",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02zArJmVi8DodrmMp4CBAsAqMahhE4EvQnPwTANWCi5fPWqTR9tk9V9xFHjLhDcggZl"
+  "vendedor_id": "pfbid02yn2orRvdwej7iUkkjf3RHpBwYfPnyXJcg8qv8V3uAzeiEfsJrPtoGsoyHQMmFegrl",
+  "verificado": "2026-12-25"
  },
  "29507098692280481": {
   "cat": "Videogame",
@@ -65166,6 +65250,26 @@
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid02DE1XaAanS8DFENv5xgUkWzvZrwD7gkALV9QVPyNvbDiiiWWrZ3vTXPQTZbJYFyhal",
   "verificado": "2026-12-23"
+ },
+ "3140268876328139": {
+  "cat": "TV",
+  "data_status": "2026-12-25",
+  "local": "Palmas, TO",
+  "mod": "TV 42 pol",
+  "precos": [
+   [
+    "2026-12-25",
+    500
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "Tv smart 42 polegadas Samsung",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Victor Moreira",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid02VPoG2BQortPfjuVckJWZjmSrju25aRnAS47nXMcBasYC3KE1wUPFBNMuWQVcqcwdl"
  },
  "3142634142596964": {
   "cat": "iPhone",
