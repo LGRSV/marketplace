@@ -1506,11 +1506,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 16 pro max 256gb desert sem detalhes",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Nelson Quirino",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0BatHhkMLhYSZF3Y4bz5kDadxVErsrRzifLJGweMQieeERmoXmeQRPNHvb9UKBziLl",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid02FDfWGVmR6aRN6awgm5z7e79wZMbriyRn7ey8CbFz94wAARt9Froxw8f5CjRHMCCvl",
+  "verificado": "2026-12-25"
  },
  "1044004108059668": {
   "cat": "TV",
@@ -7021,10 +7021,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 55 polegadas 4K",
   "ultima_coleta": "2026-12-16",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
-  "vendedor_id": "100003505150456"
+  "vendedor_id": "100003505150456",
+  "verificado": "2026-12-25"
  },
  "1121432983715608": {
   "cat": "Videogame",
@@ -8369,11 +8370,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 impecável",
   "ultima_coleta": "2026-10-13",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Marcos Vinicius Lima Tavares",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid0PxwZeHjWjHvGpFNkbxkGqb5n4CMgWgAueRvPyfxxzLpk3UZ8F3AVS81BQN8qDYxjl",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid02TbinD39b8MVGpnQzoQxdSf7bBw4y9LG2P8PTSJdKWoetAKEfS27tEgwgtyVG6NQsl",
+  "verificado": "2026-12-25"
  },
  "1129528829479107": {
   "cat": "iPhone",
@@ -10950,11 +10951,11 @@
   "status": "ativo",
   "titulo": "Televisão TCL 50 Polegadas original",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Amanda Sousa",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid021bXNTNanGN4GLk1k5zPAFWo9FivEbYnXXbcFwxpKw67rZ5PsKUqAHQ9jRiy1r98el",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid021gfQ6xNVp9BtoSda3YirwnYiMbeBTEUwUDxdhs7pVuXrghgLsba55jwJwSpRGfD5l",
+  "verificado": "2026-12-25"
  },
  "1147425821306774": {
   "cat": "iPhone",
@@ -24144,11 +24145,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max 256GB",
   "ultima_coleta": "2026-11-15",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Rogério Alves",
   "vendedor_desde": 2013,
   "vendedor_id": "100006911730152",
-  "verificado": "2026-12-16"
+  "verificado": "2026-12-25"
  },
  "1478891404411095": {
   "cat": "iPhone",
@@ -35675,11 +35676,11 @@
   "status": "ativo",
   "titulo": "iPhone 13",
   "ultima_coleta": "2026-11-08",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Luanna Silva",
   "vendedor_desde": 2011,
   "vendedor_id": "100003122014873",
-  "verificado": "2026-12-16"
+  "verificado": "2026-12-25"
  },
  "1687089502969111": {
   "cat": "Videogame",
@@ -38434,6 +38435,26 @@
   "vendedor_id": "pfbid02zEg8LmKjuoQjUajhARMadAuYsJc6Kj3ujV34awmtwhHbPSVkTEiZnc4g9mhTRaaUl",
   "verificado": "2026-12-19"
  },
+ "1735504781576048": {
+  "cat": "Videogame",
+  "data_status": "2026-12-25",
+  "local": "Palmas, TO",
+  "mod": "PlayStation Portal",
+  "precos": [
+   [
+    "2026-12-25",
+    2200
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "PlayStation Portal Edição Limitada 30 Anos + estojo",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Joaoantonio Lagaresmilhomem",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid02Rc4uFeXMpeA89onYPjFK2k39hnScYtGGdXd7Gkg5Rsc7ECVH1ksETZZrFU4FKsctl"
+ },
  "1735785274528714": {
   "cat": "iPhone",
   "data_status": "2026-11-15",
@@ -40975,11 +40996,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 128gb",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Brwno Rykardo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0H3GRgspSBhUEZCiSPy1gkmybwgayCcpHq5RStd85EPNbHokFC86PWEfMYXwFg3esl",
-  "verificado": "2026-12-16"
+  "vendedor_id": "pfbid0H8QTLTc9jaTx4Mse64KQZzkrWFsuAZ4x5ssMF9wpeDWAPUhUhZuCNPsCcMBtWSTvl",
+  "verificado": "2026-12-25"
  },
  "1791718695242066": {
   "cat": "Jogos e acessórios",
@@ -45416,11 +45437,11 @@
   "status": "ativo",
   "titulo": "Vendo TV Samsung Tela Plana 42 polegadas não e smart valor 600 reais",
   "ultima_coleta": "2026-11-22",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Bazarbass Oliveira",
   "vendedor_desde": 2011,
   "vendedor_id": "100002947142802",
-  "verificado": "2026-12-16"
+  "verificado": "2026-12-25"
  },
  "1869161704282410": {
   "cat": "Videogame",
@@ -45553,6 +45574,26 @@
   "vendedor_desde": 2013,
   "vendedor_id": "100005231490541",
   "verificado": "2026-12-09"
+ },
+ "1870991604218534": {
+  "cat": "iPhone",
+  "data_status": "2026-12-25",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-25",
+    2300
+   ]
+  ],
+  "primeiro_visto": "2026-12-25",
+  "status": "ativo",
+  "titulo": "IPhone 13PM troco por IP14",
+  "ultima_coleta": "2026-12-25",
+  "ultimo_ativo": "2026-12-25",
+  "vendedor": "Vinicius Andrad",
+  "vendedor_desde": 2013,
+  "vendedor_id": "100006631514403"
  },
  "1870995107269102": {
   "cat": "iPhone",
@@ -58745,11 +58786,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 13 Pro Max",
   "ultima_coleta": "2026-11-15",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Letícia Nascimento",
   "vendedor_desde": 2019,
   "vendedor_id": "100038913158989",
-  "verificado": "2026-12-16"
+  "verificado": "2026-12-25"
  },
  "2526905491128539": {
   "cat": "Videogame",
@@ -67621,10 +67662,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 pro max 256",
   "ultima_coleta": "2026-12-16",
-  "ultimo_ativo": "2026-12-16",
+  "ultimo_ativo": "2026-12-25",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02DGX1twpo4ykevGdXTx85XJmk3homrHBK51Ty6nWbicGP4MN9L9F4vJ3PqKAQGbeFl"
+  "vendedor_id": "pfbid09WDLMrggmSThxcZ23zaJ5Z6C6GbFtwsd5PQjBEVPyHrJHyUgoesfX4XtgMWP3bstl",
+  "verificado": "2026-12-25"
  },
  "4183773748586612": {
   "cat": "iPhone",
