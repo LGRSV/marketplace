@@ -1515,7 +1515,7 @@
  },
  "1044004108059668": {
   "cat": "TV",
-  "data_status": "2026-12-17",
+  "data_status": "2026-12-26",
   "local": "Palmas, TO",
   "mod": "TV 50 pol",
   "precos": [
@@ -1525,13 +1525,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-17",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Smart TV Philco de 50 polegadas, 4K UHD, com Dolby Audio",
   "ultima_coleta": "2026-12-17",
   "ultimo_ativo": "2026-12-17",
   "vendedor": "Luana Rodrigues",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02LPYw6fsY1CkMvt8Ycii7uzVn1UTgXTW6epCgc5bQgB2MQ5Mz6gxHbUcis4KqrY4Gl"
+  "vendedor_id": "pfbid0GdFFZajRhSPUPtDvRSP7XEBWVSLJnp7ZPTZW2CA11DDRUDUzuRoBraBFeHgeiuvcl",
+  "verificado": "2026-12-26"
  },
  "1045582651226798": {
   "cat": "TV",
@@ -9633,11 +9634,11 @@
   "status": "ativo",
   "titulo": "iPhone 16e",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Iandro De Medeiros",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid0vHSezt7fBF9h8NaXaCyfJQXoeeCYiQVuedUSSE941z1SdR185juAvVP4UmUYFaNVl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid0vNageTuNiuPQwRZF5G3dkWfF9VvGGosGMy1nxJuNzasp6AgKAyyBu2WL4WHUp3iml",
+  "verificado": "2026-12-26"
  },
  "1136932296065169": {
   "cat": "iPhone",
@@ -14981,16 +14982,21 @@
    [
     "2026-12-17",
     229
+   ],
+   [
+    "2026-12-26",
+    249
    ]
   ],
   "primeiro_visto": "2026-12-17",
   "status": "ativo",
   "titulo": "Controle 8BitDo Ultimate 2C Bluetooth para Switch, Switch 2, PC e Smart TV – Hall Effect | Palmas/TO",
   "ultima_coleta": "2026-12-17",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
-  "vendedor_id": "100078381526916"
+  "vendedor_id": "100078381526916",
+  "verificado": "2026-12-26"
  },
  "1181643537903063": {
   "cat": "iPhone",
@@ -17146,6 +17152,26 @@
   "vendedor": "Marcos Hortegal",
   "vendedor_desde": 2012,
   "vendedor_id": "100003470979603"
+ },
+ "1244559474921249": {
+  "cat": "TV",
+  "data_status": "2026-12-26",
+  "local": "Palmas, TO",
+  "mod": "TV 55 pol",
+  "precos": [
+   [
+    "2026-12-26",
+    1825
+   ]
+  ],
+  "primeiro_visto": "2026-12-26",
+  "status": "ativo",
+  "titulo": "TV Samsung 55 polegadas Smart TV",
+  "ultima_coleta": "2026-12-26",
+  "ultimo_ativo": "2026-12-26",
+  "vendedor": "Gustavo Andrade Do Nascimento",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0nfUW1WNx8zPpzhE3iYvmxs6sbprkTfAdCV3od3E71k4hd6QPvzbQkEPWwY4sSe7Xl"
  },
  "1248263454532379": {
   "cat": "Videogame",
@@ -21136,11 +21162,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Cleiton Fontoura",
   "vendedor_desde": 2012,
   "vendedor_id": "100003606183558",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "1436819878555988": {
   "cat": "iPhone",
@@ -22845,11 +22871,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 128gb",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Ambar Decantes",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0MKcR4DN8yfyVjqht7YuoUJZHz3HEANLvuRFnzfsGZoZh4FA1rKcwXkhkDwuNJq71l",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid02QxPdcxnDNgAVov83bF3hUEPEuCC77ar2uRMQCaYGiRZkmNubUYA6ogjB7hhpYWbCl",
+  "verificado": "2026-12-26"
  },
  "1459353506291115": {
   "data_status": "2026-10-25",
@@ -25391,11 +25417,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 55 polegadas Samsung",
   "ultima_coleta": "2026-11-28",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "1490850296538649": {
   "cat": "iPhone",
@@ -43720,7 +43746,7 @@
  },
  "1826864105029362": {
   "cat": "Videogame",
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-26",
   "local": "Palmas, TO",
   "mod": "PlayStation 5",
   "precos": [
@@ -43730,14 +43756,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo ou troco Acer nitro 5, em ps5, ps4 pro",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-12-17",
   "vendedor": "Wállyson França",
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid0Tq3N2djFRXpJ6DUBYGk9Rc5GeCfqFWSFRsrZrZp2uSj9rBgHcRNHWLfE5e2dcxoml",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "1827412194936311": {
   "cat": "iPhone",
@@ -55974,11 +56000,11 @@
   "status": "ativo",
   "titulo": "✅IPHONE 14 PRO MAX",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Marcus Vinicio De Souza Prado",
   "vendedor_desde": 2026,
   "vendedor_id": "61592287096701",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "2302485560291868": {
   "cat": "TV",
@@ -57516,11 +57542,11 @@
   "status": "ativo",
   "titulo": "Iphone 16 pro Max",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Gabriel Lucas Martins",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0hqfRboijRuxCru2B3K79iVjfUQECWnT9oB7JfzytSJdFyiu2BmgPgVC9A3gQcgnLl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid0hoGzH3nR5A2GcTDCxTktMvU7oXfVp2o9r6qYRTNUWAKQffTTCvbgzQkMGJTt9eZ9l",
+  "verificado": "2026-12-26"
  },
  "2375347872873019": {
   "cat": "TV",
@@ -65765,11 +65791,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 128GB - TODO ORIGINAL",
   "ultima_coleta": "2026-12-08",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid02Z9fSaZg5L67PdF37xcsSvzkHtnj4SMN8Ko6ffkQdiH7qc2doPddysQfoA3daZXBJl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid02ZW6WAsXFF173aQYVyu7oTu97j5SEyvPYGq4YULpkpWMRvUZGh2Zycya1CfNVHD4Nl",
+  "verificado": "2026-12-26"
  },
  "3064995007177612": {
   "cat": "iPhone",
