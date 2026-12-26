@@ -3308,11 +3308,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 PRO MAX",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Bruno Souza",
   "vendedor_desde": 2014,
   "vendedor_id": "100005462988687",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "1086996124336021": {
   "cat": "Videogame",
@@ -21939,11 +21939,11 @@
   "status": "ativo",
   "titulo": "TV 32 POLEGADAS NOVA NA CAIXA",
   "ultima_coleta": "2026-11-03",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Dhiogo Alves",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0VZBndFBUu4DiVkEvPZYToypG86jwqmfqr6k7baj44BeJLV2uVFqed8rZg4xoVxjDl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid0VeKpGpyCStRqXga8fsKn5KF7mF7DzgFpAVEm22kUvfKrpH84T2AK37g4i3VGg5KGl",
+  "verificado": "2026-12-26"
  },
  "1447038393440525": {
   "cat": "iPhone",
@@ -23121,11 +23121,11 @@
   "status": "ativo",
   "titulo": "IPHONE 17 PRO MAX 256GB",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Bruno Souza",
   "vendedor_desde": 2014,
   "vendedor_id": "100005462988687",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "1461757849052847": {
   "cat": "Jogos e acessórios",
@@ -37681,7 +37681,7 @@
  },
  "1711358610381743": {
   "cat": "Videogame",
-  "data_status": "2026-12-17",
+  "data_status": "2026-12-26",
   "local": "Palmas, TO",
   "mod": "PlayStation 4",
   "precos": [
@@ -37691,13 +37691,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Ps4",
   "ultima_coleta": "2026-12-17",
   "ultimo_ativo": "2026-12-17",
   "vendedor": "Eugenio Rodrigues",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid021saYbdorRDB8rnQYca6WS5UmSF6nUW8bTJMufbfG1kfRZ6VPDRT1TfTGookrpHyzl"
+  "vendedor_id": "pfbid021saYbdorRDB8rnQYca6WS5UmSF6nUW8bTJMufbfG1kfRZ6VPDRT1TfTGookrpHyzl",
+  "verificado": "2026-12-26"
  },
  "1711808286589890": {
   "cat": "iPhone",
@@ -49415,17 +49416,21 @@
    [
     "2026-10-30",
     289
+   ],
+   [
+    "2026-12-26",
+    299
    ]
   ],
   "primeiro_visto": "2026-10-08",
   "status": "ativo",
   "titulo": "Controle 8BitDo Ultimate 2 Bluetooth Com Giroscópio para Switch + Sensor de movimento. Novo Lacrado",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Jdavid Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0JEPzSQCsghAWg3hz6MvxWoCfaypn54bu4cHkSbsR2CECeL2HcmQDntKW5oQ548XPl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid02MsBD19cx5c5CSoaE8mKvV6HFGfybpHrZCC51KHRDADh48e1stM9fLBEFacqsqGoKl",
+  "verificado": "2026-12-26"
  },
  "2015156092774249": {
   "cat": "iPhone",
@@ -54825,11 +54830,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 Pro Max",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Iandro De Medeiros",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02z8tNBZ3V2gAsVC8Mc7av5rnYFNi2fE1ppKzF8bdBqQtJXDkzJpgUHBcd3us8HwTNl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid02yvDsZdXjaFDzPU9kEKvHUt3Fj1HfL5eaaAeFayNpGEFv8kQpWSinDRAnV1Mn6ddal",
+  "verificado": "2026-12-26"
  },
  "2257260388541311": {
   "cat": "Videogame",
@@ -55195,7 +55200,7 @@
   "verificado": "2026-10-15"
  },
  "2276061359641125": {
-  "data_status": "2026-12-17",
+  "data_status": "2026-12-26",
   "local": "Palmas, TO",
   "mod": "",
   "precos": [
@@ -55205,13 +55210,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-17",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo a34 128gb",
   "ultima_coleta": "2026-12-17",
   "ultimo_ativo": "2026-12-17",
   "vendedor": "Marcos Antônio",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid0JqfxX6dBPPEJWLM22dLtVVN3krJXwJAAzMMC1eDgeBEHGtF46csqGcxF6xC75LpRl"
+  "vendedor_id": "pfbid0JqfxX6dBPPEJWLM22dLtVVN3krJXwJAAzMMC1eDgeBEHGtF46csqGcxF6xC75LpRl",
+  "verificado": "2026-12-26"
  },
  "2276201646243210": {
   "cat": "iPhone",
@@ -57468,11 +57474,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 16 E 128 gigas",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Laços Maria",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0dRuMWoUyLgXtFyX7wUEB57FzX73Zd15feimdfdTrFbr4BWPErQ7uusE4CoKGGWtTl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid02h4ga5Yu3jggKtmWnz9TkskLzzZWWBrXFyzyjAY7eXSkB2kBKVxJvbQShiYzUuJJ4l",
+  "verificado": "2026-12-26"
  },
  "2377106609579469": {
   "cat": "TV",
@@ -59756,11 +59762,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro Max 256",
   "ultima_coleta": "2026-10-29",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
   "vendedor_id": "100002272785443",
-  "verificado": "2026-12-17"
+  "verificado": "2026-12-26"
  },
  "2575915896218649": {
   "cat": "iPhone",
@@ -68128,6 +68134,26 @@
   "vendedor_id": "pfbid02QrUhHYzm25J8YHBmmavkvx52C3NAgoU4s7zz1jnw9DxyVqjAtrHYQPsrCPs95f57l",
   "verificado": "2026-11-29"
  },
+ "4131398217156916": {
+  "cat": "iPhone",
+  "data_status": "2026-12-26",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13",
+  "precos": [
+   [
+    "2026-12-26",
+    1450
+   ]
+  ],
+  "primeiro_visto": "2026-12-26",
+  "status": "ativo",
+  "titulo": "iPhone 13",
+  "ultima_coleta": "2026-12-26",
+  "ultimo_ativo": "2026-12-26",
+  "vendedor": "Kauan Macedo",
+  "vendedor_desde": 2024,
+  "vendedor_id": "pfbid02nqxXHjw9qDECDtVaVcM6W6tnc2BCAWAy9SCTkSWTp16zpqFmBEAvbxwvPYjQinVgl"
+ },
  "4144401282526467": {
   "cat": "iPhone",
   "data_status": "2026-11-30",
@@ -68938,11 +68964,11 @@
   "status": "ativo",
   "titulo": "PS5 impecável",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-12-17",
+  "ultimo_ativo": "2026-12-26",
   "vendedor": "Lázaro Basto",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid0YkxEmyz849pqf55jBaiZybjpjaESrEt9hrj7eUyJDsxbBgWCCwWVYL7jZfp6MkVsl",
-  "verificado": "2026-12-17"
+  "vendedor_id": "pfbid02cPjTLjQCTBw2pbhRXhZma526K5JzHHHsN6VbQSjRy2GTfTiZKW8obCJqnsS3z5Ekl",
+  "verificado": "2026-12-26"
  },
  "4467447360235660": {
   "cat": "iPhone",
