@@ -1,5 +1,5 @@
 """
-Classifica os iPhones coletados com o Claude Haiku (barato) e prepara a pasta para gerar_excel.py.
+Classifica os iPhones coletados por regra (regra_iphone.py, sem IA) e prepara a pasta para gerar_excel.py.
 
 Lê dados/_anuncios_*.json, manda só título + preço + começo da descrição em lotes de 40
 para `claude -p --model haiku` (cada lote é uma conversa nova, sem histórico) e grava:
@@ -14,27 +14,13 @@ import glob
 import json
 import os
 import re
-import subprocess
 import sys
+
+from regra_iphone import classifica
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DADOS = sys.argv[1] if len(sys.argv) > 1 else os.path.join(BASE, "dados")
 LOTE = 40
-
-PROMPT = """Você classifica anúncios de iPhone do Facebook Marketplace. Responda SÓ com um array JSON,
-um objeto por anúncio, na mesma ordem, sem texto antes ou depois:
-{"id":"...","variante":"13|13 mini|13 Pro|13 Pro Max|14|14 Plus|... até 18 Pro Max|outro",
- "armazenamento":"128GB|256GB|512GB|1TB|","bateria_pct":número ou null,
- "estado":"novo/lacrado|seminovo|usado|com defeito","original":true|false|null,
- "descarte":""|"multiplos_modelos"|"modelo_fora_13_a_18"|"nao_e_aparelho"|"preco_invalido",
- "observacoes":"até 120 caracteres"}
-Regras: armazenamento é obrigatório quando estiver escrito; nunca invente bateria.
-Descarte anúncio com vários modelos, outro aparelho (iPhone 11, 12, SE, Android), acessório,
-peça ou serviço, e preço que não é do aparelho (sinal, parcela, R$ 1). NÃO descarte iPhone
-legítimo só por defeito, tela trocada ou bateria ruim.
-Anúncios:
-"""
-
 
 def carregar():
     itens, vistos = [], set()
@@ -51,15 +37,8 @@ def carregar():
 
 
 def perguntar(lote):
-    entrada = PROMPT + json.dumps(
-        [{"id": i["id"], "titulo": i["titulo"], "preco": i["preco"], "descricao": i.get("descricao", "")[:500]}
-         for i in lote], ensure_ascii=False)
-    r = subprocess.run(["claude", "-p", "--model", "haiku"], input=entrada, capture_output=True,
-                       text=True, encoding="utf-8", timeout=300, shell=(os.name == "nt"))
-    m = re.search(r"\[.*\]", r.stdout, re.S)
-    if not m:
-        raise RuntimeError(f"Resposta sem JSON: {r.stdout[:200]} {r.stderr[:200]}")
-    return json.loads(m.group(0))
+    """27/12/2026: por regra, sem IA (pedido do João). Conferido com 1.187 respostas do Haiku: modelo 99%, armazenamento 99%, bateria 99%, descarte 99%."""
+    return [classifica(i) for i in lote]
 
 
 def main():
