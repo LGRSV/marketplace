@@ -9158,11 +9158,11 @@
   "status": "ativo",
   "titulo": "Playstation 5 | VENDER RÁPIDO",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Matheus Hansen",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid02N4Xju7Mc5GnfbWzSeVUAbARgJeJA1dwECPBx4AgNA9gSC6hV7HdekioaUmenzfqvl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02NKpmqqR4SW6HgXjY2jV2cYbmBDPjyzh7mS8LoS6HZBFWr3Cpe3ugpenemVzDxgBrl",
+  "verificado": "2026-12-27"
  },
  "1134950759314825": {
   "cat": "iPhone",
@@ -10254,11 +10254,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 256GB | 100% bateria",
   "ultima_coleta": "2026-10-30",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Ricardo Ramos",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0CHBgGEmUnaXj4WzghxDwsuypRD9EtgXauNVeKAwLTyrXnPdErCj3wz7UbraFKR3el",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02FuxtpzBZBeP5yQcJjSU9YRu2yLTzsUZscDpsAWTTdEHzQZPki267KSbzwFQoSyYol",
+  "verificado": "2026-12-27"
  },
  "1141585538713319": {
   "data_status": "2026-12-10",
@@ -13136,11 +13136,11 @@
   "status": "ativo",
   "titulo": "TECLADO GAMER NK61 RGB - SWITCH GATERON RED HOT-SWAP CABO REMOVÍVEL PRETO",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Jonas Jonas",
   "vendedor_desde": 2022,
   "vendedor_id": "100078381526916",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-27"
  },
  "1163736652881878": {
   "cat": "iPhone",
@@ -13356,7 +13356,7 @@
  },
  "1165925012726928": {
   "cat": "iPhone",
-  "data_status": "2026-12-18",
+  "data_status": "2026-12-27",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro",
   "precos": [
@@ -13366,10 +13366,11 @@
    ]
   ],
   "primeiro_visto": "2026-12-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 Pro leia a descrição",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18"
+  "ultimo_ativo": "2026-12-18",
+  "verificado": "2026-12-27"
  },
  "1165929199295433": {
   "cat": "iPhone",
@@ -21126,11 +21127,11 @@
   "status": "ativo",
   "titulo": "XBOX ONE S",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Daniel Jesus",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02gSkNnXCBuW78HmSAumac5Yy7R1WZpeTCZHKFFYT3awYCjXNNncDEUmEciu16PTQWl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid0cgShFS45btwQghLcDDxmBLM6yZLf6AYBPWovBu8nEP8nWNNPz62V1vTXeFbbUZE2l",
+  "verificado": "2026-12-27"
  },
  "1432735142357884": {
   "cat": "iPhone",
@@ -26630,11 +26631,11 @@
   "status": "ativo",
   "titulo": "Xbox one fat",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Gabriel Lopes",
   "vendedor_desde": 2014,
-  "vendedor_id": "pfbid0W99mYkBbJKee4BJ8bcZxLjqcWfZFRAAfD9rY2eVF7Bo76Z2jQp2H6STCRs8JR3qjl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02Zmvz7VbfhHdL9eYipMR9VuSahPWXJP1fTShViWmwr1bQqWUvgGLpN5gxi6LDYS5gl",
+  "verificado": "2026-12-27"
  },
  "1508282857901206": {
   "cat": "Videogame",
@@ -33117,11 +33118,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13PRO 128GB",
   "ultima_coleta": "2026-10-24",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Brwno Rykardo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0HM4wxP7uBwkW5ihsuHkf7WjgzbpdY6XfLgrPmdbsDMcske8LecafsLKCFxmJmWLMl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02LyrAX8Xyaz4PhwwBpwpAqdEkwzmfjKkRH9cDUC3fujvdfHGFgN1oA55w8WmBevarl",
+  "verificado": "2026-12-27"
  },
  "1647267756731853": {
   "cat": "Videogame",
@@ -49829,10 +49830,11 @@
   "status": "ativo",
   "titulo": "iPhone 13",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Guilherme Tiago",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0TkM3SPZ9BdsomDkm5FzE7NxisC2yqdJa8dq8RjmGM12SDRJaZqa97dveeThXjpKvl"
+  "vendedor_id": "pfbid0TXgYpU3Pj1bTwaLdABT3UHyj8WvxQ2kH3tUyiokhcQn26KMqQL9nTym8BniPVjxxl",
+  "verificado": "2026-12-27"
  },
  "2010840879594912": {
   "cat": "iPhone",
@@ -61767,11 +61769,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 PRO MAX 128GB - TODO ORIGINAL",
   "ultima_coleta": "2026-12-09",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Gabriel Souza",
   "vendedor_desde": 2010,
-  "vendedor_id": "pfbid0VsKHc87ArDfrzYMYtVmD2HL1iQtfajg86EYcQquuV8bVpb9UzrM6ASBdcxq8NHdXl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02ZW6WAsXFF173aQYVyu7oTu97j5SEyvPYGq4YULpkpWMRvUZGh2Zycya1CfNVHD4Nl",
+  "verificado": "2026-12-27"
  },
  "2682139935531687": {
   "cat": "iPhone",
@@ -69885,11 +69887,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 - TODO ORIGINAL",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Lázaro Basto",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid02c8SRQ1Lk5pqpfXxv6Nh5sbeXVaJMPgYTv2KBEjYzx7q8Xd8M5DQpsbX6VyUz4dMsl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid0YN8jrvCdnHY4QH96D4nLBsPRGFNWeJnjb2cqjPDYBseYx53LkRiooUBG1EDRcTYpl",
+  "verificado": "2026-12-27"
  },
  "4538084396403110": {
   "cat": "iPhone",
