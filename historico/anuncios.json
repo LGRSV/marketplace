@@ -330,11 +330,11 @@
   "status": "ativo",
   "titulo": "LACRADA - Smart Tv 32” Britânia LED",
   "ultima_coleta": "2026-11-11",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Filipe Ferreira",
   "vendedor_desde": 2012,
   "vendedor_id": "100004234689620",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-27"
  },
  "1006104655555583": {
   "cat": "iPhone",
@@ -727,6 +727,26 @@
   "vendedor_desde": 2020,
   "vendedor_id": "pfbid0UoGsjN4mPC2z8ZcVVrSz7qTpj9kHngYVKv3kqQCN2dehmWwuatcpzuGw7V86aRKfl",
   "verificado": "2026-12-10"
+ },
+ "1018631120859027": {
+  "cat": "TV",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "TV 55 pol",
+  "precos": [
+   [
+    "2026-12-28",
+    150
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "Tv",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Delcilom Pereira",
+  "vendedor_desde": 2017,
+  "vendedor_id": "pfbid0suWvcCqiQD3qaGme6BP5UtGuHoDNjSdfFq1bAtTu5xXPrdS991bkyHkizk5czLX4l"
  },
  "1019427054086480": {
   "cat": "iPhone",
@@ -2439,11 +2459,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 32 polegadas",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-28"
  },
  "1069975422738848": {
   "cat": "iPhone",
@@ -8368,17 +8388,21 @@
    [
     "2026-11-29",
     1700
+   ],
+   [
+    "2026-12-27",
+    1600
    ]
   ],
   "primeiro_visto": "2026-11-04",
   "status": "ativo",
   "titulo": "iPhone 14",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Jean Julio",
   "vendedor_desde": 2022,
-  "vendedor_id": "pfbid021hkU9Pt8rvphTAL7buHUiP9QssAUDvqa88GqV9h8v5LNRhDziywxb1qHVn8EDPiDl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid021ntVnyfrQnAbU3VvLGa92Bc87Kwwid6m4kCFZqYGn7CZmbgTkwMnUAFVYvqyFAmhl",
+  "verificado": "2026-12-27"
  },
  "1129247712947417": {
   "cat": "iPhone",
@@ -12033,11 +12057,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro 128GB todo original - bateria 87%",
   "ultima_coleta": "2026-12-09",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Bruna Macedo Marra",
   "vendedor_desde": 2011,
   "vendedor_id": "100003297270961",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-28"
  },
  "1155325397059903": {
   "cat": "iPhone",
@@ -13345,10 +13369,11 @@
   "status": "ativo",
   "titulo": "IPhone 13 Pro 128GB 🔋81%",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Keila Rocha Moreira",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02E1L4prxefuvtt2fkpXyTe3kEiQHbirxA5S7qsZGBfHqRzrUnNz68otvbbdYoqcZbl"
+  "vendedor_id": "pfbid02E6U6USkNDedmFmR3W4S75hruJJJ7bQmX4WPHgkUofW34gPanNpfbYn8CdRM8DbCVl",
+  "verificado": "2026-12-27"
  },
  "1165849646387931": {
   "cat": "iPhone",
@@ -13621,6 +13646,26 @@
   "vendedor_desde": 2011,
   "vendedor_id": "pfbid02MsBD19cx5c5CSoaE8mKvV6HFGfybpHrZCC51KHRDADh48e1stM9fLBEFacqsqGoKl",
   "verificado": "2026-12-26"
+ },
+ "1168423192658454": {
+  "cat": "TV",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-28",
+    350
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "Vende-se fogão cooktop e TV 32 polegadas",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Lucas Noleto",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid02TwP2rTZRbCwmLYWNijjd4ksYMGAwQ9K2ohaFgVb7jydmMWbJebaMLgYbcc86zGM3l"
  },
  "1168527812507415": {
   "cat": "TV",
@@ -16859,6 +16904,26 @@
   "vendedor_id": "100086634500527",
   "verificado": "2026-12-25"
  },
+ "1206009231874406": {
+  "cat": "TV",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "TV 55 pol",
+  "precos": [
+   [
+    "2026-12-28",
+    1700
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "Smart TV Samsung 55’’ Bem conservada sem nenhum reparo! Apenas venda",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Lucas F. Lima",
+  "vendedor_desde": 2013,
+  "vendedor_id": "pfbid0PRiP867aeffqJmKJTH29GRdzRQNkJS9RbtkzHdAds6TPQc5VmhMYitV1u8DvRAa5l"
+ },
  "1206433785688573": {
   "cat": "iPhone",
   "data_status": "2026-12-22",
@@ -17143,13 +17208,21 @@
    [
     "2026-12-18",
     8750
+   ],
+   [
+    "2026-12-27",
+    8680
    ]
   ],
   "primeiro_visto": "2026-12-18",
   "status": "ativo",
   "titulo": "iPhone 18 pro max",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18"
+  "ultimo_ativo": "2026-12-27",
+  "vendedor": "Mirian Lira",
+  "vendedor_desde": 2021,
+  "vendedor_id": "pfbid09L4L4iQwwtApAtoyGt24cSr4buCCR9UH61mu4XzDu2X3H14r3ZWtb26eVELH43Cql",
+  "verificado": "2026-12-27"
  },
  "1221317753558938": {
   "cat": "iPhone",
@@ -21596,11 +21669,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 256gb",
   "ultima_coleta": "2026-10-25",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
   "vendedor_id": "100002272785443",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-28"
  },
  "1439330634853803": {
   "cat": "iPhone",
@@ -25199,11 +25272,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128GB",
   "ultima_coleta": "2026-10-26",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Hugo Oliveira",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02KLW9YccctJGW3jggH5wxFBJd3xTqDpmka4gyiAUHytYFyVSBFDJeT1vr5qWsr2xbl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02KReBCCQLS2jMZRCoAYiySZADrxGE1hPWEN62uQ9xFWECPkZnbUsArCYqgWDRHYcgl",
+  "verificado": "2026-12-28"
  },
  "1485528253003864": {
   "cat": "iPhone",
@@ -25807,6 +25880,26 @@
   "vendedor_desde": 2020,
   "vendedor_id": "100053008161696",
   "verificado": "2026-11-17"
+ },
+ "1494452678847107": {
+  "cat": "iPhone",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "iPhone 15 Pro",
+  "precos": [
+   [
+    "2026-12-28",
+    3100
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "Iphone 15 PRO",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Kauã Alves",
+  "vendedor_desde": 2015,
+  "vendedor_id": "pfbid027N3Nwua5JEYEvVGnLVQ1HdkRdAaemgt1suNSvQskqa5eGnJDEd8CJrvYumPAh68Vl"
  },
  "1494921769294162": {
   "cat": "iPhone",
@@ -28781,6 +28874,26 @@
   "vendedor_id": "100008821351970",
   "verificado": "2026-11-08"
  },
+ "1560723702777098": {
+  "cat": "TV",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-28",
+    200
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "Tv 32 polegadas Philco",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Naiele Batista",
+  "vendedor_desde": 2011,
+  "vendedor_id": "pfbid0ArdMX5WArTaqgUD2ur7eAfeSkbWCREFC6W1TPz4v1Dmm2Lx5zUk1HNuKXoZTMDAyl"
+ },
  "1562826688930660": {
   "cat": "Videogame",
   "data_status": "2026-11-08",
@@ -31365,11 +31478,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 pro",
   "ultima_coleta": "2026-10-10",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Dhone Milton",
   "vendedor_desde": 2013,
   "vendedor_id": "100005712154354",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-27"
  },
  "1620586093139734": {
   "cat": "Jogos e acessórios",
@@ -36692,11 +36805,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 14 Pro",
   "ultima_coleta": "2026-11-16",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Victor Rodrigues Carvalho",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid0q7fN52eWUvcEyWKTomdKShZydARWAAxtBdQHsExGQdgvWF8sSXBUL2T6gJZSJFJWl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02tkSadn4aspxLqCFvuq1ouGLnuaqfb6Gns5drVgMy1WBU2PMuaTNCjQ4Hr6h2FQ52l",
+  "verificado": "2026-12-28"
  },
  "1691852005658899": {
   "cat": "Videogame",
@@ -38031,10 +38144,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 Pro",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Hemille Victória",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid02yV6mAfYZenNrkRdJW4CoXEH1KV2Bydzt9mHjXagDbZdzP1H4PxWAtsmJd7zUmwgJl"
+  "vendedor_id": "pfbid02yaEnpFLHCbJ8mDGPp7P4fLDUy3UfAiCe7ZtvWPHzn6WBPmaMhHHzLEz3CvNTQbXHl",
+  "verificado": "2026-12-28"
  },
  "1710223564100759": {
   "cat": "iPhone",
@@ -39505,11 +39619,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max 256",
   "ultima_coleta": "2026-12-09",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Manoel Parreira Moura",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid021CGGDuk63W77JRUtqf2LdJdZPb3yMmVppWSLH7iRioCGkJzq8fYYHAD4PqDZhzFal",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid034q3UnfAASXzBWijwwq1iz9yNT72ZVGeHwRzstcHVG2NUwkoxbuZ2ntdJVFugoAjAl",
+  "verificado": "2026-12-27"
  },
  "1744161696648217": {
   "cat": "iPhone",
@@ -41716,11 +41830,11 @@
   "status": "ativo",
   "titulo": "iPhone 15 Pro Max",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Naason Bento",
   "vendedor_desde": 2019,
   "vendedor_id": "100041294633790",
-  "verificado": "2026-12-18"
+  "verificado": "2026-12-28"
  },
  "1790904658640161": {
   "cat": "iPhone",
@@ -42528,10 +42642,11 @@
   "status": "ativo",
   "titulo": "iPhone 15",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Bielpess",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid0Xp9DQjueqQYipYRENMLXkfvecGdHtwHppgSUzpQ29BtatSaJuErqptNTGPWW3nQl"
+  "vendedor_id": "pfbid0cxArzXdCgnqUAj6DLN44j7G5PZ5x4fHK8anp4mmnus1CStqZYn2KGnpBPm1knG7l",
+  "verificado": "2026-12-27"
  },
  "1800814617658386": {
   "cat": "iPhone",
@@ -45765,10 +45880,11 @@
   "status": "ativo",
   "titulo": "Vende-se um iPhone 13 pro novo",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Ribeiro Sobral",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid0EUR1EM2vLXXzhCBaBy5cHbgSbkV2d7gkUNxWcGA6RYy9j1gKAdSpJSdfat5P7jAJl"
+  "vendedor_id": "pfbid02J7CDo6Szjbp9xKsVy89aVVpKSsJzE4ew3xU2tHNQjDsdckrCQe9so7VXhoe3HwTNl",
+  "verificado": "2026-12-27"
  },
  "1857905942158935": {
   "cat": "iPhone",
@@ -46028,6 +46144,26 @@
   "vendedor_desde": 2013,
   "vendedor_id": "pfbid027mHqsFn9gzJE25yvPFmeJrrTkNrrd6X2CDCLtnDkp4P3XPYAzgUpdHgEBK1oz8i7l",
   "verificado": "2026-12-06"
+ },
+ "1863788111527085": {
+  "cat": "TV",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "TV 39 pol",
+  "precos": [
+   [
+    "2026-12-28",
+    1200
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "Televisão TCL",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Maria Souza",
+  "vendedor_desde": 2015,
+  "vendedor_id": "pfbid033GwoQh9CNgeoHASif7JXfzp8Tj6jgJZ1cBA8nHPgwFHnX5i1kLfYgXo2oozWsepSl"
  },
  "1864454414802583": {
   "cat": "iPhone",
@@ -63868,11 +64004,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 pro Max novo! Versão Americana! Na Garantia! Bateria 🔋 100%",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Binho Santos",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid02SYT5YDz7koackLVkF4gTiBWy11N4ytcyx1qWDK1VUCEcej5GxKwKbD6PsbRwhbvGl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02Sdb7BomqJZZBheWoyCTshxPVikedtMVapVa6VFZCE9FTezpyujHHLC5AVf5bHjDXl",
+  "verificado": "2026-12-28"
  },
  "2907315902973855": {
   "cat": "iPhone",
@@ -67605,17 +67741,21 @@
    [
     "2026-12-18",
     400
+   ],
+   [
+    "2026-12-28",
+    31500
    ]
   ],
   "primeiro_visto": "2026-12-09",
   "status": "ativo",
   "titulo": "Troco iPhone 13",
   "ultima_coleta": "2026-12-09",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Vera Monteiro",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0UrZX6KhXDy8ZUfzWR2Yx4eEmJhFLiFTKGUFKQihZ9htMfkHftEfk39ELqXez9JGgl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid02YVLjf57bcwVqx1Z68MrTNDso3y3qoU2pQjArgiW5oeuvph8i4RXWszgpBQfLtCdPl",
+  "verificado": "2026-12-28"
  },
  "3625049787671642": {
   "cat": "Jogos e acessórios",
@@ -69124,10 +69264,11 @@
   "status": "ativo",
   "titulo": "Smart TV Aiwa",
   "ultima_coleta": "2026-12-18",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Cassïä Crïstïnä",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid024NijDT8Xu16wzr3rZwVpqiDQ443MyRkt4Jg61cLJvHzqrRbjKU5sNUHLFKwJdM4pl"
+  "vendedor_id": "pfbid0381VwnCYcJ159RxS1Uo4NaXr6pUveay4iG5p7F5f6p9smopiSck3bexvwEzdmFPnPl",
+  "verificado": "2026-12-27"
  },
  "4267090110261710": {
   "cat": "iPhone",
@@ -71900,11 +72041,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 pro",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Maria Eduarda",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid021PQNhpNCaK5zGLqz6Vpi8uYn2DkNB7vzDyfuKMpvNqK8kdypJpiGs2iFY25QDEPSl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid035W97qDMUo9kDaDWA2Z18afpK3gSdXL4AvBcWpPPRKvaS8kw6nYnCqbJd6Q9ac5Twl",
+  "verificado": "2026-12-28"
  },
  "881125001656178": {
   "cat": "iPhone",
@@ -73458,11 +73599,11 @@
   "status": "ativo",
   "titulo": "Xbox 360 com Kinect, controle e varios jogos",
   "ultima_coleta": "2026-11-09",
-  "ultimo_ativo": "2026-12-18",
+  "ultimo_ativo": "2026-12-27",
   "vendedor": "Helio Augusto de Lima",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02cABnxV4EmzwT8kuegNy5UGLJpZ7PoAv2oziVARA2DRqAUGH2YG45EDHiARNzEPCGl",
-  "verificado": "2026-12-18"
+  "vendedor_id": "pfbid0YPt7RPv8UTnZdXcu3C4qZts5TwDS8fFWDDk1jdxoFZ6ZP4jRSNuaMXwEZYuWMXvil",
+  "verificado": "2026-12-27"
  },
  "979961764967677": {
   "cat": "iPhone",
