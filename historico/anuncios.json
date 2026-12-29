@@ -5540,11 +5540,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 Pro Max 256GB",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Hugo Oliveira",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02KAM9FULt4bHSkRp3fxhx1Aiug5b8GXsgh3B89VxnYsdsRcnzkiAPRLk2Pia6vMpEl",
-  "verificado": "2026-12-19"
+  "vendedor_id": "pfbid0FszzH2myau7JSwjMzpozjdjxgSmefpQ7SGvSp7EFBqUE91iJP1okreeVt9WDjUCal",
+  "verificado": "2026-12-28"
  },
  "1107796328749576": {
   "cat": "Videogame",
@@ -11274,10 +11274,11 @@
   "status": "ativo",
   "titulo": "🔴🟡 ‼️PROMOÇÃO‼️RACK PARA TELEVISÃO",
   "ultima_coleta": "2026-12-19",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Ana Vitoria Bueno",
   "vendedor_desde": 2026,
-  "vendedor_id": "61592132510658"
+  "vendedor_id": "61592132510658",
+  "verificado": "2026-12-28"
  },
  "1148596178120139": {
   "cat": "Videogame",
@@ -15289,6 +15290,26 @@
   "vendedor": "Amanda Pereira",
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid0WpaQjueESY9tr8NkUHSBtqSBYdZc5rZakvsrEvQm3wu4yXaxGRGSfZQnWiBXYueBl"
+ },
+ "1181828744565826": {
+  "cat": "iPhone",
+  "data_status": "2026-12-28",
+  "local": "Palmas, TO",
+  "mod": "iPhone 13 Pro Max",
+  "precos": [
+   [
+    "2026-12-28",
+    1300
+   ]
+  ],
+  "primeiro_visto": "2026-12-28",
+  "status": "ativo",
+  "titulo": "iPhone 13 Pro Max",
+  "ultima_coleta": "2026-12-28",
+  "ultimo_ativo": "2026-12-28",
+  "vendedor": "Antonio Assis",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0XH1dUFF6rtwVeNWp1e87GLuxNcywYNcJyXTw6D3ncer5oY947xTG8wpqRtMigaydl"
  },
  "1181928088020504": {
   "cat": "iPhone",
@@ -28058,23 +28079,28 @@
  },
  "1529076652651546": {
   "cat": "iPhone",
-  "data_status": "2026-12-19",
+  "data_status": "2026-12-28",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro Max",
   "precos": [
    [
     "2026-12-19",
     2800
+   ],
+   [
+    "2026-12-28",
+    2600
    ]
   ],
   "primeiro_visto": "2026-12-19",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Iphone 13 pro max 512gb",
   "ultima_coleta": "2026-12-19",
   "ultimo_ativo": "2026-12-19",
   "vendedor": "Marcos Silas Silva Nunes",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid0SEsPFHemPxQbVNhswCk9yDCGc8goqPzPYVNUCnVrXqG1rAhXqaA2VcLtRD9Cb9CHl"
+  "vendedor_id": "pfbid02Vsebp34qnyMsUAToB5Hswn9zJ3fC7k9VcvQC2vP49vqzfYs5aLzsevYE1o5TJMzYl",
+  "verificado": "2026-12-28"
  },
  "1529116392456341": {
   "cat": "iPhone",
@@ -35940,11 +35966,11 @@
   "status": "ativo",
   "titulo": "IPHONE 13 128GB TODO ORIGINAL",
   "ultima_coleta": "2026-11-11",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Gabriel Pimentel",
   "vendedor_desde": 2015,
-  "vendedor_id": "pfbid02kZGEq9XyU22jGaEjA4KeKbAiz4crJjxYEXm39XdUrpwNR4wXYXctuyonMNSEwHFMl",
-  "verificado": "2026-12-19"
+  "vendedor_id": "pfbid02keQGUjKh1pqPEa9NSvzzrpVzHJMigfVpdtzTrZEdzjmV85BMc2ZfrPb6HSfr8gnYl",
+  "verificado": "2026-12-28"
  },
  "1678855030367723": {
   "cat": "iPhone",
@@ -40945,11 +40971,11 @@
   "status": "ativo",
   "titulo": "Iphone 16 pro",
   "ultima_coleta": "2026-11-29",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Simone Amaral Mota",
   "vendedor_desde": 2011,
   "vendedor_id": "100002665888668",
-  "verificado": "2026-12-19"
+  "verificado": "2026-12-28"
  },
  "1761064511858322": {
   "cat": "iPhone",
@@ -43441,11 +43467,11 @@
   "status": "ativo",
   "titulo": "Aluguel de Ps5 + jogos",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Davyd Freitas",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02aL9JFhD5LAto69FvQB9h3WCSVu7CRiVXA6CdLzCDnNDZmtQsWH3hTVHGj4RjJRkWl",
-  "verificado": "2026-12-19"
+  "vendedor_id": "pfbid02aRHKuGznsv3KUV1dDAz9pVYutvmpFvz9JUUVrdeJ9JfcJVzTjMro2AWVzz3VWEbxl",
+  "verificado": "2026-12-28"
  },
  "1805239194111659": {
   "cat": "iPhone",
@@ -49130,7 +49156,7 @@
  },
  "1926981518674545": {
   "cat": "TV",
-  "data_status": "2026-11-29",
+  "data_status": "2026-12-28",
   "local": "Palmas, TO",
   "mod": "TV 32 pol",
   "precos": [
@@ -49140,14 +49166,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-29",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Televisão",
   "ultima_coleta": "2026-11-29",
   "ultimo_ativo": "2026-12-19",
   "vendedor": "Mariih Og",
   "vendedor_desde": 2024,
   "vendedor_id": "pfbid0dTm8mBsYUrig9QmpLTfFKApeRJQBq9NqEgATcqBwA8HxPDwddGhybr27oqV9r61Ul",
-  "verificado": "2026-12-19"
+  "verificado": "2026-12-28"
  },
  "1928047911510416": {
   "cat": "iPhone",
@@ -50012,11 +50038,11 @@
   "status": "ativo",
   "titulo": "TV smart 75 polegadas",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Eriky Supla",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid0FyZjaYbGrdut1BmEZmjPE76xkqxPUzvJx7pttYCmH2eaVP4fPTDSsRCQ4ua2YCcDl",
-  "verificado": "2026-12-19"
+  "vendedor_id": "pfbid02L6JUhwaZ5DvPYQmBtLmY1ZasFStQAy36B5hGoSMr1YCzSBd671WKWqYC4V29ygApl",
+  "verificado": "2026-12-28"
  },
  "1978020253177079": {
   "cat": "iPhone",
@@ -68831,17 +68857,21 @@
    [
     "2026-11-10",
     4300
+   ],
+   [
+    "2026-12-28",
+    4100
    ]
   ],
   "primeiro_visto": "2026-11-10",
   "status": "ativo",
   "titulo": "iPhone 15 pro Max",
   "ultima_coleta": "2026-11-10",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Rhenner Mendes",
   "vendedor_desde": 2015,
   "vendedor_id": "100010593370687",
-  "verificado": "2026-12-19"
+  "verificado": "2026-12-28"
  },
  "3652018031667203": {
   "cat": "iPhone",
@@ -72494,11 +72524,11 @@
   "status": "ativo",
   "titulo": "🎮 PS5 30 ANOS – EDIÇÃO LIMITADA",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-19",
+  "ultimo_ativo": "2026-12-28",
   "vendedor": "Cadu Aires",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0sxngJhSr1o5k7wd9y3tXgZn8GjW5tcvs2oTRssr6gLAwC3mKj58wwWmBSLEv1Pzyl",
-  "verificado": "2026-12-19"
+  "vendedor_id": "pfbid0t3vhxHEZZiSY9aNaaYQEfRAAjcMWhdBfLpmiywNBFLEUHLJ7tEkQZipKXZ54E3kyl",
+  "verificado": "2026-12-28"
  },
  "4744452672455294": {
   "cat": "TV",
