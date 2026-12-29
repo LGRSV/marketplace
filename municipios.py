@@ -25,7 +25,7 @@ CIDADES = {   # nome: (número no Facebook, as que fazem divisa ou ficam a cerca
     "Guaraí": ("108042349216203", "Bom Jesus do Tocantins, Brasilândia do Tocantins, Colinas do Tocantins, Colméia, Fortaleza do Tabocão, Goianorte, Itapiratins, Itaporã do Tocantins, Miranorte, Pedro Afonso, Pequizeiro, Presidente Kennedy, Rio dos Bois, Santa Maria do Tocantins, Tabocão, Tupirama, Tupiratins"),
 }
 TERMOS = ["iphone", "smart tv", "ps5", "iphone 15", "iphone 14", "iphone 13", "iphone 16", "iphone 17", "ps4", "xbox", "nintendo switch", "televisao", "iphone 18", "galaxy s25 ultra", "galaxy s26"]
-BUSCAS, LEITURAS, FOTOS_POR = 20, 8, 5   # por rodada: buscas e anúncios abertos; fotos de cada anúncio
+BUSCAS, LEITURAS, FOTOS_POR = 15, 5, 5   # por rodada: buscas e anúncios abertos; fotos de cada anúncio. Em 29/12, com 20 e 8 a cada 2 horas, o Facebook barrou às 15h; são 4 rodadas por dia, e cada busca volta em até um dia
 PAUSA, LIMITE, SOME = (3, 4.5), 195, 72  # segundos entre um pedido e outro; segundos até não pedir mais nada; horas sem aparecer até sair
 PROJ = Path(__file__).resolve().parent; DADOS = PROJ / "dados"; ARQ, FOTOS = DADOS / "municipios.json", DADOS / "municipios_fotos"
 PERTO = {k: (c, n) for c, (_, v) in CIDADES.items() for n in (c, *v.split(", ")) for k in (viagem.sem_acento(n), viagem.sem_acento(n).removesuffix(" do tocantins"))}   # "Guarai" e "GUARAÍ" são a mesma Guaraí: guarda sempre o nome escrito aqui
