@@ -73,7 +73,7 @@ for d in D:
     if len(h.get("precos", [])) > 1 and h["precos"][-1][1]:  # preço mudou desde a leitura: vale o mais recente
         d["preco_antes"], d["preco"] = h["precos"][0][1], h["precos"][-1][1]
 DEFEITO = re.compile(r"defeito|trincad|\btrinc[oa]s?\b|desligand|desliga sozinh|n[ãa]o liga|queimad|quebrad|mancha|listra|\btravand|vezes trava"
-                     r"|tela (j[áa] )?(foi )?(substitu|trocad)|troc\w* (a )?tela|tela (linha )?premium|soft ?oled|tela (paralela|incell|n[ãa]o original)"
+                     r"|tela ((e )?bateria )?(j[áa] )?(foi |foram )?(substitu|trocad)|troc\w* (a )?tela|tela (linha )?premium|soft ?oled|tela (paralela|incell|n[ãa]o original)"
                      r"|face ?id (off|n[ãa]o|n\b)|face off|sem face|c[âa]mera[^\n]{0,15}(borrad|emba[çc]|n[ãa]o funciona|tremend)|detalhe (n[ao] )?c[âa]mera|troca(r)? a c[âa]mera"
                      r"|\bdet?h?al?h?es?\b( pequenos?)? n[ao]s? (vidro|tela|c[âa]mera)|mensagem (de )?(bateria|c[âa]mera|tela|pe[çc]a)|pe[çc]a desconhecida|n[ãa]o genu[íi]n|bateria usada"
                      r"|n[ãa]o (t[áa] )?peg(a|ando) (o )?chip|sim (est[áa] )?bloquead|bloquead[ao] (por|na|pela) operadora|icloud bloq|conta bloq"
@@ -122,11 +122,25 @@ for d in D:
         if not (c and not c.get("descarte") and c.get("variante") not in (None, "", "outro")):
             continue
         d["mod"] = "iPhone " + c["variante"]
+        if c["variante"] == "17" and re.search(r"\b17\s*air\b", d["titulo"], re.I):
+            d["mod"] = "iPhone 17 Air"  # a classificação joga Air no 17
         if c.get("estado") == "com defeito":
             continue
     if d["mod"] not in SEM_MEDIA and not d["alerta"] and not TROCA.search(d["titulo"]):
-        por_mod[d["mod"]].append(d["preco"])
-medias = {k: (*media_robusta(v), next(d["cat"] for d in D if d["mod"] == k), *moda(v)) for k, v in por_mod.items() if len(v) >= 2}
+        h = H.get(d["id"], {})
+        por_mod[d["mod"]].append((" ".join((h.get("vendedor") or d["id"]).lower().split()), d["preco"], h.get("primeiro_visto", "")))
+def recentes(L):
+    """Só o que apareceu nos últimos 30 dias, um voto por vendedor em cada preço (de R$ 50 em R$ 50). Menos de 5: não há moda."""
+    corte = (date.today() - timedelta(days=30)).isoformat()
+    v = [p for _, p in {(dono, (p + 25) // 50 * 50) for dono, p, q in L if q >= corte}]
+    r = moda(v) if len(v) >= 5 else ([], 1)
+    meio = statistics.median(v) if v else 0
+    return ([min(r[0], key=lambda x: abs(x - meio))], r[1]) if r[1] >= 3 else ([], 1)
+
+
+# quem reposta o mesmo preço 26 vezes conta uma vez, na média e na moda
+unicos = {k: [p for _, p in {(dono, p) for dono, p, _ in L}] for k, L in por_mod.items()}
+medias = {k: (*media_robusta(v), next(d["cat"] for d in D if d["mod"] == k), *recentes(por_mod[k])) for k, v in unicos.items() if len(v) >= 2}
 
 # iPhone só vira oportunidade com bateria informada de BAT_MIN% pra cima (abaixo disso a troca da bateria come o desconto;
 # sem a bateria no anúncio não dá para saber). Vale o número do Haiku; sem ele, o que o texto disser.
