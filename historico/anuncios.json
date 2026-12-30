@@ -15317,6 +15317,26 @@
   "vendedor_id": "100002170597993",
   "verificado": "2026-12-07"
  },
+ "1178297931269275": {
+  "cat": "TV",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "TV 40 pol",
+  "precos": [
+   [
+    "2026-12-30",
+    575
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Tv samsung 40",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Silandro Rodrigues",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100002913099538"
+ },
  "1178625671228106": {
   "cat": "TV",
   "data_status": "2026-12-26",
@@ -18382,11 +18402,11 @@
   "status": "ativo",
   "titulo": "Vendo 16 pro 128",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Diego Araujo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0EgDAswTt7zyJPL8Ur5GKcYPFMPvsc1h3k3PqcWK5xDTMStXfLXAFauKKqXq8NoVjl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0EmMCXXFbfjMz79AAyUTYGKq9qBmb9Lt5sn23M3p5HTGifr8o3Gyx1diwJ2tSNavRl",
+  "verificado": "2026-12-30"
  },
  "1330689549001363": {
   "cat": "iPhone",
@@ -22628,6 +22648,26 @@
   "titulo": "iPhone 15 128GB Rosa",
   "ultima_coleta": "2026-12-22",
   "ultimo_ativo": "2026-12-22"
+ },
+ "1443228877630321": {
+  "cat": "TV",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "TV 24 pol",
+  "precos": [
+   [
+    "2026-12-30",
+    650
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Smart TV Monitor LCD LED - 24\" (23.6\") FHD",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Ronney Campos",
+  "vendedor_desde": 2012,
+  "vendedor_id": "100000576208491"
  },
  "1443724687164424": {
   "cat": "iPhone",
@@ -31990,17 +32030,21 @@
    [
     "2026-12-01",
     2800
+   ],
+   [
+    "2026-12-30",
+    2550
    ]
   ],
   "primeiro_visto": "2026-12-01",
   "status": "ativo",
   "titulo": "iPhone 15 128gb",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Maricélia Pereira",
   "vendedor_desde": 2020,
-  "vendedor_id": "pfbid02qAW3RYegsEu8zpDjwqqbzfz8BdKjSSmTYwBZNzTtMHNoPLyBiBWRiDxtz6zoPnyZl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0mhzt9xp3ZppDjCcXpmmK8t9BLGoef6QSSfnepSBWGXt64K7Qo2WZdkfPbwx2akJfl",
+  "verificado": "2026-12-30"
  },
  "1616269980131300": {
   "cat": "TV",
@@ -33556,11 +33600,11 @@
   "status": "ativo",
   "titulo": "Suporte senhor dos anéis ps5",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Pedro Clayton Leal de Oliveira",
   "vendedor_desde": 2012,
-  "vendedor_id": "pfbid031g1AHsTywG9NqTj51ugQkbCJuZtvzWsDsimJuD2GUfT36nVjAaMBS5wMYi9947vBl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid031m9BwTFhUvNJQmq1L8wn6D4Epe5Gr7c1T5tChWAKmKxRtrWfWccTkmSAjcFLmpKil",
+  "verificado": "2026-12-30"
  },
  "1636620887844630": {
   "cat": "Videogame",
@@ -41578,11 +41622,11 @@
   "status": "ativo",
   "titulo": "Iphone 13 Cor Branco 128 gb",
   "ultima_coleta": "2026-11-06",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Gabriella Ribeiro",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid0g9w3cEnMtWbWivWHsnpf2hjQYJhvGoNn7kKbkLGz6MCw7gBkZr8GHwEDsxPcsP3rl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0gF55Fpa5SNnJSL8ug8JSuZNxJhNse1QQg2F1r8PTDZbvEvxYfoLLaTS27UAUYjkDl",
+  "verificado": "2026-12-30"
  },
  "1756558705408936": {
   "cat": "iPhone",
@@ -55005,6 +55049,26 @@
   "vendedor_id": "100066452376568",
   "verificado": "2026-12-22"
  },
+ "2170646120242508": {
+  "cat": "TV",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "TV 50 pol",
+  "precos": [
+   [
+    "2026-12-30",
+    1450
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Vendo smart tv 50 polegadas Samsung",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Smart Eletro",
+  "vendedor_desde": 2012,
+  "vendedor_id": "100003505150456"
+ },
  "2170829267150730": {
   "cat": "iPhone",
   "data_status": "2026-10-25",
@@ -58828,6 +58892,26 @@
   "ultimo_ativo": "2026-12-09",
   "verificado": "2026-12-17"
  },
+ "2304717397135057": {
+  "cat": "TV",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-30",
+    350
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "TV LG 32 polegadas funcionando perfeitamente “não smart”",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Jo Nunes",
+  "vendedor_desde": 2016,
+  "vendedor_id": "100012230409708"
+ },
  "2304767843437543": {
   "cat": "Videogame",
   "data_status": "2026-12-06",
@@ -59217,11 +59301,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-04",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Wennder Sousa",
   "vendedor_desde": 2017,
-  "vendedor_id": "pfbid02gyf2Rahi9yu5JrEKwixtB191aHhvoFGZr5Z4NBmmy8hg9QfbPzZn7kELeFrzTViSl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid02h4o45AVRhf7J43PS2591sxbFzcw5rLadi1yVrLs6tdBuaSaXSB7yZinRpdxUDyrzl",
+  "verificado": "2026-12-30"
  },
  "2326531804837338": {
   "cat": "Videogame",
@@ -59986,6 +60070,26 @@
   "vendedor_id": "pfbid02GPp4aCMtEroeXQymp3tAEC3FH6GwGu1NT1iLPowyJiwtdNV7No1u4R4gdHfERxJgl",
   "verificado": "2026-12-26"
  },
+ "2362008754562848": {
+  "cat": "TV",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "TV",
+  "precos": [
+   [
+    "2026-12-30",
+    200
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Vendo uma TV não smart e uma cadeira de alimentação, a cadeira é seminova.",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Luciene Silva",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02cZnNc2KAjnTwWA66cREopvvMLQ1Xb9BFyQCDZ6yitopxbdUo7ZZo7auMKYLfbXrbl"
+ },
  "2363236900919970": {
   "cat": "iPhone",
   "data_status": "2026-12-23",
@@ -60617,6 +60721,26 @@
   "vendedor_desde": 2013,
   "vendedor_id": "pfbid036oo8GHb6DrmHyGEMNbEJcLcrPG9CHzHg63j4U33QWsSQWpmY1Ms4ib4EWGDDFK2ul",
   "verificado": "2026-11-15"
+ },
+ "2384413995459295": {
+  "cat": "TV",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "TV 32 pol",
+  "precos": [
+   [
+    "2026-12-30",
+    650
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Tv 32 smart",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Julio Cesar Veras",
+  "vendedor_desde": 2011,
+  "vendedor_id": "100003193737635"
  },
  "2384732308598325": {
   "cat": "iPhone",
@@ -62719,7 +62843,7 @@
  },
  "2563565140821534": {
   "cat": "Videogame",
-  "data_status": "2026-12-11",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "Xbox 360",
   "precos": [
@@ -62730,17 +62854,21 @@
    [
     "2026-12-20",
     760
+   ],
+   [
+    "2026-12-30",
+    740
    ]
   ],
   "primeiro_visto": "2026-12-11",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "Xbox 360 slim",
   "ultima_coleta": "2026-12-11",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "João Wilson Carvalho Lima de Oliveira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02f2jUc2JkDhLVLY9aVH1uggybcURh3AYxCDvBmgEbnyRKtc8mXe6q9REFo6YmA3T9l",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid02f7sWFc6TmayGMdDCaMbY45BmMCCPdp3f5Fsx3u4Vs3fyNmJaVDot1RUFgMBXSPhvl",
+  "verificado": "2026-12-30"
  },
  "2563630780826954": {
   "cat": "Videogame",
@@ -66229,11 +66357,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 32 polegadas",
   "ultima_coleta": "2026-11-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
   "vendedor_id": "100003505150456",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "28895168720147933": {
   "cat": "Videogame",
@@ -73663,7 +73791,7 @@
  },
  "4672258103004887": {
   "cat": "iPhone",
-  "data_status": "2026-10-31",
+  "data_status": "2026-12-30",
   "local": "Porto Nacional, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -73673,14 +73801,14 @@
    ]
   ],
   "primeiro_visto": "2026-10-31",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo IPhone 14 Pro Max",
   "ultima_coleta": "2026-10-31",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "Imob Tropical",
   "vendedor_desde": 2017,
   "vendedor_id": "100015598214829",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "4672387753027904": {
   "cat": "iPhone",
@@ -74551,7 +74679,7 @@
  },
  "5262199637339784": {
   "cat": "Videogame",
-  "data_status": "2026-12-20",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "Xbox One",
   "precos": [
@@ -74561,13 +74689,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-20",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "XBOX ONE S 1TERA",
   "ultima_coleta": "2026-12-20",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "Tamires Amaral",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0NN1KVEHuixA9gHbX9vSXu7F4j4QAfeUCbQWA9WiK25Y8XJRzfNzWmAJTTosTKdFPl"
+  "vendedor_id": "pfbid0NN1KVEHuixA9gHbX9vSXu7F4j4QAfeUCbQWA9WiK25Y8XJRzfNzWmAJTTosTKdFPl",
+  "verificado": "2026-12-30"
  },
  "5456449587914122": {
   "cat": "iPhone",
@@ -75894,7 +76023,7 @@
  },
  "957759770616858": {
   "cat": "iPhone",
-  "data_status": "2026-12-11",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -75908,14 +76037,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-11",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "IPHONE 14 OPORTUNIDADE",
   "ultima_coleta": "2026-12-11",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "Carlos Eduardo Monteiro",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid0BDhc3qmfdioA2E4a2R7kyoaQCdjLaAigVW3LAXLWSKL4sNPHRLEgReSmznA5jjB4l",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0BJqdhRZPBRd51LwCSR2METDARGuZKPBLBsHzRQVQZ3JJWaX49ixLcdJNzNQpnPJQl",
+  "verificado": "2026-12-30"
  },
  "957769826826865": {
   "cat": "Videogame",
