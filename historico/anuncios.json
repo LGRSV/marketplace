@@ -4450,17 +4450,21 @@
    [
     "2026-12-12",
     2700
+   ],
+   [
+    "2026-12-30",
+    2500
    ]
   ],
   "primeiro_visto": "2026-12-12",
   "status": "ativo",
   "titulo": "iPhone 14 Plus",
   "ultima_coleta": "2026-12-12",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Marcello Krysllen Thayller",
   "vendedor_desde": 2014,
   "vendedor_id": "100008143630869",
-  "verificado": "2026-12-21"
+  "verificado": "2026-12-30"
  },
  "1097327772933104": {
   "cat": "iPhone",
@@ -11208,6 +11212,23 @@
   "vendedor_id": "pfbid033KTTn7rutJy7rWHUvqYxpWLbRdAC3etfeDv36AWgNgssk1WtYFHw9sFVcMvxUJS8l",
   "verificado": "2026-12-27"
  },
+ "1147094601659261": {
+  "cat": "Videogame",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-30",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "XBOX ONE X 1TB – 4K NATIVO – 2 CONTROLES",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30"
+ },
  "1147272511227208": {
   "cat": "iPhone",
   "data_status": "2026-12-06",
@@ -11629,7 +11650,7 @@
   "verificado": "2026-11-12"
  },
  "1150028467654763": {
-  "data_status": "2026-11-19",
+  "data_status": "2026-12-30",
   "local": "Pugmil, TO",
   "mod": "",
   "precos": [
@@ -11639,14 +11660,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-19",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 17 pro max",
   "ultima_coleta": "2026-11-19",
   "ultimo_ativo": "2026-12-21",
   "vendedor": "Diemerson Ferreira",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid03oJbrMzxmSR1kqWVkjDzYvTiYduXcWJce2pFtS8ppgj5UsMJud774fipT7D7U7ZJl",
-  "verificado": "2026-12-21"
+  "vendedor_id": "pfbid027S5pR7R3ATdaj1aPEJ7mwmnvSDnUULXYBAevcJanPjieQzvxt7hQV9K4socM3G1il",
+  "verificado": "2026-12-30"
  },
  "1150328027845595": {
   "cat": "iPhone",
@@ -16134,10 +16155,11 @@
   "status": "ativo",
   "titulo": "Vendo smart tv 65 polegadas 4K",
   "ultima_coleta": "2026-12-21",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Smart Eletro",
   "vendedor_desde": 2012,
-  "vendedor_id": "100003505150456"
+  "vendedor_id": "100003505150456",
+  "verificado": "2026-12-30"
  },
  "1188467150186714": {
   "cat": "iPhone",
@@ -16206,7 +16228,7 @@
  },
  "1189000540210965": {
   "cat": "iPhone",
-  "data_status": "2026-12-21",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "iPhone 13 Pro Max",
   "precos": [
@@ -16216,10 +16238,11 @@
    ]
   ],
   "primeiro_visto": "2026-12-21",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "Vendo iPhone 13 pro Max original nunca foi mexido 86 de bateria",
   "ultima_coleta": "2026-12-21",
-  "ultimo_ativo": "2026-12-21"
+  "ultimo_ativo": "2026-12-21",
+  "verificado": "2026-12-30"
  },
  "1189108116831043": {
   "cat": "iPhone",
@@ -18801,11 +18824,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16 - 94% DE BATERIA - Todo Original! 100%",
   "ultima_coleta": "2026-11-06",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Gerenciador Baroi",
   "vendedor_desde": 2011,
-  "vendedor_id": "pfbid02eZCzMN5S33cWKGsygfiNxU44UzXtQ2ZeNQZNDpYHJdT7Xz4bcLUvLmzqeSvHR7htl",
-  "verificado": "2026-12-21"
+  "vendedor_id": "pfbid0at3LTrj3HG7s1Ybwt9smZXx9vphDckouUmgMpjBALiu8YdYx7wYyUdMBLr46Eh4Zl",
+  "verificado": "2026-12-30"
  },
  "1354176634452897": {
   "cat": "iPhone",
@@ -20795,11 +20818,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128gb",
   "ultima_coleta": "2026-10-26",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Joana Sousa",
   "vendedor_desde": 2023,
-  "vendedor_id": "pfbid0Djw8Vge6QDk644tWdUM3B1tYRN7nh8qw9f8rfX2SvSaD2xfe56oRiRgksTBuyTbgl",
-  "verificado": "2026-12-21"
+  "vendedor_id": "pfbid02HNiM4S4Ao2BHZ7Ch4oUyaUdcuaot957hqpbrTh4JzjRW4JZDiNeyFAgLS2R44JYyl",
+  "verificado": "2026-12-30"
  },
  "1419930353305081": {
   "cat": "iPhone",
@@ -37135,10 +37158,11 @@
   "status": "ativo",
   "titulo": "Smart Tv 48",
   "ultima_coleta": "2026-12-21",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Claudyane Maciel",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid02bBckyD2HQDZxcYgahVoNDujeMwaSFR5EF3Fi86WbN7ZD1hLrzj8qf8zn2NcKQKyDl"
+  "vendedor_id": "pfbid02bGkncnozwwV6jeSNs9KLJ1LdDM5H5RVsgcEAqpWRm4AaouLBzG7EbSbmtB6bAsjfl",
+  "verificado": "2026-12-30"
  },
  "1683296646758894": {
   "cat": "Videogame",
@@ -38239,11 +38263,11 @@
   "status": "ativo",
   "titulo": "Ps5",
   "ultima_coleta": "2026-12-12",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Marcos Alexandre",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0picx3CxTxDRJ4rK6R7Tzo9B3vzQDxMuYDUSKC3JizAqFVeEbMPxfCajnqhePwv7wl",
-  "verificado": "2026-12-21"
+  "vendedor_id": "pfbid02tMQAbxNYMF61y2UxNHEJdFfouSgnQKrFKffvHPjdeyLqsj11KEaPktSdmyqdccsVl",
+  "verificado": "2026-12-30"
  },
  "1694901701992832": {
   "cat": "TV",
@@ -42210,7 +42234,7 @@
  },
  "1767975607650187": {
   "cat": "iPhone",
-  "data_status": "2026-11-01",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro Max",
   "precos": [
@@ -42220,14 +42244,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-01",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 17 pro Max",
   "ultima_coleta": "2026-11-01",
   "ultimo_ativo": "2026-12-21",
   "vendedor": "Joao Philipe",
   "vendedor_desde": 2011,
   "vendedor_id": "100003217497644",
-  "verificado": "2026-12-21"
+  "verificado": "2026-12-30"
  },
  "1768227968156669": {
   "cat": "iPhone",
@@ -62960,11 +62984,11 @@
   "status": "ativo",
   "titulo": "NINTENDO SWITCH OLED [NOVO] - [DESBLOQUEADO]",
   "ultima_coleta": "2026-10-18",
-  "ultimo_ativo": "2026-12-21",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Pedro Vitor Neves",
   "vendedor_desde": 2013,
   "vendedor_id": "100006286716222",
-  "verificado": "2026-12-21"
+  "verificado": "2026-12-30"
  },
  "2574190389746162": {
   "cat": "TV",
@@ -73225,6 +73249,23 @@
   "vendedor_desde": 2025,
   "vendedor_id": "pfbid0Vskg1QQUEwjG1XjENtPwFzoxrLkutC6YmR79jNuNF1eDGvjjjbWM419F5bvEXTavl",
   "verificado": "2026-12-29"
+ },
+ "4573053909650060": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-30",
+    180
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Vendo jogo Xbox one",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30"
  },
  "4576980742542138": {
   "cat": "iPhone",
