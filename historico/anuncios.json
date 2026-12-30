@@ -12700,11 +12700,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 15 pro 128gb",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Larissa Andrade Rocha",
   "vendedor_desde": 2013,
   "vendedor_id": "pfbid0ZiDSDUSVAdhxtyFvve1XyfZxoD9vshXRg2ooUrmayw6B1V9gppM4JnHqDXHnZQULl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "1159124483753174": {
   "cat": "iPhone",
@@ -12721,11 +12721,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Kauan Macedo",
   "vendedor_desde": 2024,
   "vendedor_id": "pfbid02ntU1cXBAU2QiriTLCcBb9koa3eHCTbFbQvpecDZomPTfz4e47ULxB5XdewccPR5bl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "1159138583530065": {
   "cat": "iPhone",
@@ -12809,11 +12809,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 PRO MAX 128GB",
   "ultima_coleta": "2026-10-31",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Zap Cell",
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid0aKuKn22XK4vP3VzTH5dUMfkQUP66z1xeYbwmzqfxBeF581noSiuVWUDe25JwKpZl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "1159651916960172": {
   "cat": "iPhone",
@@ -17806,7 +17806,7 @@
  },
  "1238878478530852": {
   "cat": "iPhone",
-  "data_status": "2026-12-20",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro",
   "precos": [
@@ -17816,13 +17816,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-20",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "IPhone 14 Pro",
   "ultima_coleta": "2026-12-20",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "Marcos Hortegal",
   "vendedor_desde": 2012,
-  "vendedor_id": "100003470979603"
+  "vendedor_id": "100003470979603",
+  "verificado": "2026-12-30"
  },
  "1244559474921249": {
   "cat": "TV",
@@ -18370,6 +18371,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "61592131603321",
   "verificado": "2026-12-21"
+ },
+ "1333736378926341": {
+  "cat": "Videogame",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-12-30",
+    760
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Xbox 360 Slim",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "João Wilson Carvalho Lima de Oliveira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02f7sWFc6TmayGMdDCaMbY45BmMCCPdp3f5Fsx3u4Vs3fyNmJaVDot1RUFgMBXSPhvl"
  },
  "1335550811820980": {
   "data_status": "2026-10-08",
@@ -24849,7 +24870,7 @@
  },
  "1473997981380307": {
   "cat": "iPhone",
-  "data_status": "2026-12-20",
+  "data_status": "2026-12-30",
   "local": "Palmas, TO",
   "mod": "iPhone 14",
   "precos": [
@@ -24859,13 +24880,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-20",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 14 128 gigas",
   "ultima_coleta": "2026-12-20",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "Hugo Dutra",
   "vendedor_desde": 2021,
-  "vendedor_id": "pfbid02yLoQwjTtn1EHLScPTyTU1Xw3Hv5T1fHPysqsB2nQngXFVWRSLruF7kHCcFv5fw7Dl"
+  "vendedor_id": "pfbid02yLoQwjTtn1EHLScPTyTU1Xw3Hv5T1fHPysqsB2nQngXFVWRSLruF7kHCcFv5fw7Dl",
+  "verificado": "2026-12-30"
  },
  "1474816458140913": {
   "data_status": "2026-12-22",
@@ -32856,6 +32878,26 @@
   "vendedor_desde": 2026,
   "vendedor_id": "pfbid02cqiUK2bSmsBW9HQaU6Krrc1pRTpMu9FPhhqh1PfEMhQfabrwLj7NS4Cj3HjYA7Vtl",
   "verificado": "2026-12-10"
+ },
+ "1631534605412755": {
+  "cat": "Jogos e acessórios",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Jogos e acessórios",
+  "precos": [
+   [
+    "2026-12-30",
+    45
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Vendo jogos Xbox 360",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Line Silva",
+  "vendedor_desde": 2026,
+  "vendedor_id": "pfbid0R5vrF7KEDrG8cxDvmiS5oDNEMYRwi7att4joBKwHL8Q2bVNK9NmCoHVzeqYwPu5ul"
  },
  "1632199881631865": {
   "cat": "iPhone",
@@ -44689,6 +44731,26 @@
   "vendedor_id": "100078381526916",
   "verificado": "2026-11-12"
  },
+ "1815716196393697": {
+  "cat": "Videogame",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-30",
+    1000
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Xbox one 1t",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Kalyton Kainan",
+  "vendedor_desde": 2019,
+  "vendedor_id": "100038651597579"
+ },
  "1815903533061224": {
   "cat": "iPhone",
   "data_status": "2026-11-05",
@@ -45965,6 +46027,26 @@
   "vendedor_desde": 2016,
   "vendedor_id": "pfbid0JYBRZEW9YbGKs39g1jnafxBS1LipMhZKpHVjoApFBmqPsoZYcHGjAeCnGTiD1GnDl",
   "verificado": "2026-11-14"
+ },
+ "1839319107329405": {
+  "cat": "Videogame",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox 360",
+  "precos": [
+   [
+    "2026-12-30",
+    760
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Xbox 360 Slim",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "João Wilson Carvalho Lima de Oliveira",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid02f7sWFc6TmayGMdDCaMbY45BmMCCPdp3f5Fsx3u4Vs3fyNmJaVDot1RUFgMBXSPhvl"
  },
  "1839619457238342": {
   "cat": "iPhone",
@@ -47954,11 +48036,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 128gb",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Guilherme Miranda",
   "vendedor_desde": 2016,
   "vendedor_id": "pfbid034kZZBETVpUPUPBicGTJFyGYPRjtpivNvpqBMvPxzmtRPbgSrtDRPYj16UwL39Q5sl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "1873344527363917": {
   "cat": "iPhone",
@@ -51111,11 +51193,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16E",
   "ultima_coleta": "2026-10-08",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Gabriel Feitosa",
   "vendedor_desde": 2020,
   "vendedor_id": "pfbid0Kg46qpXk1bZK5ibYhAm7ubjpy9HZ28kujzcAv5W4uV1LNfnyWGCAMz3VfE1wt1Wwl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "1991680841461698": {
   "cat": "Videogame",
@@ -60504,6 +60586,26 @@
   "vendedor_id": "pfbid0M5w5njsCqY6wwsdRo2uX95QJDshWjFDk6tumA1cmQKsj77L4TiHPRtQiyN4k7fAol",
   "verificado": "2026-10-30"
  },
+ "2408954789643932": {
+  "cat": "Videogame",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-30",
+    1500
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Xbox one s",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Arthur Cerutti",
+  "vendedor_desde": 2020,
+  "vendedor_id": "pfbid02xw7DXp17EaPcVrwurDoXKv1Zts5MUiPH2d5bDSXg32HjQcfZRnHWU7ZWT5z2eXAel"
+ },
  "2409400883159884": {
   "cat": "iPhone",
   "data_status": "2026-12-28",
@@ -60975,11 +61077,11 @@
   "status": "ativo",
   "titulo": "iPhone 17 PRO - AZUL",
   "ultima_coleta": "2026-12-01",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Edilene Donato",
   "vendedor_desde": 2015,
   "vendedor_id": "pfbid02pZzTtjo1Lfpq2tnA91dHL9xK3qfCfEBh96evMXDrpA6nZUxFVRCiTfnV1JJvU2UKl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "2431835924222017": {
   "cat": "iPhone",
@@ -62004,11 +62106,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 lacrado",
   "ultima_coleta": "2026-11-05",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Mirian Lira",
   "vendedor_desde": 2021,
   "vendedor_id": "pfbid09YipgdvhQHRZ3rFsfTQvjmMVR2Xvj2ZgJQfn2vDkJgAxjghfKrmB99ogUUG73Txjl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "2545660275941814": {
   "cat": "iPhone",
@@ -72250,11 +72352,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 pro",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-30",
   "vendedor": "Maria Luiza",
   "vendedor_desde": 2022,
   "vendedor_id": "pfbid02hUpECTaSBxKSnssKKQmoVU2RNTmsuammcH6nkYaxHiC5noyiaMVXDoSbDXYcNJ1Bl",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-30"
  },
  "4532681336946506": {
   "cat": "Videogame",
@@ -74334,6 +74436,26 @@
   "vendedor_desde": 2012,
   "vendedor_id": "100004210986493",
   "verificado": "2026-12-09"
+ },
+ "887061207835048": {
+  "cat": "Videogame",
+  "data_status": "2026-12-30",
+  "local": "Palmas, TO",
+  "mod": "Xbox One",
+  "precos": [
+   [
+    "2026-12-30",
+    950
+   ]
+  ],
+  "primeiro_visto": "2026-12-30",
+  "status": "ativo",
+  "titulo": "Xbox One Fat",
+  "ultima_coleta": "2026-12-30",
+  "ultimo_ativo": "2026-12-30",
+  "vendedor": "Weslley Gomes Batista",
+  "vendedor_desde": 2023,
+  "vendedor_id": "61550795276948"
  },
  "888389020906811": {
   "cat": "iPhone",
