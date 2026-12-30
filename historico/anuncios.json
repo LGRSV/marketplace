@@ -2905,7 +2905,7 @@
  },
  "1078434051839570": {
   "cat": "iPhone",
-  "data_status": "2026-11-18",
+  "data_status": "2026-12-29",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro Max",
   "precos": [
@@ -2915,14 +2915,14 @@
    ]
   ],
   "primeiro_visto": "2026-11-18",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 14 Pro Max",
   "ultima_coleta": "2026-11-18",
   "ultimo_ativo": "2026-12-20",
   "vendedor": "Ana Paula",
   "vendedor_desde": 2016,
   "vendedor_id": "100013241806542",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-29"
  },
  "1078753131460309": {
   "cat": "iPhone",
@@ -10940,11 +10940,11 @@
   "status": "ativo",
   "titulo": "IPHONE 16",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Amanda Da Silva",
   "vendedor_desde": 2018,
   "vendedor_id": "100025874629727",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-29"
  },
  "1144381954861225": {
   "cat": "iPhone",
@@ -28250,11 +28250,11 @@
   "status": "ativo",
   "titulo": "Samsung 50 Pol - Smart TV",
   "ultima_coleta": "2026-12-12",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Luiz Freitas",
   "vendedor_desde": 2013,
-  "vendedor_id": "pfbid0UGpL7QQTsoNtKqnMwUM9qUnDhVv1bMMYSv46KsovzwDWuWx96eN4m6rUfHhfoQWHl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid02XubYg9pYGtAGaS7ZQDZyVm4YnHR8aTRuarxE9YVf1wDyLJfAZL5mgrAau7zoP9xgl",
+  "verificado": "2026-12-29"
  },
  "1525360196166954": {
   "cat": "iPhone",
@@ -33128,11 +33128,11 @@
   "status": "ativo",
   "titulo": "IPhone 13 - 128 GB pra vender rápido",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Gustavo Fernandes Mendes",
   "vendedor_desde": 2011,
   "vendedor_id": "1243743708",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-29"
  },
  "1636367178197277": {
   "cat": "iPhone",
@@ -36755,11 +36755,11 @@
   "status": "ativo",
   "titulo": "Kinect Xbox 360",
   "ultima_coleta": "2026-11-30",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Line Silva",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid0QznpbXXWg1gW5Z33XD1yowmnjY48BA2dcAiY5a8K4Zsv1q5GRrD6edCKHT77FDaDl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0R5vrF7KEDrG8cxDvmiS5oDNEMYRwi7att4joBKwHL8Q2bVNK9NmCoHVzeqYwPu5ul",
+  "verificado": "2026-12-29"
  },
  "1683427940120790": {
   "cat": "iPhone",
@@ -40228,11 +40228,11 @@
   "status": "ativo",
   "titulo": "PS4 DISPONÍVEL",
   "ultima_coleta": "2026-10-09",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Matheuz Lima",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02GemfyKHJYj217pEzp2LgJsv3WrA3A8ZxfHvxHcfKXJFUG7BMyfzXQGF9NVKhdxSol",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0CtTzSE9CFABvJwVQB1gu2iHXWWhcdHhPUJRUXcznKLvYgkT5GUrVePzfNsF5Xnsnl",
+  "verificado": "2026-12-29"
  },
  "1738295018003949": {
   "cat": "iPhone",
@@ -43162,11 +43162,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 PRO MAX 128GB SEMI NOVO",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Claudio Lima",
   "vendedor_desde": 2014,
   "vendedor_id": "100007820882927",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-29"
  },
  "1794610168838372": {
   "cat": "iPhone",
@@ -54591,11 +54591,11 @@
   "status": "ativo",
   "titulo": "iPhone 16 pro Max 256",
   "ultima_coleta": "2026-10-18",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
   "vendedor_id": "100002272785443",
-  "verificado": "2026-12-20"
+  "verificado": "2026-12-29"
  },
  "2178112456449889": {
   "cat": "iPhone",
@@ -58420,11 +58420,11 @@
   "status": "ativo",
   "titulo": "Vendo iPhone 15 pro",
   "ultima_coleta": "2026-12-11",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Vinícius Emmanuel",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid024Uj8hqHEoEpupsZQHQ6gii7ckd6CmAEvSL65eB3kcKSCvGfej6NDMwt6qW1EuCWAl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid024ZsAMR4xLxFwgvPxRfpobJTg1c5XEqxNNS7R6obmE7EsPbDCVs3dK4XKpVLA4spwl",
+  "verificado": "2026-12-29"
  },
  "2318916715548245": {
   "cat": "iPhone",
@@ -63503,11 +63503,11 @@
   "status": "ativo",
   "titulo": "IPHONE 14 128GB SEMI NOVOS",
   "ultima_coleta": "2026-11-17",
-  "ultimo_ativo": "2026-12-20",
+  "ultimo_ativo": "2026-12-29",
   "vendedor": "Brwno Rykardo",
   "vendedor_desde": 2025,
-  "vendedor_id": "pfbid0HAuwfErANThJVwp7TAR2kKSiBTHdEUuz73JzgJDJStxNATN5cgt56eNJQzUBjQ5Bl",
-  "verificado": "2026-12-20"
+  "vendedor_id": "pfbid0HG3yJpdsvBYEp9cPr3ttfYJH1XGdVmPEWfcFcb36VHtnPUNCPUtMLjRxQGW6SaDzl",
+  "verificado": "2026-12-29"
  },
  "2668778916868157": {
   "cat": "iPhone",
