@@ -10370,6 +10370,26 @@
   "ultimo_ativo": "2026-10-24",
   "verificado": "2026-10-29"
  },
+ "1140023358849891": {
+  "cat": "iPhone",
+  "data_status": "2027-01-01",
+  "local": "Porto Nacional, TO",
+  "mod": "iPhone 14",
+  "precos": [
+   [
+    "2027-01-01",
+    2200
+   ]
+  ],
+  "primeiro_visto": "2027-01-01",
+  "status": "ativo",
+  "titulo": "iPhone 14",
+  "ultima_coleta": "2027-01-01",
+  "ultimo_ativo": "2027-01-01",
+  "vendedor": "Acessorios Peliculas Capinha",
+  "vendedor_desde": 2023,
+  "vendedor_id": "100093671464164"
+ },
  "1140228812323998": {
   "cat": "iPhone",
   "data_status": "2026-12-01",
@@ -14348,11 +14368,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128",
   "ultima_coleta": "2026-11-20",
-  "ultimo_ativo": "2026-12-22",
+  "ultimo_ativo": "2027-01-01",
   "vendedor": "James Mark",
   "vendedor_desde": 2011,
   "vendedor_id": "100002272785443",
-  "verificado": "2026-12-22"
+  "verificado": "2027-01-01"
  },
  "1170637915681337": {
   "cat": "iPhone",
@@ -22208,7 +22228,7 @@
  },
  "1434810948819947": {
   "cat": "iPhone",
-  "data_status": "2026-12-05",
+  "data_status": "2027-01-01",
   "local": "Palmas, TO",
   "mod": "iPhone 17 Pro Max",
   "precos": [
@@ -22218,14 +22238,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-05",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 17 pro max",
   "ultima_coleta": "2026-12-05",
   "ultimo_ativo": "2026-12-22",
   "vendedor": "Leon Cell",
   "vendedor_desde": 2018,
   "vendedor_id": "100028525752369",
-  "verificado": "2026-12-22"
+  "verificado": "2027-01-01"
  },
  "1435475678184123": {
   "cat": "TV",
@@ -23879,11 +23899,11 @@
   "status": "ativo",
   "titulo": "iPhone 14 Pro Max - 256 GB✅",
   "ultima_coleta": "2026-11-12",
-  "ultimo_ativo": "2026-12-22",
+  "ultimo_ativo": "2027-01-01",
   "vendedor": "Eduardo ImpérioCell",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02W3aVWYKDeJktVHGiHyPzvRXeFeKnGc7nicBjWzL2n77G2XYFS9moFfWoKcR1TjTDl",
-  "verificado": "2026-12-22"
+  "vendedor_id": "pfbid0SNQqd2xptVkwdccbBpQVrQUkUpwMgaUfxmz4Wcyi5bAuwe3T9BHsRYn1oKnqvDecl",
+  "verificado": "2027-01-01"
  },
  "1457224774131530": {
   "data_status": "2026-10-30",
@@ -25272,11 +25292,11 @@
   "status": "ativo",
   "titulo": "Smart Tv Samsung 32’’ nova, faço entrega.",
   "ultima_coleta": "2026-12-13",
-  "ultimo_ativo": "2026-12-22",
+  "ultimo_ativo": "2027-01-01",
   "vendedor": "Mylena F Feitosa",
   "vendedor_desde": 2014,
   "vendedor_id": "100007574412652",
-  "verificado": "2026-12-22"
+  "verificado": "2027-01-01"
  },
  "1473861734953240": {
   "cat": "Videogame",
@@ -30105,7 +30125,7 @@
  },
  "1556391389879446": {
   "cat": "iPhone",
-  "data_status": "2026-12-22",
+  "data_status": "2027-01-01",
   "local": "Palmas, TO",
   "mod": "iPhone 15",
   "precos": [
@@ -30115,13 +30135,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-22",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 15",
   "ultima_coleta": "2026-12-22",
   "ultimo_ativo": "2026-12-22",
   "vendedor": "Joao Vitor Serpa",
   "vendedor_desde": 2024,
-  "vendedor_id": "pfbid02ybYbvoGmd1qgytcFokTofRR25WoP2XAot8JxKQWbBCmwmmAcsvAtNrt48P5BxtA2l"
+  "vendedor_id": "pfbid02ybYbvoGmd1qgytcFokTofRR25WoP2XAot8JxKQWbBCmwmmAcsvAtNrt48P5BxtA2l",
+  "verificado": "2027-01-01"
  },
  "1558325909692003": {
   "cat": "Videogame",
@@ -32414,6 +32435,26 @@
   "vendedor": "Gustavo Dos Santos Ribeiro",
   "vendedor_desde": 2020,
   "vendedor_id": "pfbid02fhqBxHRN6Snjfbh4Tt63Qwtuup4GumsJJ4LpzdZyTjCYPwtuRsTEGWAzi8sJwVNHl"
+ },
+ "1615144993966108": {
+  "cat": "Videogame",
+  "data_status": "2027-01-01",
+  "local": "Palmas, TO",
+  "mod": "Nintendo Switch",
+  "precos": [
+   [
+    "2027-01-01",
+    1580
+   ]
+  ],
+  "primeiro_visto": "2027-01-01",
+  "status": "ativo",
+  "titulo": "Nintendo Switch OLED",
+  "ultima_coleta": "2027-01-01",
+  "ultimo_ativo": "2027-01-01",
+  "vendedor": "Will Lorram",
+  "vendedor_desde": 2022,
+  "vendedor_id": "100080504358373"
  },
  "1615167339923845": {
   "cat": "iPhone",
@@ -39378,6 +39419,26 @@
   "vendedor_desde": 2013,
   "vendedor_id": "pfbid022BVoD76hnJQpjyjjqHvFFZGEnXtQLNdgFZgD5DDVt1r8ESMoDNcAkUTzwSVdPC6cl",
   "verificado": "2026-12-31"
+ },
+ "1702321738026690": {
+  "cat": "iPhone",
+  "data_status": "2027-01-01",
+  "local": "Paraíso do Tocantins, TO",
+  "mod": "iPhone 14",
+  "precos": [
+   [
+    "2027-01-01",
+    2500
+   ]
+  ],
+  "primeiro_visto": "2027-01-01",
+  "status": "ativo",
+  "titulo": "iPhone 14",
+  "ultima_coleta": "2027-01-01",
+  "ultimo_ativo": "2027-01-01",
+  "vendedor": "Rafael Lucena Silva",
+  "vendedor_desde": 2017,
+  "vendedor_id": "pfbid02rQNLGfW1AbmPgThwFq9rHttbAT97iBCR3t84EyHLS2f3Taar8yMcn93Yb46S84Udl"
  },
  "1702780428189224": {
   "cat": "iPhone",
@@ -47024,11 +47085,11 @@
   "status": "ativo",
   "titulo": "Vendo smartv 32 polegadas",
   "ultima_coleta": "2026-11-20",
-  "ultimo_ativo": "2026-12-22",
+  "ultimo_ativo": "2027-01-01",
   "vendedor": "Mariel Silva",
   "vendedor_desde": 2019,
-  "vendedor_id": "pfbid02JgHHJd1uKDM1tCmKSp9zkeL58zFPPZaJx7RJ6NZH33Tqn6Upd2C48CsTTT15Awknl",
-  "verificado": "2026-12-22"
+  "vendedor_id": "pfbid0EjpbUPc4BqazwBcefpA7ucizJXqRgHKBiCx3cmE14t5eTPPEXjh1LUUfajPJgSGJl",
+  "verificado": "2027-01-01"
  },
  "1836342347490396": {
   "cat": "TV",
@@ -49867,7 +49928,7 @@
  },
  "1885784959262219": {
   "cat": "iPhone",
-  "data_status": "2026-12-05",
+  "data_status": "2027-01-01",
   "local": "Palmas, TO",
   "mod": "iPhone 13",
   "precos": [
@@ -49877,14 +49938,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-05",
-  "status": "ativo",
+  "status": "apagado",
   "titulo": "iPhone 13 256GB",
   "ultima_coleta": "2026-12-05",
   "ultimo_ativo": "2026-12-22",
   "vendedor": "Plas Nautica",
   "vendedor_desde": 2013,
   "vendedor_id": "pfbid02txTAhRc682dbHipjy8EznBnshhHZo8YNG6kmE1M2oqEastMnEFkvzXFaC1YhC148l",
-  "verificado": "2026-12-22"
+  "verificado": "2027-01-01"
  },
  "1886636829438563": {
   "cat": "iPhone",
@@ -62145,11 +62206,11 @@
   "status": "ativo",
   "titulo": "iPhone 13",
   "ultima_coleta": "2026-11-01",
-  "ultimo_ativo": "2026-12-22",
+  "ultimo_ativo": "2027-01-01",
   "vendedor": "Carlos Nunes",
   "vendedor_desde": 2026,
-  "vendedor_id": "pfbid02JTHYBjqpg9hGxdBCvdHUty9V6yNtEhx91RmypQXUZud4GRmoBQrKQcjZDSVWEPsPl",
-  "verificado": "2026-12-22"
+  "vendedor_id": "pfbid02JYRZqKdYE2nLGg6btGXNdVVGU5SLSGdW36EwAiZ4a7RunSH58cPVGqonbBKvp67bl",
+  "verificado": "2027-01-01"
  },
  "2399437134161740": {
   "cat": "Videogame",
@@ -63982,10 +64043,11 @@
   "status": "ativo",
   "titulo": "iPhone 13 128 gigas",
   "ultima_coleta": "2026-12-22",
-  "ultimo_ativo": "2026-12-22",
+  "ultimo_ativo": "2027-01-01",
   "vendedor": "Rosilenne Romualdo",
   "vendedor_desde": 2018,
-  "vendedor_id": "pfbid0p96NxDtknNM4pNC1gousYHM9eAcTnqsTBipoZBWxgjN97hUzunHHdMZdtcZLvUaVl"
+  "vendedor_id": "pfbid0pEEQbogULDEPnuFFYVYey9Uf34DsgKGEWEbTmSTrT7dMUNuUKtQfqyep7Rwxwf68l",
+  "verificado": "2027-01-01"
  },
  "2555299808294872": {
   "cat": "Videogame",
@@ -64478,7 +64540,7 @@
  },
  "2583181908845546": {
   "cat": "iPhone",
-  "data_status": "2026-12-05",
+  "data_status": "2027-01-01",
   "local": "Palmas, TO",
   "mod": "iPhone 14 Pro",
   "precos": [
@@ -64488,14 +64550,14 @@
    ]
   ],
   "primeiro_visto": "2026-12-05",
-  "status": "ativo",
+  "status": "vendido",
   "titulo": "iPhone 14 Pro",
   "ultima_coleta": "2026-12-05",
   "ultimo_ativo": "2026-12-22",
   "vendedor": "Pablo Silva Medeiros",
   "vendedor_desde": 2016,
-  "vendedor_id": "pfbid02SPPSWLuE4DtEYCp4Xwkk9K8x2MDqePCU8YgguUDoCpHeSaTCya8WG4i1oMzEQPGNl",
-  "verificado": "2026-12-22"
+  "vendedor_id": "pfbid0NSvkg7VNw5BDU1S9MAuLA2Zvdp2nWv3qeJnKfQLcK7YmMRmN3hV9kau7aVj7byMul",
+  "verificado": "2027-01-01"
  },
  "2583490832134355": {
   "cat": "iPhone",
@@ -70846,6 +70908,25 @@
   "vendedor_desde": 2010,
   "vendedor_id": "pfbid02dT12qNNAdCWpGyW7ATx4XPt8tbnbGtnAjpqMMqaGoLbGnnf99js5nhypPzYWRTJSl",
   "verificado": "2026-12-29"
+ },
+ "3130068014002687": {
+  "data_status": "2027-01-01",
+  "local": "Miracema do Tocantins, TO",
+  "mod": "",
+  "precos": [
+   [
+    "2027-01-01",
+    150
+   ]
+  ],
+  "primeiro_visto": "2027-01-01",
+  "status": "ativo",
+  "titulo": "Teclado Mecânico Gamer Redragon Pollux RGB, Preto, Switch Blue, Layout 75%, ABNT2 - K628-RGB-B (PT-B",
+  "ultima_coleta": "2027-01-01",
+  "ultimo_ativo": "2027-01-01",
+  "vendedor": "Malkes Mten",
+  "vendedor_desde": 2025,
+  "vendedor_id": "pfbid033YEiBF19YSX1W7bRGgh7uCVvNSXe2VsLKeNR8XauPPkJUYfDT7vx9tdgdWNYuo11l"
  },
  "3132441127103257": {
   "cat": "iPhone",
